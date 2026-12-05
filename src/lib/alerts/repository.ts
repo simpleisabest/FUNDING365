@@ -2,7 +2,8 @@ import { createHash, randomUUID } from "node:crypto";
 import { promises as fs } from "node:fs";
 import path from "node:path";
 import type { AgeBand, Category, Region, Target } from "@/lib/types";
-import { hashPhone, normalizePhone } from "@/lib/phone";
+import { hashPhone } from "@/lib/phone-hash";
+import { normalizePhone } from "@/lib/phone";
 import {
   NOTIFICATION_CONSENT_VERSION,
   PRIVACY_VERSION,

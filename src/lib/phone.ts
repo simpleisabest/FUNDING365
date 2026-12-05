@@ -1,9 +1,8 @@
-import { createHash } from "node:crypto";
-
 /**
- * 휴대폰 번호는 알림 발송에 반드시 필요하므로 원문을 저장하되,
- * 중복 판별·통계에는 원문 대신 salt가 섞인 해시를 쓴다.
+ * 휴대폰 번호 정규화·검증·표시. 브라우저(클라이언트 컴포넌트)에서도 쓰이므로
+ * Node 전용 모듈(node:crypto)을 import하지 않는다. 해시는 phone-hash.ts에 있다.
  */
+
 export function normalizePhone(input: string): string | null {
   const digits = input.replace(/[^\d+]/g, "").replace(/^\+/, "");
   if (digits.length === 0) return null;
@@ -40,12 +39,6 @@ export function formatPhone(phone: string): string {
 export function maskPhone(phone: string): string {
   const normalized = normalizePhone(phone);
   if (!normalized) return "***";
-  const formatted = formatPhone(normalized);
-  const parts = formatted.split("-");
-  if (parts.length !== 3) return formatted;
-  return `${parts[0]}-****-${parts[2]}`;
-}
-
-export function hashPhone(phone: string, salt: string): string {
-  return createHash("sha256").update(`${salt}:${normalizePhone(phone) ?? phone}`).digest("hex");
+  const [head, , tail] = formatPhone(normalized).split("-");
+  return `${head}-****-${tail ?? ""}`;
 }

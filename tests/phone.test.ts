@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { normalizePhone, formatPhone, maskPhone, isValidMobile, hashPhone } from "@/lib/phone";
+import { normalizePhone, formatPhone, maskPhone, isValidMobile } from "@/lib/phone";
+import { hashPhone } from "@/lib/phone-hash";
 
 describe("휴대폰 번호 정규화", () => {
   it("하이픈·공백·국가번호를 흡수한다", () => {
