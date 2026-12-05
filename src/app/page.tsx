@@ -10,6 +10,7 @@ import { SectionHeading } from "@/components/section-heading";
 import { SampleNotice } from "@/components/sample-notice";
 import { AlertSection } from "@/components/alert-section";
 import { ConsultCta } from "@/components/consult-cta";
+import { SponsorBanner } from "@/components/sponsor/sponsor-banner";
 import { getDeadlineInfo } from "@/lib/dates";
 import { siteConfig } from "@/lib/site";
 
@@ -78,6 +79,8 @@ export default async function HomePage({ searchParams }: HomePageProps) {
           </dl>
         </div>
       </section>
+
+      <SponsorBanner className="mt-0" slotId="home-top" />
 
       <div className="container-page pt-6 md:pt-8">
         <FilterBar query={query} resultCount={items.length} />

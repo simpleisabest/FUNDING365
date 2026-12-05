@@ -20,6 +20,7 @@ import { DeadlineBadge } from "@/components/deadline-badge";
 import { SourceBadge } from "@/components/source-badge";
 import { ProgramCard } from "@/components/program-card";
 import { ConsultCta } from "@/components/consult-cta";
+import { SponsorBanner } from "@/components/sponsor/sponsor-banner";
 import { AlertDialog } from "@/components/alert-dialog";
 import { SectionHeading } from "@/components/section-heading";
 
@@ -75,6 +76,8 @@ export default async function ProgramPage({ params, searchParams }: ProgramPageP
         <ArrowLeft aria-hidden className="size-4" />
         목록으로
       </Link>
+
+      <SponsorBanner className="mt-4 rounded-lg border" slotId="program-top" />
 
       <div className="mt-5 grid gap-8 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-start lg:gap-10">
         <article>
