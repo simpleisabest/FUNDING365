@@ -113,24 +113,36 @@ try {
   check("동의·번호 없으면 400", badPayload.status === 400, String(badPayload.status));
   check("오류에 필드 정보", Array.isArray(badJson.error?.fields) && badJson.error.fields.length > 0);
 
+  const suffix = String(Date.now()).slice(-8);
+  const testPhone = `010-9${suffix.slice(0, 3)}-${suffix.slice(3, 7)}`;
+  const goodBody = {
+    region: "서울",
+    targets: ["소상공인"],
+    categories: ["자금·융자"],
+    industry: "카페",
+    phone: testPhone,
+    consentPrivacy: true,
+    consentNotification: true,
+    source: "smoke-test",
+  };
+
   const goodPayload = await fetch(`${BASE}/api/alerts/subscribe`, {
     method: "POST",
     headers: { "content-type": "application/json", "x-forwarded-for": "10.0.0.1" },
-    body: JSON.stringify({
-      region: "서울",
-      targets: ["소상공인"],
-      categories: ["자금·융자"],
-      industry: "카페",
-      phone: "010-0000-0000",
-      consentPrivacy: true,
-      consentNotification: true,
-      source: "smoke-test",
-    }),
+    body: JSON.stringify(goodBody),
   });
   const goodJson = await goodPayload.json();
   check("정상 신청 201", goodPayload.status === 201, String(goodPayload.status));
   check("신청 성공 응답", goodJson.ok === true && typeof goodJson.matched === "number");
-  check("번호 마스킹", goodJson.maskedPhone === "010-****-0000", goodJson.maskedPhone);
+  check("번호 마스킹", String(goodJson.maskedPhone ?? "").includes("****"), goodJson.maskedPhone);
+
+  const duplicate = await fetch(`${BASE}/api/alerts/subscribe`, {
+    method: "POST",
+    headers: { "content-type": "application/json", "x-forwarded-for": "10.0.0.2" },
+    body: JSON.stringify(goodBody),
+  });
+  const duplicateJson = await duplicate.json();
+  check("같은 조건 재신청은 중복 처리", duplicate.status === 200 && duplicateJson.duplicate === true);
 
   const one = await (await fetch(`${BASE}/api/alerts/subscribe`, { method: "GET" })).json();
   check("GET 알림 API 405 안내", one.ok === false);

@@ -37,6 +37,20 @@ npm run build
 npm run smoke                # next start 후 주요 라우트·API 상태 확인 (PORT=3100)
 ```
 
+### 검증 결과 (2026-12-05)
+
+| 검사 | 결과 |
+|:---|:---|
+| `npm run typecheck` | 오류 0 (strict, `noUncheckedIndexedAccess`) |
+| `npm run lint` | 경고·오류 0 (eslint-config-next) |
+| `npm run test` | 9개 파일 · 105개 테스트 통과 |
+| `npm run build` | Turbopack·webpack 모두 컴파일 성공, 13개 라우트 프리렌더 |
+| `npm run smoke` | 33개 항목 통과 (화면 6, 문서 3, 상세 7, 알림 7, 크론·상태 4 …) |
+
+테스트가 지키는 것: 수집 응답 정규화(날짜·분류·대상 추론), 지역 필터의 “전국 포함” 규칙,
+마감 계산(한국 시간·D-Day·상시), 알림 매칭 점수, 동의 필수 검증, 디자인 토큰의 라이트/다크
+명암비(AA 4.5:1), 카드·배지 마크업 렌더링, “확정·보장” 표현 부재.
+
 ## 구현된 것 (G1)
 
 ### 1. 검색 중심 첫 화면
