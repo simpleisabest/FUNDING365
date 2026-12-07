@@ -16,6 +16,7 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     "node_modules/**",
     ".data/**",
+    "worker.ts",
   ]),
 ]);
 
