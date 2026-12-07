@@ -1,6 +1,7 @@
 # 지원금365 (FUNDING365)
 
 회원가입 없이 대한민국 지원금·지원사업을 찾아보는 무료 포털의 **G1 MVP**입니다.
+운영 주소는 **https://fund.bizaito.com** (Cloudflare Workers)입니다.
 검색·필터·비회원 맞춤 알림·공공데이터 수집 파이프라인까지 실제로 동작하며,
 공공데이터 API 키를 연결하면 샘플 데이터가 실제 공고로 바뀝니다.
 
@@ -33,8 +34,10 @@ npm run dev                  # http://localhost:3000
 npm run typecheck
 npm run lint
 npm run test
-npm run build
+npm run build                # next build --webpack
 npm run smoke                # next start 후 주요 라우트·API 상태 확인 (PORT=3100)
+npm run icons                # 공식 로고 → favicon/app 아이콘 재생성
+npm run cf:build             # Cloudflare Workers(OpenNext) 번들 생성
 ```
 
 ### 검증 결과 (2026-12-05)
@@ -81,7 +84,7 @@ npm run smoke                # next start 후 주요 라우트·API 상태 확�
 
 ### 5. 접근성·SEO
 - 키보드 포커스 링, 스킵 링크, `aria-pressed`/`aria-current`, 네이티브 `<dialog>`
-- 라이트/다크 테마(시스템 설정 존중 + 토글, FOUC 방지 인라인 스크립트)
+- 라이트가 기본 테마, 헤더 토글로만 다크 전환(OS 다크 모드 자동 적용 없음 · FOUC 방지 인라인 스크립트)
 - `robots.txt`, `sitemap.xml`(실데이터 공고만), OG 메타데이터, 모바일 우선 레이아웃
 
 ## 디렉터리 구조
@@ -137,3 +140,41 @@ docs/operations.md              # 운영 절차
 
 비공개 저장소입니다. 포함된 오픈소스(Next.js, React, Tailwind CSS, lucide-react, zod, postgres)는
 각 라이선스(MIT 등)를 따릅니다.
+
+## 브랜드 아이콘
+
+대표님이 제작한 공식 로고(`public/brand-source.png`, 투명 PNG)를 그대로 쓴다. 임의로 다시 그리지 않는다.
+
+```bash
+npm run icons
+```
+
+- `public/favicon.ico` (16/32/48 멀티 사이즈)
+- `public/icon-192.png`, `public/icon-512.png`
+- `public/apple-touch-icon.png` (180, 불투명 배경)
+- `public/brand-logo.png` (256, 헤더·OG용)
+- 연결: `src/app/layout.tsx`의 `metadata.icons`, `src/app/manifest.ts`, 헤더 로고
+
+## 배포 (Cloudflare Workers · fund.bizaito.com)
+
+`opennextjs-cloudflare`로 Next.js를 Workers에 올린다.
+
+```bash
+npm run cf:build     # next build + .open-next/worker.js 생성
+npm run cf:preview   # 로컬 Workers 런타임 미리보기
+npm run cf:deploy    # Cloudflare 계정 인증(CLOUDFLARE_API_TOKEN) 필요
+```
+
+- `wrangler.jsonc`: 워커 이름 `funding365`, `main: .open-next/worker.js`, `assets: .open-next/assets`, `nodejs_compat`
+- 커스텀 도메인 `fund.bizaito.com` 라우트 포함. 배포 전 Cloudflare 대시보드에서 bizaito.com 존과 워커 연결을 확인한다.
+- 환경변수(`DATABASE_URL`, 공공데이터 API 키)는 Workers 대시보드의 Variables/Secrets에 넣는다. 없으면 샘플 모드로 동작한다.
+- 기준 URL은 `NEXT_PUBLIC_SITE_URL`(기본 `https://fund.bizaito.com`)이며 canonical·OG·sitemap·robots가 모두 이 값을 쓴다.
+
+## 화면 검증
+
+```bash
+node scripts/verify-ui.mjs http://127.0.0.1:3100
+```
+
+- 390×844(모바일) · 1440×900(데스크톱) × 라이트/OS다크/토글다크 스크린샷 → `docs/screenshots/`
+- 제목·본문 최소 명암비, 가로 스크롤 여부, favicon·아이콘·manifest HTTP 200을 함께 확인한다.

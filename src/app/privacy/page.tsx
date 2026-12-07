@@ -115,7 +115,7 @@ export default function PrivacyPage() {
       <p className="mt-2 text-[13px] text-muted">
         시행일 {siteConfig.effectiveDate} · 운영 {siteConfig.company.name}
       </p>
-      <p className="mt-5 rounded-md border border-line bg-surface-2/70 px-4 py-3 text-[13px] leading-relaxed text-muted">
+      <p className="mt-5 rounded-xl border border-line bg-surface-2/70 px-4 py-3 text-[13px] leading-relaxed text-muted">
         지원금365는 회원가입이 없습니다. 알림을 신청할 때 입력한 <strong className="text-fg">휴대폰
         번호와 조건 정보</strong>만 저장하며, 알림 발송 목적 외에는 사용하지 않습니다.
       </p>
@@ -133,7 +133,7 @@ export default function PrivacyPage() {
         ))}
       </div>
 
-      <div className="mt-10 rounded-md bg-surface-2 px-4 py-3 text-[12.5px] leading-relaxed text-muted">
+      <div className="mt-10 rounded-xl bg-surface-2 px-4 py-3 text-[12.5px] leading-relaxed text-muted">
         <p>
           상호 {siteConfig.company.name} · 대표 {siteConfig.company.ceo} · 사업자등록번호{" "}
           {siteConfig.company.businessNumber} · 통신판매업 {siteConfig.company.mailOrderNumber}

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { BottomNav } from "@/components/bottom-nav";
 import { PixelTracker } from "@/components/pixel/pixel-tracker";
 import { siteConfig } from "@/lib/site";
 
@@ -24,6 +25,22 @@ export const metadata: Metadata = {
     "K-Startup",
     "보조금24",
   ],
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+    other: [{ rel: "mask-icon", url: "/icon-512.png" }],
+  },
+  manifest: "/manifest.webmanifest",
+  appleWebApp: {
+    capable: true,
+    title: siteConfig.name,
+    statusBarStyle: "default",
+  },
   openGraph: {
     type: "website",
     locale: "ko_KR",
@@ -31,11 +48,13 @@ export const metadata: Metadata = {
     title: siteConfig.title,
     description: siteConfig.description,
     url: siteConfig.url,
+    images: [{ url: "/icon-512.png", width: 512, height: 512, alt: siteConfig.name }],
   },
   twitter: {
     card: "summary_large_image",
     title: siteConfig.title,
     description: siteConfig.description,
+    images: ["/icon-512.png"],
   },
   robots: {
     index: true,
@@ -47,24 +66,26 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#faf9f5" },
-    { media: "(prefers-color-scheme: dark)", color: "#0b1017" },
-  ],
+  // OS 다크 모드와 무관하게 사이트는 라이트가 기본이다. 토글로만 다크가 된다.
+  themeColor: "#f2f4f6",
   width: "device-width",
   initialScale: 1,
+  viewportFit: "cover",
 };
 
 /**
  * 첫 페인트 전에 테마를 확정해 다크 모드 깜빡임(FOUC)을 막는다.
- * localStorage 접근이 막힌 환경(사파리 프라이빗 등)에서도 죽지 않게 try/catch.
+ *
+ * OS의 prefers-color-scheme 은 보지 않는다. 예전에는 OS 다크 모드면
+ * 자동으로 .dark 를 붙였는데, 라이트 카드(#FFFFFF)와 흰 글씨가 겹쳐
+ * 글자가 보이지 않는 사고가 있었다. 이제 다크는 사용자가 토글을 눌러
+ * 저장한 경우(localStorage 'f365-theme' === 'dark')에만 켠다.
  */
 const themeScript = `
 (function(){
   try {
     var stored = localStorage.getItem('f365-theme');
-    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    var dark = stored ? stored === 'dark' : prefersDark;
+    var dark = stored === 'dark';
     var root = document.documentElement;
     root.classList.toggle('dark', dark);
     root.dataset.theme = dark ? 'dark' : 'light';
@@ -96,6 +117,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {children}
         </main>
         <SiteFooter />
+        <BottomNav />
         <PixelTracker />
       </body>
     </html>

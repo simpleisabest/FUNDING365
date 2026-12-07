@@ -15,8 +15,8 @@ export function SampleNotice({
 }) {
   if (origin === "live") {
     return (
-      <div className="flex flex-wrap items-center gap-x-2 gap-y-1 rounded-md border border-positive/25 bg-positive/8 px-3.5 py-2.5 text-[13px] text-positive">
-        <span className="font-semibold">실시간 수집 데이터</span>
+      <div className="flex flex-wrap items-center gap-x-2 gap-y-1 rounded-xl bg-positive/12 px-3.5 py-2.5 text-[12.5px] text-positive">
+        <span className="font-bold">실시간 수집 데이터</span>
         <span className="text-fg/80">
           {sources
             .filter((source) => source.itemCount > 0)
@@ -28,14 +28,14 @@ export function SampleNotice({
   }
 
   return (
-    <div className="flex flex-col gap-1.5 rounded-md border border-warning/30 bg-warning/8 px-3.5 py-2.5 text-[13px] leading-relaxed">
-      <p className="flex items-center gap-1.5 font-semibold text-warning">
-        <FlaskConical aria-hidden className="size-4" />
+    <div className="flex flex-col gap-1 rounded-xl bg-surface-2 px-3.5 py-2.5 text-[12.5px] leading-relaxed">
+      <p className="flex items-center gap-1.5 font-bold text-warning">
+        <FlaskConical aria-hidden className="size-3.5" />
         지금은 화면 확인용 샘플 공고입니다
       </p>
       <p className="text-muted">
         실제 공고·마감일이 아닙니다. 공공데이터 API 키를 연결하면 실제 공고로 바뀝니다.{" "}
-        <Link href="/about#sample" className="font-medium text-brand underline underline-offset-2">
+        <Link href="/about#sample" className="font-semibold text-brand-strong underline underline-offset-2">
           자세히
         </Link>
       </p>

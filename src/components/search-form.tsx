@@ -3,12 +3,12 @@ import { Search } from "lucide-react";
 import { buildProgramHref } from "@/lib/url";
 import type { ProgramQuery } from "@/lib/types";
 
-const POPULAR = ["소상공인", "예비창업", "정책자금", "온라인 판로", "R&D", "임차료"];
+const POPULAR = ["소상공인", "예비창업", "정책자금", "온라인 판로", "임차료"];
 
 export function SearchForm({ query, autoFocus }: { query?: ProgramQuery; autoFocus?: boolean }) {
   return (
     <div className="flex flex-col gap-3">
-      <form action="/" method="get" role="search" className="relative">
+      <form action="/" method="get" role="search" className="flex flex-col gap-2">
         {query?.region && <input type="hidden" name="region" value={query.region} />}
         {query?.target && <input type="hidden" name="target" value={query.target} />}
         {query?.category && <input type="hidden" name="category" value={query.category} />}
@@ -16,36 +16,35 @@ export function SearchForm({ query, autoFocus }: { query?: ProgramQuery; autoFoc
         <label htmlFor="program-search" className="sr-only">
           지원금·지원사업 검색
         </label>
-        <Search
-          aria-hidden
-          className="pointer-events-none absolute top-1/2 left-4 size-5 -translate-y-1/2 text-muted"
-        />
-        <input
-          id="program-search"
-          type="search"
-          name="q"
-          defaultValue={query?.q ?? ""}
-          autoFocus={autoFocus}
-          enterKeyHint="search"
-          placeholder="지원금, 지원사업을 검색하세요"
-          maxLength={60}
-          className="h-15 min-h-14 w-full rounded-xl border border-line bg-surface pr-24 pl-12 text-[15px] text-fg shadow-card outline-none transition-colors placeholder:text-muted/70 hover:border-line-strong focus:border-brand focus:ring-[3px] focus:ring-brand/15 [&::-webkit-search-cancel-button]:appearance-none"
-        />
-        <button
-          type="submit"
-          className="absolute top-1/2 right-2 h-10 min-w-16 -translate-y-1/2 rounded-md bg-brand px-4 text-sm font-semibold text-brand-fg transition-opacity hover:opacity-90"
-        >
-          검색
-        </button>
+        <div className="flex items-center gap-2 rounded-2xl border-2 border-brand bg-surface p-1.5 shadow-card focus-within:ring-4 focus-within:ring-brand/15">
+          <Search aria-hidden className="ml-2.5 size-5 shrink-0 text-subtle" />
+          <input
+            id="program-search"
+            type="search"
+            name="q"
+            defaultValue={query?.q ?? ""}
+            autoFocus={autoFocus}
+            enterKeyHint="search"
+            placeholder="어떤 지원금을 찾으세요?"
+            maxLength={60}
+            className="h-11 min-w-0 flex-1 bg-transparent text-[15px] font-medium text-fg outline-none placeholder:text-subtle [&::-webkit-search-cancel-button]:appearance-none"
+          />
+          <button
+            type="submit"
+            className="inline-flex h-11 shrink-0 items-center rounded-xl bg-brand px-5 text-[15px] font-bold text-brand-fg transition-colors hover:bg-brand-strong active:scale-[0.98]"
+          >
+            검색
+          </button>
+        </div>
       </form>
 
-      <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[13px] text-muted">
-        <span className="font-medium">많이 찾는 말</span>
+      <div className="flex flex-wrap items-center gap-1.5 text-[13px]">
+        <span className="font-semibold text-hero-muted">많이 찾는 말</span>
         {POPULAR.map((keyword) => (
           <Link
             key={keyword}
             href={buildProgramHref({}, { q: keyword })}
-            className="rounded-full px-2 py-0.5 underline decoration-line-strong decoration-1 underline-offset-4 transition-colors hover:text-brand"
+            className="rounded-full bg-surface/80 px-2.5 py-1 font-medium text-hero-fg/85 transition-colors hover:bg-surface hover:text-brand-strong"
           >
             {keyword}
           </Link>

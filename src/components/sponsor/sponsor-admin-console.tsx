@@ -14,9 +14,9 @@ type Props = {
 };
 
 const button =
-  "inline-flex h-9 items-center justify-center rounded-md border border-line bg-surface px-3 text-[12.5px] font-semibold text-fg disabled:opacity-55";
+  "inline-flex h-9 items-center justify-center rounded-xl bg-surface-2 px-3 text-[12.5px] font-semibold text-fg disabled:opacity-55";
 const buttonPrimary =
-  "inline-flex h-9 items-center justify-center rounded-md bg-brand px-3 text-[12.5px] font-semibold text-brand-fg disabled:opacity-55";
+  "inline-flex h-9 items-center justify-center rounded-xl bg-brand px-3 text-[12.5px] font-semibold text-brand-fg disabled:opacity-55";
 
 export function SponsorAdminConsole({ groups, round, storage, emailConfigured }: Props) {
   const [pending, setPending] = useState<string | null>(null);
@@ -43,7 +43,7 @@ export function SponsorAdminConsole({ groups, round, storage, emailConfigured }:
 
   return (
     <div className="grid gap-4">
-      <section className="rounded-lg border border-line bg-surface p-5 shadow-card">
+      <section className="card-toss p-5 shadow-card">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
             <p className="text-[12px] font-bold tracking-[0.04em] text-accent-strong">SPONSOR ADMIN</p>
@@ -69,11 +69,11 @@ export function SponsorAdminConsole({ groups, round, storage, emailConfigured }:
             </button>
           </div>
         </div>
-        {message ? <p className="mt-3 rounded-md bg-surface-2 p-3 text-[12.5px] text-muted">{message}</p> : null}
+        {message ? <p className="mt-3 rounded-xl bg-surface-2 p-3 text-[12.5px] text-muted">{message}</p> : null}
       </section>
 
       {groups.length === 0 ? (
-        <section className="rounded-lg border border-line bg-surface p-5 shadow-card">
+        <section className="card-toss p-5 shadow-card">
           <p className="text-[13px] text-muted">
             아직 입찰 기록이 없습니다. 사이트의 /sponsor 화면에서 입찰이 들어오면 여기에 표시됩니다.
           </p>
@@ -83,7 +83,7 @@ export function SponsorAdminConsole({ groups, round, storage, emailConfigured }:
       {groups.map((group) => {
         const key = `${group.slot.id}:${group.month}`;
         return (
-          <section className="rounded-lg border border-line bg-surface p-5 shadow-card" key={key}>
+          <section className="card-toss p-5 shadow-card" key={key}>
             <div className="flex flex-wrap items-start justify-between gap-3">
               <div>
                 <h2 className="text-[16px] font-bold text-fg">
@@ -111,7 +111,7 @@ export function SponsorAdminConsole({ groups, round, storage, emailConfigured }:
                 <label className="text-[11px] font-semibold text-muted">
                   월 최저 입찰가
                   <input
-                    className="mt-1 block h-9 w-28 rounded-md border border-line bg-surface px-2 text-[13px] text-fg"
+                    className="mt-1 block h-9 w-28 rounded-xl bg-surface-2 px-2 text-[13px] text-fg"
                     defaultValue={group.slot.reservePriceKrw}
                     min={0}
                     name="reserve"
@@ -126,7 +126,7 @@ export function SponsorAdminConsole({ groups, round, storage, emailConfigured }:
             </div>
 
             {group.award ? (
-              <div className="mt-3 rounded-md border border-brand/25 bg-brand-soft/60 p-3">
+              <div className="mt-3 rounded-xl border border-brand/25 bg-brand-soft/60 p-3">
                 <p className="text-[13px] font-semibold text-fg">
                   현재 수상 기록: {group.award.rank}순위 · {group.award.status} · 결제 기한{" "}
                   {formatKstDateTime(group.award.paymentDueAt)}

@@ -6,10 +6,10 @@
 export const siteConfig = {
   name: "지원금365",
   nameEn: "FUNDING365",
-  title: "지원금365 — 내가 받을 수 있는 지원금을 3분 안에",
+  title: "지원금365 — 내 자격에 딱 맞는 지원금을 한눈에",
   description:
-    "회원가입 없이 지역·대상·분야로 지원금과 지원사업을 찾아보세요. 마감 임박 공고와 공식 원문 링크를 한 화면에서 확인합니다.",
-  url: process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://jiwon365.com",
+    "몰라서 못 받는 지원금 0원! 내 자격에 딱 맞는 보조금을 회원가입 없이 찾아보고, 새 공고가 뜨자마자 알림으로 받아보세요.",
+  url: process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://fund.bizaito.com",
   company: {
     name: "비자이토(BIZAITO)",
     ceo: "유광호",
