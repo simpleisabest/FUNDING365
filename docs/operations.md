@@ -4,27 +4,29 @@ G1 MVP를 실제로 켜는 순서입니다. 각 단계는 독립적이라 필요
 
 ---
 
-## 1. 배포 (Vercel)
+## 1. 배포 (Cloudflare Workers)
 
-1. GitHub 저장소 `simpleisabest/FUNDING365` → Vercel `New Project` → Import
-2. Framework: Next.js (자동 감지). Build: `npm run build`, Install: `npm install`
-3. 환경변수 등록
-   - `NEXT_PUBLIC_SITE_URL` = `https://jiwon365.com` (또는 `https://jiwongeum365.com`)
+기준 도메인은 **https://fund.bizaito.com** 입니다.
+
+1. `npm run cf:build` — `next build` 후 `.open-next/worker.js`·`.open-next/assets` 생성
+2. `npx wrangler login` 또는 `CLOUDFLARE_API_TOKEN` 설정
+3. `npm run cf:deploy` — `wrangler.jsonc`(name: `funding365`, `nodejs_compat`)로 업로드
+4. 커스텀 도메인: `wrangler.jsonc`의 `routes`에 `fund.bizaito.com`(`custom_domain: true`)이 들어 있다.
+   Cloudflare 대시보드 → Workers & Pages → funding365 → Settings → Domains 에서 bizaito.com 존 연결을 확인한다.
+5. 환경변수 (Workers → Settings → Variables and Secrets)
+   - `NEXT_PUBLIC_SITE_URL` = `https://fund.bizaito.com`
    - `ALERT_HASH_SALT` = 32자 이상 임의 문자열
    - `CRON_SECRET` = 32자 이상 임의 문자열
-   - `DATABASE_URL` = Supabase/Neon 연결 문자열(아래 3장)
-4. 도메인 연결: Vercel → Settings → Domains → `jiwon365.com`, `www.jiwon365.com`
-   - 가비아에서 구매한 도메인이라면 DNS에 `A 76.76.21.21`(apex), `CNAME cname.vercel-dns.com`(www) 또는
-     Vercel이 안내하는 네임서버로 변경.
+   - `DATABASE_URL` = Supabase/Neon 연결 문자열(아래 2장)
 
-> `vercel.json`에 매일 07:00 KST(22:00 UTC) 수집 크론이 정의되어 있습니다.
-> Vercel Cron은 `CRON_SECRET`이 있으면 `Authorization: Bearer …`를 자동으로 붙입니다.
+> 수집 크론: 기존 `vercel.json`의 07:00 KST(22:00 UTC) 스케줄은 Vercel 배포를 유지할 때만 동작한다.
+> Cloudflare로 완전히 옮기면 Cron Trigger → `POST /api/cron/collect`(Bearer `CRON_SECRET`) 호출로 바꾼다.
 
 ## 2. 데이터베이스 (Supabase 권장)
 
 1. Supabase 프로젝트 생성 → Settings → Database → Connection string(URI, `sslmode=require`) 복사
 2. SQL Editor에서 `db/schema.sql` 실행
-3. Vercel 환경변수 `DATABASE_URL` 등록 후 재배포
+3. Workers(또는 Vercel) 환경변수 `DATABASE_URL` 등록 후 재배포
 
 DB가 없을 때의 동작:
 - 로컬(`npm run dev`): `.data/programs.json`, `.data/alerts.jsonl` 사용

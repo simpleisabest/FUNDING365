@@ -1,0 +1,225 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "results": [
+    {
+      "scheme": "light",
+      "device": "mobile",
+      "file": "/workspace/FUNDING365/docs/screenshots/home-mobile-light.png",
+      "full": "/workspace/FUNDING365/docs/screenshots/home-mobile-light-full.png",
+      "theme": "light",
+      "darkClass": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "heading": "rgb(25, 31, 40)",
+      "minimum": {
+        "ratio": 3.71,
+        "text": "알림",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 130, 246)"
+      },
+      "cards": [
+        {
+          "background": "rgb(255, 255, 255)",
+          "color": "rgb(25, 31, 40)"
+        },
+        {
+          "background": "rgb(255, 255, 255)",
+          "color": "rgb(25, 31, 40)"
+        },
+        {
+          "background": "rgb(255, 255, 255)",
+          "color": "rgb(25, 31, 40)"
+        }
+      ]
+    },
+    {
+      "scheme": "light",
+      "device": "desktop",
+      "file": "/workspace/FUNDING365/docs/screenshots/home-desktop-light.png",
+      "full": "/workspace/FUNDING365/docs/screenshots/home-desktop-light-full.png",
+      "theme": "light",
+      "darkClass": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "heading": "rgb(25, 31, 40)",
+      "minimum": {
+        "ratio": 3.71,
+        "text": "알림 받기",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 130, 246)"
+      },
+      "cards": [
+        {
+          "background": "rgb(255, 255, 255)",
+          "color": "rgb(25, 31, 40)"
+        },
+        {
+          "background": "rgb(255, 255, 255)",
+          "color": "rgb(25, 31, 40)"
+        },
+        {
+          "background": "rgb(255, 255, 255)",
+          "color": "rgb(25, 31, 40)"
+        }
+      ]
+    },
+    {
+      "scheme": "dark",
+      "device": "mobile",
+      "file": "/workspace/FUNDING365/docs/screenshots/home-mobile-dark.png",
+      "full": "/workspace/FUNDING365/docs/screenshots/home-mobile-dark-full.png",
+      "theme": "light",
+      "darkClass": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "heading": "rgb(25, 31, 40)",
+      "minimum": {
+        "ratio": 3.71,
+        "text": "알림",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 130, 246)"
+      },
+      "cards": [
+        {
+          "background": "rgb(255, 255, 255)",
+          "color": "rgb(25, 31, 40)"
+        },
+        {
+          "background": "rgb(255, 255, 255)",
+          "color": "rgb(25, 31, 40)"
+        },
+        {
+          "background": "rgb(255, 255, 255)",
+          "color": "rgb(25, 31, 40)"
+        }
+      ]
+    },
+    {
+      "scheme": "dark",
+      "device": "desktop",
+      "file": "/workspace/FUNDING365/docs/screenshots/home-desktop-dark.png",
+      "full": "/workspace/FUNDING365/docs/screenshots/home-desktop-dark-full.png",
+      "theme": "light",
+      "darkClass": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "heading": "rgb(25, 31, 40)",
+      "minimum": {
+        "ratio": 3.71,
+        "text": "알림 받기",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 130, 246)"
+      },
+      "cards": [
+        {
+          "background": "rgb(255, 255, 255)",
+          "color": "rgb(25, 31, 40)"
+        },
+        {
+          "background": "rgb(255, 255, 255)",
+          "color": "rgb(25, 31, 40)"
+        },
+        {
+          "background": "rgb(255, 255, 255)",
+          "color": "rgb(25, 31, 40)"
+        }
+      ]
+    },
+    {
+      "scheme": "dark-toggle",
+      "device": "mobile",
+      "file": "/workspace/FUNDING365/docs/screenshots/home-mobile-dark-toggle.png",
+      "theme": "dark",
+      "darkClass": true,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "heading": "rgb(255, 255, 255)",
+      "body": "rgb(16, 19, 24)",
+      "minimum": {
+        "ratio": 5,
+        "text": "사업화·창업·서울신용보증재단예시",
+        "color": "rgb(139, 149, 161)",
+        "background": "rgb(32, 38, 48)"
+      }
+    },
+    {
+      "scheme": "dark-toggle",
+      "device": "desktop",
+      "file": "/workspace/FUNDING365/docs/screenshots/home-desktop-dark-toggle.png",
+      "theme": "dark",
+      "darkClass": true,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "heading": "rgb(255, 255, 255)",
+      "body": "rgb(16, 19, 24)",
+      "minimum": {
+        "ratio": 5,
+        "text": "사업화·창업·서울신용보증재단예시",
+        "color": "rgb(139, 149, 161)",
+        "background": "rgb(32, 38, 48)"
+      }
+    }
+  ],
+  "assetResults": [
+    {
+      "asset": "/favicon.ico",
+      "status": 200,
+      "type": "image/x-icon"
+    },
+    {
+      "asset": "/icon-192.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "asset": "/icon-512.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "asset": "/apple-touch-icon.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "asset": "/brand-logo.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "asset": "/manifest.webmanifest",
+      "status": 200,
+      "type": "application/manifest+json"
+    }
+  ],
+  "iconLinks": [
+    {
+      "rel": "manifest",
+      "href": "/manifest.webmanifest"
+    },
+    {
+      "rel": "shortcut icon",
+      "href": "/favicon.ico"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon-192.png"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon-512.png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    },
+    {
+      "rel": "mask-icon",
+      "href": "/icon-512.png"
+    }
+  ]
+}

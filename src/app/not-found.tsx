@@ -13,7 +13,7 @@ export default function NotFound() {
       </p>
       <Link
         href="/"
-        className="mt-2 inline-flex h-11 items-center rounded-md bg-brand px-5 text-[13.5px] font-semibold text-brand-fg"
+        className="mt-2 inline-flex h-11 items-center rounded-xl bg-brand px-5 text-[13.5px] font-semibold text-brand-fg"
       >
         지원사업 검색하기
       </Link>

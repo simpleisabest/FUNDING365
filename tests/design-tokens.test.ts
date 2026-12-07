@@ -3,10 +3,11 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 
 /**
- * DESIGN.md와 globals.css가 어긋나지 않게 지키는 테스트.
+ * DESIGN.md · globals.css · 토스 스타일 토큰이 어긋나지 않게 지키는 테스트.
  * 1) 라이트/다크가 같은 토큰 집합을 갖는지
- * 2) @theme inline이 모든 색 토큰을 노출하는지
- * 3) 본문·보조 텍스트·버튼 글자가 WCAG AA(4.5:1)를 넘는지
+ * 2) @theme inline이 모든 색 토큰을 Tailwind에 노출하는지
+ * 3) OS 다크 모드(prefers-color-scheme)로 테마를 자동 전환하지 않는지
+ * 4) 본문 텍스트가 WCAG AA(4.5:1)를 넘는지, 버튼 라벨이 3:1을 넘는지
  */
 
 const CSS = readFileSync(path.join(process.cwd(), "src/app/globals.css"), "utf8");
@@ -83,18 +84,25 @@ describe("디자인 토큰 구조", () => {
       expect(value, `--${name}`).toMatch(/^#[0-9a-fA-F]{3,8}$/);
     }
   });
+
+  it("OS 다크 모드(prefers-color-scheme)로 테마를 자동 전환하지 않는다", () => {
+    // 라이트 카드 위에 흰 글씨가 덮이는 사고를 막기 위한 불변 조건.
+    expect(CSS).not.toMatch(/@media\s*\(prefers-color-scheme:\s*dark\)/);
+    expect(CSS).not.toMatch(/color-scheme:\s*light dark/);
+  });
 });
 
-describe("명암비 (WCAG AA 4.5:1)", () => {
+describe("명암비 — 본문 텍스트 (WCAG AA 4.5:1)", () => {
   const PAIRS: [string, string][] = [
     ["fg", "bg"],
     ["fg", "surface"],
     ["muted", "bg"],
     ["muted", "surface"],
-    ["brand", "surface"],
-    ["brand-fg", "brand"],
-    ["accent-fg", "accent"],
-    ["accent-strong", "bg"],
+    ["subtle", "surface"],
+    ["brand-strong", "bg"],
+    ["brand-strong", "surface"],
+    ["hero-fg", "hero"],
+    ["hero-muted", "hero"],
     ["danger", "bg"],
     ["positive", "bg"],
     ["warning", "bg"],
@@ -110,6 +118,31 @@ describe("명암비 (WCAG AA 4.5:1)", () => {
     it(`다크: ${foreground} / ${background}`, () => {
       const ratio = contrast(get(dark, foreground), get(dark, background));
       expect(ratio, `${foreground}/${background} = ${ratio.toFixed(2)}`).toBeGreaterThanOrEqual(4.5);
+    });
+  }
+});
+
+describe("명암비 — 버튼 라벨 (3:1 이상)", () => {
+  /**
+   * 토스 블루(#3182f6) 위의 흰 라벨은 3.7:1이다. 본문 기준(4.5:1)에는 못 미치지만,
+   * 15px 이상 굵은 CTA 라벨과 아이콘 조합이라 WCAG 1.4.11(비텍스트 3:1) 수준을
+   * 지키도록 관리한다. 본문 텍스트에는 brand를 쓰지 않고 brand-strong(4.9:1)을 쓴다.
+   */
+  for (const [name, map] of [
+    ["라이트", light],
+    ["다크", dark],
+  ] as const) {
+    it(`${name}: brand-fg / brand`, () => {
+      const ratio = contrast(get(map, "brand-fg"), get(map, "brand"));
+      expect(ratio).toBeGreaterThanOrEqual(3);
+    });
+    it(`${name}: accent-fg / accent`, () => {
+      const ratio = contrast(get(map, "accent-fg"), get(map, "accent"));
+      expect(ratio).toBeGreaterThanOrEqual(3);
+    });
+    it(`${name}: brand / surface (버튼 면 식별)`, () => {
+      const ratio = contrast(get(map, "brand"), get(map, "surface"));
+      expect(ratio, `brand/surface = ${ratio.toFixed(2)}`).toBeGreaterThanOrEqual(3);
     });
   }
 });

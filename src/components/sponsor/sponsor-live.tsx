@@ -45,7 +45,7 @@ function subscribeStorage(onChange: () => void) {
 }
 
 const inputClass =
-  "min-h-10 rounded-md border border-line bg-surface px-3 py-2 text-[14px] text-fg outline-none focus:border-focus";
+  "min-h-10 rounded-xl bg-surface-2 px-3 py-2 text-[14px] text-fg outline-none focus:border-focus";
 
 export function SponsorLive({ slot, initialBoard, initialMy, initialServerNow, durable }: Props) {
   const [board, setBoard] = useState(initialBoard);
@@ -168,14 +168,14 @@ export function SponsorLive({ slot, initialBoard, initialMy, initialServerNow, d
 
   return (
     <div className="grid gap-5 lg:grid-cols-[1.05fr_1fr] lg:items-start">
-      <section aria-label="입찰 현황" className="rounded-lg border border-line bg-surface p-5 shadow-card">
+      <section aria-label="입찰 현황" className="card-toss p-5 shadow-card">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <p className="text-[12px] font-bold tracking-[0.04em] text-accent-strong">{monthLabel(board.month)} 게재분</p>
           <span className="rounded-full bg-surface-2 px-2.5 py-1 text-[12px] font-semibold text-brand">{phaseLabel(board.phase)}</span>
         </div>
 
         <dl className="mt-4 grid gap-2.5 sm:grid-cols-2">
-          <div className="rounded-md border border-line bg-surface-2/60 p-4">
+          <div className="rounded-xl border border-line bg-surface-2/60 p-4">
             <dt className="text-[12px] font-semibold text-muted">현재 1위 입찰가</dt>
             <dd className="mt-1 text-[24px] leading-tight font-extrabold tabular-nums text-fg">
               {board.highestBidKrw === null ? "입찰 없음" : formatKrw(board.highestBidKrw)}
@@ -184,7 +184,7 @@ export function SponsorLive({ slot, initialBoard, initialMy, initialServerNow, d
               최저 입찰가 {formatKrw(board.reservePriceKrw)} · 다음 최소 {formatKrw(nextMinimum)}
             </p>
           </div>
-          <div className="rounded-md border border-line bg-surface-2/60 p-4">
+          <div className="rounded-xl border border-line bg-surface-2/60 p-4">
             <dt className="text-[12px] font-semibold text-muted">입찰 마감까지</dt>
             <dd aria-live="polite" className="mt-1 text-[24px] leading-tight font-extrabold tabular-nums text-fg">
               {remainingMs === null ? "—" : closed ? "마감" : formatRemaining(remainingMs)}
@@ -193,7 +193,7 @@ export function SponsorLive({ slot, initialBoard, initialMy, initialServerNow, d
           </div>
         </dl>
 
-        <div className="mt-4 rounded-md border border-line p-4">
+        <div className="mt-4 rounded-xl border border-line p-4">
           <p className="text-[12px] font-semibold text-muted">내 입찰</p>
           {my.hasBid ? (
             <p className="mt-1 text-[14px] font-semibold text-fg">
@@ -215,7 +215,7 @@ export function SponsorLive({ slot, initialBoard, initialMy, initialServerNow, d
         </div>
 
         {board.phase === "HOUSE" || board.highestBidKrw === null ? (
-          <div className="mt-4 rounded-md border border-dashed border-line-strong bg-surface-2/50 p-4">
+          <div className="mt-4 rounded-xl border border-dashed border-line-strong bg-surface-2/50 p-4">
             <p className="text-[11px] font-bold tracking-[0.04em] text-muted">{board.houseAd.label}</p>
             <p className="mt-1 text-[14px] font-bold text-fg">{board.houseAd.title}</p>
             <p className="mt-1 text-[12.5px] leading-relaxed text-muted">{board.houseAd.body}</p>
@@ -232,14 +232,14 @@ export function SponsorLive({ slot, initialBoard, initialMy, initialServerNow, d
         </p>
       </section>
 
-      <section aria-label="입찰서" className="rounded-lg border border-line bg-surface p-5 shadow-card">
+      <section aria-label="입찰서" className="card-toss p-5 shadow-card">
         <h2 className="text-[17px] font-bold text-fg">이 자리에 입찰하기</h2>
         <p className="mt-1 text-[13px] leading-relaxed text-muted">
           1개월 계약입니다. 입찰은 청약의 유인이며, 계약은 운영자의 업종 검수와 결제 확인 후에 성립합니다.
         </p>
 
         {!durable ? (
-          <p className="mt-4 rounded-md border border-warning/30 bg-warning/10 p-3 text-[12.5px] leading-relaxed text-warning">
+          <p className="mt-4 rounded-2xl bg-warning/14 p-3 text-[12.5px] leading-relaxed text-warning">
             지금은 미리보기 모드입니다. 입찰 저장소(Postgres)가 연결되면 이 화면에서 바로 접수됩니다. 그 전에는
             simpleisabest@gmail.com 으로 문의해 주세요.
           </p>
@@ -281,7 +281,7 @@ export function SponsorLive({ slot, initialBoard, initialMy, initialServerNow, d
           </label>
 
           <button
-            className="inline-flex h-11 items-center justify-center rounded-md bg-brand px-4 text-[14px] font-semibold text-brand-fg disabled:opacity-55"
+            className="inline-flex h-11 items-center justify-center rounded-xl bg-brand px-4 text-[14px] font-semibold text-brand-fg disabled:opacity-55"
             disabled={!durable || submitting || closed}
             type="submit"
           >
@@ -289,7 +289,7 @@ export function SponsorLive({ slot, initialBoard, initialMy, initialServerNow, d
           </button>
         </form>
 
-        {notice ? <p className="mt-3 rounded-md bg-surface-2 p-3 text-[12.5px] leading-relaxed text-muted">{notice}</p> : null}
+        {notice ? <p className="mt-3 rounded-xl bg-surface-2 p-3 text-[12.5px] leading-relaxed text-muted">{notice}</p> : null}
         {errors.length > 0 && notice === null ? (
           <p className="mt-3 text-[12px] text-danger">입력한 내용을 확인해 주세요.</p>
         ) : null}

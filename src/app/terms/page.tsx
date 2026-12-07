@@ -116,7 +116,7 @@ export default function TermsPage() {
         </section>
       </div>
 
-      <div className="mt-10 rounded-md bg-surface-2 px-4 py-3 text-[12.5px] leading-relaxed text-muted">
+      <div className="mt-10 rounded-xl bg-surface-2 px-4 py-3 text-[12.5px] leading-relaxed text-muted">
         <p>
           상호 {siteConfig.company.name} · 대표 {siteConfig.company.ceo} · 사업자등록번호{" "}
           {siteConfig.company.businessNumber} · 통신판매업 {siteConfig.company.mailOrderNumber}

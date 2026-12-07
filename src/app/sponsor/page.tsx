@@ -57,7 +57,7 @@ export default async function SponsorPage() {
           </p>
 
           {!overview.durable ? (
-            <p className="mt-5 rounded-md border border-warning/30 bg-warning/10 p-3.5 text-[13px] leading-relaxed text-warning">
+            <p className="mt-5 rounded-2xl bg-warning/14 p-3.5 text-[13px] leading-relaxed text-warning">
               지금은 입찰 저장소가 연결되기 전의 미리보기입니다. 화면과 규칙은 그대로 동작하지만 실제 입찰 접수는
               저장소 연결 후에 열립니다. 광고 문의는 {SITE_CONTACT_EMAIL} 로 보내 주세요.
             </p>
@@ -69,7 +69,7 @@ export default async function SponsorPage() {
         <h2 className="text-[22px] font-extrabold tracking-[-0.02em] text-fg">입찰 가능한 자리</h2>
         <ul className="mt-4 grid gap-4 md:grid-cols-2">
           {overview.slots.map(({ slot, board }) => (
-            <li className="flex flex-col rounded-lg border border-line bg-surface p-5 shadow-card" key={slot.id}>
+            <li className="flex flex-col card-toss p-5 shadow-card" key={slot.id}>
               <div className="flex items-start justify-between gap-2">
                 <h3 className="text-[16px] font-bold text-fg">{slot.name}</h3>
                 <span className="shrink-0 rounded-full bg-surface-2 px-2.5 py-1 text-[11px] font-semibold text-brand">
@@ -99,7 +99,7 @@ export default async function SponsorPage() {
                 </div>
               </dl>
               <Link
-                className="mt-5 inline-flex h-10 items-center justify-center rounded-md bg-brand px-4 text-[13.5px] font-semibold text-brand-fg hover:opacity-90"
+                className="mt-5 inline-flex h-10 items-center justify-center rounded-xl bg-brand px-4 text-[13.5px] font-semibold text-brand-fg hover:opacity-90"
                 href={`/sponsor/${slot.id}`}
               >
                 {board.highestBidKrw === null ? `${formatKrw(slot.reservePriceKrw)}부터 입찰하기` : "현황 보고 입찰하기"}
@@ -113,7 +113,7 @@ export default async function SponsorPage() {
         <h2 className="text-[22px] font-extrabold tracking-[-0.02em] text-fg">진행 순서</h2>
         <ol className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {flow.map((item) => (
-            <li className="rounded-lg border border-line bg-surface p-4" key={item.step}>
+            <li className="card-toss p-4" key={item.step}>
               <p className="text-[11px] font-bold tracking-[0.04em] text-accent-strong">{item.step}</p>
               <p className="mt-1.5 text-[14.5px] font-bold text-fg">{item.title}</p>
               <p className="mt-1.5 text-[12.5px] leading-relaxed text-muted">{item.body}</p>
@@ -123,7 +123,7 @@ export default async function SponsorPage() {
       </section>
 
       <section className="container-page mt-10 md:mt-12" id="terms">
-        <div className="rounded-lg border border-line bg-surface p-6 shadow-card">
+        <div className="card-toss p-6 shadow-card">
           <h2 className="text-[18px] font-bold text-fg">월간 스폰서 슬롯 배정 약관 · 고지</h2>
           <p className="mt-1 text-[11.5px] text-muted">고지 버전 funding365-sponsor-terms-2026-12-05 · 시행 2026-12-05</p>
           <ol className="mt-4 grid list-decimal gap-2.5 pl-5 text-[12.5px] leading-relaxed text-muted">

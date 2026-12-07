@@ -156,7 +156,7 @@ export function AlertForm({ formId, source, onSuccess }: AlertFormProps) {
         </div>
         <Link
           href={status.previewUrl}
-          className="inline-flex h-11 items-center gap-1.5 rounded-md bg-brand px-5 text-sm font-semibold text-brand-fg transition-colors hover:opacity-90"
+          className="inline-flex h-11 items-center gap-1.5 rounded-xl bg-brand px-5 text-[14px] font-bold text-brand-fg hover:bg-brand-strong transition-colors hover:opacity-90"
         >
           지금 확인하기
           <ArrowRight aria-hidden className="size-4" />
@@ -181,7 +181,7 @@ export function AlertForm({ formId, source, onSuccess }: AlertFormProps) {
       {status.kind === "error" && (
         <p
           role="alert"
-          className="rounded-md border border-danger/30 bg-danger/8 px-3.5 py-2.5 text-sm text-danger"
+          className="rounded-xl bg-danger/12 px-3.5 py-2.5 text-[13.5px] font-medium text-danger"
         >
           {status.message}
         </p>
@@ -228,7 +228,7 @@ export function AlertForm({ formId, source, onSuccess }: AlertFormProps) {
             id={fieldId("region")}
             value={region}
             onChange={(event) => setRegion(event.target.value as Region)}
-            className="h-12 w-full appearance-none rounded-md border border-line bg-surface px-3.5 text-sm outline-none focus:border-brand"
+            className="h-12 w-full appearance-none rounded-xl border border-transparent bg-surface-2 px-4 text-[14px] font-medium outline-none focus:border-brand"
           >
             {REGIONS.map((option) => (
               <option key={option} value={option}>
@@ -246,7 +246,7 @@ export function AlertForm({ formId, source, onSuccess }: AlertFormProps) {
             id={fieldId("age")}
             value={ageBand}
             onChange={(event) => setAgeBand(event.target.value as AgeBand | "")}
-            className="h-12 w-full appearance-none rounded-md border border-line bg-surface px-3.5 text-sm outline-none focus:border-brand"
+            className="h-12 w-full appearance-none rounded-xl border border-transparent bg-surface-2 px-4 text-[14px] font-medium outline-none focus:border-brand"
           >
             <option value="">선택 안 함</option>
             {AGE_OPTIONS.map((option) => (
@@ -296,7 +296,7 @@ export function AlertForm({ formId, source, onSuccess }: AlertFormProps) {
           onChange={(event) => setIndustry(event.target.value)}
           maxLength={40}
           placeholder="예: 카페, 온라인 쇼핑몰, 제조"
-          className="h-12 w-full rounded-md border border-line bg-surface px-3.5 text-sm outline-none placeholder:text-muted/70 focus:border-brand"
+          className="h-12 w-full rounded-xl border border-transparent bg-surface-2 px-4 text-[14px] outline-none placeholder:text-subtle focus:border-brand"
         />
       </div>
 
@@ -315,8 +315,8 @@ export function AlertForm({ formId, source, onSuccess }: AlertFormProps) {
           aria-invalid={Boolean(errors.phone)}
           aria-describedby={errors.phone ? fieldId("phone-error") : fieldId("phone-help")}
           className={cn(
-            "h-12 w-full rounded-md border bg-surface px-3.5 text-sm tabular-nums outline-none placeholder:text-muted/70 focus:border-brand",
-            errors.phone ? "border-danger" : "border-line",
+            "h-12 w-full rounded-xl border bg-surface-2 px-4 text-[14px] tabular-nums outline-none placeholder:text-subtle focus:border-brand",
+            errors.phone ? "border-danger" : "border-transparent",
           )}
         />
         {errors.phone ? (
@@ -330,7 +330,7 @@ export function AlertForm({ formId, source, onSuccess }: AlertFormProps) {
         )}
       </div>
 
-      <div className="flex flex-col gap-2.5 rounded-md border border-line bg-surface-2/60 p-3.5">
+      <div className="flex flex-col gap-2.5 rounded-xl bg-surface-2 p-3.5">
         <label className="flex items-start gap-2 text-[13px] leading-relaxed">
           <input
             type="checkbox"
@@ -373,7 +373,7 @@ export function AlertForm({ formId, source, onSuccess }: AlertFormProps) {
       <button
         type="submit"
         disabled={isLoading}
-        className="inline-flex h-13 min-h-12 w-full items-center justify-center gap-2 rounded-md bg-accent px-5 text-[15px] font-bold text-accent-fg transition-opacity hover:opacity-90 disabled:opacity-70"
+        className="inline-flex h-14 min-h-14 w-full items-center justify-center gap-2 rounded-2xl bg-brand px-5 text-[15.5px] font-bold text-brand-fg transition-colors hover:bg-brand-strong disabled:opacity-70"
       >
         {isLoading ? (
           <>

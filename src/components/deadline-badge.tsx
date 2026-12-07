@@ -2,12 +2,12 @@ import { getDeadlineInfo, type DeadlineInfo } from "@/lib/dates";
 import { cn } from "@/lib/cn";
 
 const TONE_CLASS: Record<DeadlineInfo["tone"], string> = {
-  urgent: "border-danger/25 bg-danger/10 text-danger",
-  soon: "border-warning/25 bg-warning/10 text-warning",
-  normal: "border-line bg-surface-2 text-muted",
-  always: "border-positive/25 bg-positive/10 text-positive",
-  upcoming: "border-info/25 bg-info/10 text-info",
-  closed: "border-line bg-surface-2 text-muted line-through",
+  urgent: "bg-danger/12 text-danger",
+  soon: "bg-warning/14 text-warning",
+  normal: "bg-surface-2 text-muted",
+  always: "bg-positive/12 text-positive",
+  upcoming: "bg-brand-soft text-brand-strong",
+  closed: "bg-surface-2 text-subtle line-through",
 };
 
 export function DeadlineBadge({
@@ -24,7 +24,7 @@ export function DeadlineBadge({
   return (
     <span
       className={cn(
-        "inline-flex h-6 min-w-14 items-center justify-center rounded-full border px-2 text-[12px] font-bold tabular-nums",
+        "inline-flex h-6 min-w-12 items-center justify-center rounded-full px-2 text-[11.5px] font-bold tabular-nums",
         TONE_CLASS[info.tone],
         className,
       )}

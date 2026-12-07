@@ -35,3 +35,12 @@ yarn-error.log*
 
 # vercel
 .vercel
+
+# cloudflare workers (opennext)
+/.open-next/
+/.wrangler/
+.dev.vars
+
+# local build artifacts
+/.stale-*
+docs/screenshots/*-full.png

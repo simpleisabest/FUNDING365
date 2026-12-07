@@ -4,9 +4,10 @@ import { Moon, Sun } from "lucide-react";
 
 /**
  * 라이트/다크 토글.
- * 아이콘은 CSS(`dark:` 변형)로 바꾸고, 상태는 DOM 클래스에서 직접 읽는다.
- * React 상태로 테마를 들고 있으면 첫 페인트 전에 확정된 값과 어긋나
- * 하이드레이션 불일치가 생기기 때문이다.
+ *
+ * 사이트의 기본은 라이트다. OS 다크 모드여도 자동으로 바뀌지 않고,
+ * 사용자가 이 버튼으로 켠 경우에만 .dark 가 붙는다(저장됨).
+ * 아이콘은 CSS(`dark:` 변형)로 바꾸고 상태는 DOM 클래스에서 읽는다.
  */
 export function ThemeToggle() {
   function toggle() {
@@ -28,7 +29,7 @@ export function ThemeToggle() {
       onClick={toggle}
       aria-label="다크 모드와 라이트 모드 전환"
       title="다크 모드 / 라이트 모드"
-      className="inline-flex size-10 items-center justify-center rounded-full border border-line bg-surface text-muted transition-colors hover:border-line-strong hover:text-fg"
+      className="inline-flex size-10 items-center justify-center rounded-full bg-surface-2 text-muted transition-colors hover:bg-surface-3 hover:text-fg"
     >
       <Moon aria-hidden className="size-[18px] dark:hidden" strokeWidth={2} />
       <Sun aria-hidden className="hidden size-[18px] dark:block" strokeWidth={2} />

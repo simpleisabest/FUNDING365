@@ -36,7 +36,7 @@ export function AlertDialog({
         onClick={open}
         className={cn(
           variant === "header"
-            ? "inline-flex h-10 items-center gap-1.5 rounded-full bg-accent px-4 text-[13px] font-bold text-accent-fg transition-opacity hover:opacity-90"
+            ? "inline-flex h-10 items-center gap-1.5 rounded-full bg-brand px-3.5 text-[13px] font-bold text-brand-fg transition-colors hover:bg-brand-strong active:scale-[0.98]"
             : "inline-flex items-center gap-1.5 text-sm font-semibold text-brand underline underline-offset-2",
         )}
       >
@@ -51,7 +51,7 @@ export function AlertDialog({
         onClick={(event) => {
           if (event.target === dialogRef.current) close();
         }}
-        className="fixed inset-0 m-auto max-h-[92dvh] w-[min(calc(100%-1.5rem),560px)] rounded-xl border border-line bg-surface p-0 text-fg shadow-lift backdrop:bg-black/55 backdrop:backdrop-blur-[2px] max-sm:inset-x-0 max-sm:top-auto max-sm:bottom-0 max-sm:m-0 max-sm:w-full max-sm:max-h-[94dvh] max-sm:rounded-t-2xl max-sm:rounded-b-none"
+        className="fixed inset-0 m-auto max-h-[92dvh] w-[min(calc(100%-1.5rem),560px)] rounded-3xl border-0 bg-surface p-0 text-fg shadow-lift backdrop:bg-black/55 backdrop:backdrop-blur-[2px] max-sm:inset-x-0 max-sm:top-auto max-sm:bottom-0 max-sm:m-0 max-sm:w-full max-sm:max-h-[94dvh] max-sm:rounded-t-3xl max-sm:rounded-b-none"
       >
         <div className="flex max-h-[92dvh] flex-col max-sm:max-h-[94dvh]">
           <header className="flex items-start justify-between gap-4 border-b border-line px-5 py-4">
@@ -67,7 +67,7 @@ export function AlertDialog({
               type="button"
               onClick={close}
               aria-label="알림 신청 창 닫기"
-              className="-mt-1 -mr-1 inline-flex size-9 shrink-0 items-center justify-center rounded-full text-muted hover:bg-surface-2 hover:text-fg"
+              className="-mt-1 -mr-1 inline-flex size-9 shrink-0 items-center justify-center rounded-full text-subtle hover:bg-surface-2 hover:text-fg"
             >
               <X aria-hidden className="size-4.5" />
             </button>

@@ -47,8 +47,8 @@ export default async function AboutPage() {
               body: "‘확정 지급’, ‘100% 선정’ 같은 표현을 쓰지 않습니다. 심사는 기관이 합니다.",
             },
           ].map((item) => (
-            <li key={item.title} className="rounded-lg border border-line bg-surface p-4">
-              <span className="inline-grid size-8 place-items-center rounded-md bg-brand-soft text-brand">
+            <li key={item.title} className="card-toss p-4">
+              <span className="inline-grid size-8 place-items-center rounded-xl bg-brand-soft text-brand">
                 {item.icon}
               </span>
               <p className="mt-2.5 text-[14px] font-bold">{item.title}</p>
@@ -71,7 +71,7 @@ export default async function AboutPage() {
           <SampleNotice origin={collection.origin} sources={collection.sources} />
         </div>
 
-        <div className="mt-4 overflow-hidden rounded-lg border border-line">
+        <div className="mt-4 overflow-hidden rounded-2xl border border-line">
           <table className="w-full text-left text-[13.5px]">
             <thead className="bg-surface-2 text-[12px] text-muted">
               <tr>
@@ -130,7 +130,7 @@ export default async function AboutPage() {
         </ul>
       </section>
 
-      <section aria-labelledby="next" className="mt-12 rounded-lg border border-line bg-surface-2/60 p-5">
+      <section aria-labelledby="next" className="mt-12 rounded-2xl bg-surface-2/60 p-5">
         <h2 id="next" className="text-[16px] font-bold">
           지원금을 찾았다면, 다음 단계
         </h2>
