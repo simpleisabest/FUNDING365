@@ -63,8 +63,11 @@ export default async function AboutPage() {
           데이터 출처와 수집 상태
         </h2>
         <p className="mt-2 text-[14px] leading-relaxed text-muted">
-          아래 공공데이터를 수집 대상으로 합니다. 수집은 하루 한 번 스케줄러가 실행하며, 각
-          기관의 이용약관과 공공데이터 활용 조건을 따릅니다.
+          지원금365는 중소벤처기업부 <strong className="text-fg">기업마당</strong>에 공개된
+          지원사업 공고 목록·상세를 하루 한 번 자동으로 읽어 정리합니다(인증키·유료 API 없이
+          동작하는 0원 레이더). 수집은 마감된 공고를 제외하고, 모든 공고에 공식 원문 링크를
+          함께 표시합니다. 각 기관의 이용약관과 공공데이터 활용 조건을 따르며, 원문을 복제하지
+          않고 제목·기관·기간·링크와 짧은 요약만 담습니다.
         </p>
 
         <div className="mt-4">
@@ -85,10 +88,12 @@ export default async function AboutPage() {
                 <tr key={source.id}>
                   <td className="px-4 py-3 font-medium">{source.label}</td>
                   <td className="px-4 py-3 text-muted">
-                    {source.configured ? (
-                      <span className="text-positive">키 설정됨</span>
+                    {source.itemCount > 0 ? (
+                      <span className="text-positive">수집 중</span>
+                    ) : source.configured ? (
+                      "키 설정됨"
                     ) : (
-                      "API 키 미설정"
+                      "미연동"
                     )}
                   </td>
                   <td className="px-4 py-3 text-muted tabular-nums">{source.itemCount}건</td>
@@ -105,15 +110,15 @@ export default async function AboutPage() {
         </h2>
         <div className="mt-3 flex flex-col gap-3 text-[14px] leading-relaxed text-muted">
           <p>
-            공공데이터 API 키가 연결되기 전까지 화면에는 <strong className="text-fg">샘플 공고</strong>
-            가 표시됩니다. 샘플은 서비스 구조를 확인하기 위한 예시이며, 실제 공고·마감일과
-            무관합니다. 카드와 상세 페이지에 항상 ‘샘플’ 표시가 붙습니다.
+            지금 화면의 공고는 기업마당에서 수집한 <strong className="text-fg">실제 공고</strong>
+            입니다. 수집이 한 번도 성공하지 못한 경우에만 화면을 확인하기 위한
+            <strong className="text-fg"> 샘플 공고</strong>가 대신 표시되고, 카드와 상세
+            페이지에 항상 ‘예시’ 표시가 붙습니다. 샘플은 실제 공고·마감일과 무관합니다.
           </p>
           <p>
-            실제 API가 연결되어 수집 데이터가 1건이라도 들어오면 샘플은 목록에서 사라지고 실제
-            공고가 표시됩니다. 샘플 상세 페이지는 검색엔진에 노출되지 않도록
+            샘플 상세 페이지는 검색엔진에 노출되지 않도록
             <code className="mx-1 rounded bg-surface-2 px-1 py-0.5 text-[12px]">noindex</code>
-            처리되어 있습니다.
+            처리되어 있고, 수집 데이터가 1건이라도 들어오면 목록에서 사라집니다.
           </p>
         </div>
       </section>

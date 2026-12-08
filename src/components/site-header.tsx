@@ -14,10 +14,11 @@ export function SiteHeader() {
           className="ml-4 hidden items-center gap-1 text-[14px] font-semibold text-muted md:flex"
         >
           {[
+            { href: "/match", label: "자격 매칭" },
             { href: "/?sort=deadline", label: "마감 임박" },
             { href: "/?sort=new", label: "신규 공고" },
+            { href: "/blog", label: "블로그" },
             { href: "/saved", label: "저장한 공고" },
-            { href: "/about", label: "서비스 안내" },
           ].map((item) => (
             <Link
               key={item.href}

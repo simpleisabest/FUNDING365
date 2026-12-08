@@ -93,6 +93,8 @@ export interface Program {
   source: SourceId;
   /** 공식 원문 신청/공고 링크 */
   sourceUrl: string;
+  /** 공고가 안내하는 실제 온라인 접수 페이지 (없으면 원문 링크를 쓴다) */
+  applicationUrl?: string;
   category: Category;
   targets: Target[];
   regions: Region[];
@@ -107,6 +109,14 @@ export interface Program {
   ageMax?: number;
   industries?: string[];
   tags?: string[];
+  /** 공고문에서 확인한 창업연차 상한(년). 확인하지 못했으면 비어 있다. */
+  yearsMax?: number;
+  /** 공고문에서 확인한 연매출 상한(억원). 확인하지 못했으면 비어 있다. */
+  revenueMaxEok?: number;
+  /** 공고문에서 확인한 상시근로자 상한(명). 확인하지 못했으면 비어 있다. */
+  employeesMax?: number;
+  /** 대상이 키워드 추정인지. true면 "대상은 공고문 확인"으로 안내한다. */
+  targetsInferred?: boolean;
   dataOrigin: DataOrigin;
   /** 수집기가 마지막으로 원본을 확인한 시각 (ISO) */
   collectedAt: string;

@@ -1,0 +1,210 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { ArrowLeft, ArrowRight, Clock3 } from "lucide-react";
+import { PostArticle } from "@/components/blog/post-article";
+import { FamilyCards } from "@/components/blog/family-cards";
+import { HashtagChips } from "@/components/blog/hashtag-chips";
+import { getAllPosts, getPost, relatedPosts } from "@/lib/blog/posts";
+import { formatDate } from "@/lib/dates";
+import { siteConfig } from "@/lib/site";
+
+interface BlogPostPageProps {
+  params: Promise<{ slug: string }>;
+}
+
+export function generateStaticParams() {
+  return getAllPosts().map((post) => ({ slug: post.slug }));
+}
+
+export async function generateMetadata({ params }: BlogPostPageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const post = getPost(slug);
+  if (!post) return { title: "글을 찾을 수 없습니다" };
+
+  const url = `${siteConfig.url}/blog/${post.slug}`;
+  return {
+    title: post.title,
+    description: post.description,
+    alternates: { canonical: `/blog/${post.slug}` },
+    openGraph: {
+      type: "article",
+      title: post.title,
+      description: post.description,
+      url,
+      publishedTime: post.publishedAt,
+      modifiedTime: post.updatedAt,
+      tags: post.tags,
+      images: [{ url: post.cover.src, width: 1200, height: 675, alt: post.cover.alt }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.title,
+      description: post.description,
+      images: [post.cover.src],
+    },
+  };
+}
+
+export default async function BlogPostPage({ params }: BlogPostPageProps) {
+  const { slug } = await params;
+  const post = getPost(slug);
+  if (!post) notFound();
+
+  const base = siteConfig.url.replace(/\/$/, "");
+  const url = `${base}/blog/${post.slug}`;
+  const related = relatedPosts(post.slug);
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": `${url}#article`,
+        headline: post.title,
+        description: post.description,
+        image: [`${base}${post.cover.src}`],
+        datePublished: post.publishedAt,
+        dateModified: post.updatedAt,
+        inLanguage: "ko-KR",
+        keywords: post.tags.join(", "),
+        articleSection: "지원사업 준비",
+        author: { "@type": "Organization", name: siteConfig.company.name, url: base },
+        publisher: {
+          "@type": "Organization",
+          name: siteConfig.company.name,
+          url: base,
+          logo: { "@type": "ImageObject", url: `${base}/icon-512.png` },
+        },
+        mainEntityOfPage: { "@type": "WebPage", "@id": url },
+        isAccessibleForFree: true,
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "홈", item: `${base}/` },
+          { "@type": "ListItem", position: 2, name: "블로그", item: `${base}/blog` },
+          { "@type": "ListItem", position: 3, name: post.title, item: url },
+        ],
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${url}#faq`,
+        mainEntity: post.faq.map((item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: { "@type": "Answer", text: item.answer },
+        })),
+      },
+    ],
+  };
+
+  return (
+    <div className="pb-[84px] md:pb-4">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <div className="container-page pt-3 md:pt-6">
+        <nav aria-label="위치" className="flex items-center gap-1 text-[12.5px] text-subtle">
+          <Link href="/" className="hover:text-fg">
+            홈
+          </Link>
+          <span aria-hidden>/</span>
+          <Link href="/blog" className="hover:text-fg">
+            블로그
+          </Link>
+        </nav>
+
+        <article className="mt-3 overflow-hidden rounded-3xl bg-surface shadow-card">
+          <div className="relative aspect-[16/9] w-full bg-surface-2">
+            <Image
+              src={post.cover.src}
+              alt={post.cover.alt}
+              width={1200}
+              height={675}
+              unoptimized
+              priority
+              className="h-full w-full object-cover"
+            />
+          </div>
+
+          <header className="px-5 pt-5 md:px-8 md:pt-7">
+            <div className="flex flex-wrap items-center gap-2 text-[12.5px] text-subtle">
+              <span className="rounded-full bg-brand-soft px-2.5 py-1 font-bold text-brand-strong">
+                {post.tags[0]}
+              </span>
+              <span className="inline-flex items-center gap-1">
+                <Clock3 aria-hidden className="size-3.5" />
+                {post.readingMinutes}분 읽기
+              </span>
+              <time dateTime={post.publishedAt}>{formatDate(post.publishedAt)}</time>
+              {post.updatedAt !== post.publishedAt && (
+                <span>· 수정 {formatDate(post.updatedAt)}</span>
+              )}
+            </div>
+
+            <h1 className="mt-3 text-[24px] leading-[1.38] font-extrabold tracking-[-0.03em] text-fg md:text-[30px]">
+              {post.title}
+            </h1>
+            <p className="mt-2 text-[14px] leading-relaxed text-muted md:text-[15px]">
+              {post.description}
+            </p>
+          </header>
+
+          <div className="px-5 py-6 md:px-8 md:py-8">
+            <PostArticle post={post} />
+
+            <div className="mt-7 border-t border-line pt-5">
+              <HashtagChips tags={post.tags} />
+            </div>
+
+            <p className="mt-5 rounded-2xl bg-surface-2 px-4 py-3 text-[12px] leading-relaxed text-subtle">
+              이 글은 일반적인 준비 방법을 정리한 안내이며, 특정 공고의 지원 자격이나 선정을 보장하지
+              않습니다. 지원 여부는 각 공고문 원문과 주관기관의 판단을 따릅니다.
+            </p>
+          </div>
+        </article>
+
+        <div className="mt-3">
+          <FamilyCards />
+        </div>
+
+        {related.length > 0 && (
+          <section aria-labelledby="related-title" className="card-toss mt-3 p-5 md:p-6">
+            <h2 id="related-title" className="text-[17px] font-extrabold text-fg">
+              함께 읽으면 좋은 글
+            </h2>
+            <ul className="mt-3 flex flex-col divide-y divide-line">
+              {related.map((item) => (
+                <li key={item.slug}>
+                  <Link
+                    href={`/blog/${item.slug}`}
+                    className="flex items-start justify-between gap-3 py-3 text-[14.5px] font-bold text-fg hover:text-brand-strong"
+                  >
+                    <span>{item.title}</span>
+                    <ArrowRight aria-hidden className="mt-1 size-4 shrink-0 text-subtle" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
+          <Link
+            href="/blog"
+            className="inline-flex h-11 items-center gap-1.5 rounded-xl bg-surface-2 px-4 text-[13.5px] font-bold text-fg hover:bg-surface-3"
+          >
+            <ArrowLeft aria-hidden className="size-4" />
+            글 목록
+          </Link>
+          <Link href="/blog/credits" className="text-[12.5px] text-subtle underline underline-offset-2">
+            이미지 출처·라이선스
+          </Link>
+        </div>
+      </div>
+    </div>
+  );
+}

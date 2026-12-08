@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1260" width="900" height="1260" role="img" aria-label="마감 관리 타임라인: D-30 공고 확인, D-14 서류 발급, D-7 계획서 초안, D-1 최종 점검, D-DAY 접수">
+  <rect width="900" height="1260" fill="#ffffff"/>
+  <text x="56" y="86" font-family="Noto Sans CJK KR, sans-serif" font-size="40" font-weight="800" fill="#191f28">마감은 D-14에 끝내세요</text>
+  <text x="56" y="132" font-family="Noto Sans CJK KR, sans-serif" font-size="24" fill="#4e5968">하루 전에 몰리면 증빙·수정에서 대부분 탈락합니다.</text>
+
+  <line x1="112" y1="196" x2="112" y2="1120" stroke="#e5e8eb" stroke-width="8" stroke-linecap="round"/>
+
+  <g font-family="Noto Sans CJK KR, sans-serif">
+    <g>
+      <circle cx="112" cy="216" r="20" fill="#3182f6"/>
+      <text x="158" y="212" font-size="34" font-weight="800" fill="#1b64da">D-30</text>
+      <text x="158" y="256" font-size="27" font-weight="700" fill="#191f28">공고 찾기</text>
+      <text x="158" y="294" font-size="23" fill="#4e5968">마감일·자격 요건, 첨부 공고문까지</text>
+    </g>
+    <g>
+      <circle cx="112" cy="404" r="20" fill="#3182f6"/>
+      <text x="158" y="400" font-size="34" font-weight="800" fill="#1b64da">D-14</text>
+      <text x="158" y="444" font-size="27" font-weight="700" fill="#191f28">서류 발급</text>
+      <text x="158" y="482" font-size="23" fill="#4e5968">증명서·가입내역, 누락 서류 점검</text>
+    </g>
+    <g>
+      <circle cx="112" cy="592" r="20" fill="#3182f6"/>
+      <text x="158" y="588" font-size="34" font-weight="800" fill="#1b64da">D-7</text>
+      <text x="158" y="632" font-size="27" font-weight="700" fill="#191f28">계획서 초안</text>
+      <text x="158" y="670" font-size="23" fill="#4e5968">공고문 평가항목 순서로 구성</text>
+    </g>
+    <g>
+      <circle cx="112" cy="780" r="20" fill="#4a94ff"/>
+      <text x="158" y="776" font-size="34" font-weight="800" fill="#1b64da">D-1</text>
+      <text x="158" y="820" font-size="27" font-weight="700" fill="#191f28">최종 점검</text>
+      <text x="158" y="858" font-size="23" fill="#4e5968">파일 용량·형식, 로그인 미리 확인</text>
+    </g>
+    <g>
+      <circle cx="112" cy="968" r="24" fill="#1b64da"/>
+      <text x="158" y="964" font-size="34" font-weight="800" fill="#1b64da">D-DAY</text>
+      <text x="158" y="1008" font-size="27" font-weight="700" fill="#191f28">접수</text>
+      <text x="158" y="1046" font-size="23" fill="#4e5968">오전 중 제출, 접수번호 캡처</text>
+    </g>
+  </g>
+
+  <rect x="40" y="1112" width="820" height="112" rx="22" fill="#f2f4f6"/>
+  <text x="68" y="1156" font-family="Noto Sans CJK KR, sans-serif" font-size="24" font-weight="700" fill="#191f28">마감일은 보통 '접수 마감일 18시'입니다.</text>
+  <text x="68" y="1196" font-family="Noto Sans CJK KR, sans-serif" font-size="22" fill="#4e5968">사이트가 느려지는 시간대를 피해 오전에 제출하세요.</text>
+</svg>

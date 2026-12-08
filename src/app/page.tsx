@@ -9,6 +9,7 @@ import {
   Lightbulb,
   Rocket,
   SearchX,
+  ShieldCheck,
   Sparkles,
   TrendingUp,
   Globe2,
@@ -145,6 +146,41 @@ export default async function HomePage({ searchParams }: HomePageProps) {
         {/* ── 카테고리 ─────────────────────────────────────── */}
         <section aria-label="분야 바로가기" className="card-toss mt-3 px-3 py-4 md:px-5">
           <CategoryGrid query={query} />
+        </section>
+
+        {/* ── 자격 매칭 ─────────────────────────────────────── */}
+        <section
+          id="match"
+          aria-labelledby="match-title"
+          className="card-toss mt-3 scroll-mt-20 p-5 md:p-6"
+        >
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <div className="min-w-0">
+              <span className="inline-flex items-center gap-1 rounded-full bg-positive/12 px-2.5 py-1 text-[12px] font-bold text-positive">
+                <ShieldCheck aria-hidden className="size-3.5" />
+                동의 기반 자격 매칭
+              </span>
+              <h2
+                id="match-title"
+                className="mt-2 text-[20px] leading-[1.35] font-extrabold text-fg md:text-[22px]"
+              >
+                몰라서 못 받는 지원금 0원!
+                <br className="hidden sm:block" />
+                내 자격에 딱 맞는 보조금만 골라 보기
+              </h2>
+              <p className="mt-1 text-[13.5px] leading-relaxed text-muted">
+                매번 찾지 마세요. 내 조건에 맞는 정부 지원금이 뜰 때마다 푸시로 챙겨 드립니다.
+                입력한 조건은 이 브라우저에만 저장됩니다.
+              </p>
+            </div>
+            <Link
+              href="/match"
+              className="inline-flex h-12 shrink-0 items-center justify-center gap-1.5 rounded-2xl bg-brand px-5 text-[15px] font-bold text-brand-fg transition-colors hover:bg-brand-strong"
+            >
+              내 자격 확인
+              <ArrowRight aria-hidden className="size-4" />
+            </Link>
+          </div>
         </section>
 
         {/* ── AI 맞춤 진단 ─────────────────────────────────── */}
@@ -304,7 +340,7 @@ export default async function HomePage({ searchParams }: HomePageProps) {
               새로운 사업 기회
             </h2>
             <Link
-              href="/about"
+              href="/blog"
               className="text-[13px] font-bold text-brand-strong hover:underline"
             >
               더보기
