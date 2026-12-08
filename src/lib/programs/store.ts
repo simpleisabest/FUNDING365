@@ -2,6 +2,7 @@ import { promises as fs } from "node:fs";
 import path from "node:path";
 import type { Program, ProgramCollection, SourceStatus } from "@/lib/types";
 import { createSeedPrograms } from "@/lib/programs/seed";
+import { getRadarSnapshot } from "@/lib/programs/radar";
 import { configuredSourceCount } from "@/lib/sources/collect";
 
 /**
@@ -9,7 +10,8 @@ import { configuredSourceCount } from "@/lib/sources/collect";
  *
  * 1) DATABASE_URL 이 있으면 Postgres(Supabase/Neon)에서 읽고 쓴다. (운영)
  * 2) 없으면 .data/programs.json 파일을 쓴다. (로컬 개발·데모)
- * 3) 둘 다 비어 있으면 시드 데이터로 화면을 채운다. (샘플 배지 노출)
+ * 3) 그것도 없으면 0원 레이더가 수집한 공개 공고 스냅샷(src/data/funding-radar.json)을 쓴다.
+ * 4) 스냅샷도 없으면 시드 데이터로 화면을 채운다. (샘플 배지 노출)
  *
  * 수집된 데이터가 1건이라도 있으면 origin은 live가 되고, 화면의 샘플 안내가 사라진다.
  */
@@ -178,7 +180,8 @@ function defaultStatuses(): SourceStatus[] {
 
 /** 화면이 사용하는 단일 진입점 */
 export async function getProgramCollection(now: Date = new Date()): Promise<ProgramCollection> {
-  const stored = (await readDbCollection()) ?? (await readFileCollection());
+  const stored =
+    (await readDbCollection()) ?? (await readFileCollection()) ?? getRadarSnapshot();
 
   if (stored) {
     const isLive = stored.programs.some((program) => program.dataOrigin === "live");
