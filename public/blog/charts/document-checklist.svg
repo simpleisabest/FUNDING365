@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1180" width="900" height="1180" role="img" aria-label="지원금 신청 서류 체크리스트: 사업자등록증, 매출 증빙, 4대보험 가입내역, 사업계획서, 통장 사본, 신분증">
+  <rect width="900" height="1180" fill="#f2f4f6"/>
+  <text x="56" y="86" font-family="Noto Sans CJK KR, sans-serif" font-size="46" font-weight="800" fill="#191f28">신청 전 서류 체크리스트</text>
+  <text x="56" y="132" font-family="Noto Sans CJK KR, sans-serif" font-size="24" fill="#4e5968">거의 모든 공고에서 요구하는 기본 세트입니다.</text>
+
+  <g font-family="Noto Sans CJK KR, sans-serif">
+    <g>
+      <rect x="40" y="168" width="820" height="140" rx="24" fill="#ffffff"/>
+      <rect x="76" y="212" width="44" height="44" rx="10" fill="#e8f3ff" stroke="#3182f6" stroke-width="3"/>
+      <path d="M87 233 l9 11 l18 -21" fill="none" stroke="#1b64da" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="146" y="232" font-size="32" font-weight="800" fill="#191f28">사업자등록증</text>
+      <text x="146" y="274" font-size="23" fill="#4e5968">업종·개업일이 공고 조건과 맞는지 확인</text>
+    </g>
+    <g>
+      <rect x="40" y="324" width="820" height="140" rx="24" fill="#ffffff"/>
+      <rect x="76" y="368" width="44" height="44" rx="10" fill="#e8f3ff" stroke="#3182f6" stroke-width="3"/>
+      <path d="M87 389 l9 11 l18 -21" fill="none" stroke="#1b64da" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="146" y="388" font-size="32" font-weight="800" fill="#191f28">매출 증빙</text>
+      <text x="146" y="430" font-size="23" fill="#4e5968">부가세 과세표준증명 등 최근 3개월</text>
+    </g>
+    <g>
+      <rect x="40" y="480" width="820" height="140" rx="24" fill="#ffffff"/>
+      <rect x="76" y="524" width="44" height="44" rx="10" fill="#e8f3ff" stroke="#3182f6" stroke-width="3"/>
+      <path d="M87 545 l9 11 l18 -21" fill="none" stroke="#1b64da" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="146" y="544" font-size="32" font-weight="800" fill="#191f28">4대보험 가입내역</text>
+      <text x="146" y="586" font-size="23" fill="#4e5968">상시근로자 조건이 있을 때 필수</text>
+    </g>
+    <g>
+      <rect x="40" y="636" width="820" height="140" rx="24" fill="#ffffff"/>
+      <rect x="76" y="680" width="44" height="44" rx="10" fill="#e8f3ff" stroke="#3182f6" stroke-width="3"/>
+      <path d="M87 701 l9 11 l18 -21" fill="none" stroke="#1b64da" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="146" y="700" font-size="32" font-weight="800" fill="#191f28">사업계획서</text>
+      <text x="146" y="742" font-size="23" fill="#4e5968">공고문 서식(HWP·DOCX) 그대로</text>
+    </g>
+    <g>
+      <rect x="40" y="792" width="820" height="140" rx="24" fill="#ffffff"/>
+      <rect x="76" y="836" width="44" height="44" rx="10" fill="#e8f3ff" stroke="#3182f6" stroke-width="3"/>
+      <path d="M87 857 l9 11 l18 -21" fill="none" stroke="#1b64da" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="146" y="856" font-size="32" font-weight="800" fill="#191f28">통장 사본</text>
+      <text x="146" y="898" font-size="23" fill="#4e5968">사업자 명의 계좌, 예금주 일치</text>
+    </g>
+    <g>
+      <rect x="40" y="948" width="820" height="140" rx="24" fill="#ffffff"/>
+      <rect x="76" y="992" width="44" height="44" rx="10" fill="#e8f3ff" stroke="#3182f6" stroke-width="3"/>
+      <path d="M87 1013 l9 11 l18 -21" fill="none" stroke="#1b64da" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="146" y="1012" font-size="32" font-weight="800" fill="#191f28">신분증·서약서</text>
+      <text x="146" y="1054" font-size="23" fill="#4e5968">대표자 확인, 개인정보 동의</text>
+    </g>
+  </g>
+
+  <text x="56" y="1140" font-family="Noto Sans CJK KR, sans-serif" font-size="22" fill="#6b7684">※ 서류 발급에 1~3일. 마감 3일 전에는 모두 준비하세요.</text>
+</svg>

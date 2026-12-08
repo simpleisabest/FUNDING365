@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1120" width="900" height="1120" role="img" aria-label="자격 매칭 점수 구성 도표: 지역 35점, 대상 30점, 업종 키워드 24점, 창업연차 15점, 매출 10점, 고용 5점">
+  <rect width="900" height="1120" fill="#ffffff"/>
+  <text x="56" y="86" font-family="Noto Sans CJK KR, sans-serif" font-size="42" font-weight="800" fill="#191f28">자격 매칭 점수 구성</text>
+  <text x="56" y="132" font-family="Noto Sans CJK KR, sans-serif" font-size="24" fill="#4e5968">조건이 겹칠수록 점수가 올라갑니다.</text>
+
+  <g font-family="Noto Sans CJK KR, sans-serif">
+    <g>
+      <text x="56" y="222" font-size="30" font-weight="700" fill="#191f28">지역 일치</text>
+      <text x="844" y="222" font-size="32" font-weight="800" fill="#1b64da" text-anchor="end">+35</text>
+      <rect x="56" y="238" width="788" height="26" rx="13" fill="#f2f4f6"/>
+      <rect x="56" y="238" width="700" height="26" rx="13" fill="#3182f6"/>
+      <text x="56" y="300" font-size="22" fill="#6b7684">전국 공고는 +25</text>
+    </g>
+    <g>
+      <text x="56" y="380" font-size="30" font-weight="700" fill="#191f28">대상 일치</text>
+      <text x="844" y="380" font-size="32" font-weight="800" fill="#1b64da" text-anchor="end">+30</text>
+      <rect x="56" y="396" width="788" height="26" rx="13" fill="#f2f4f6"/>
+      <rect x="56" y="396" width="600" height="26" rx="13" fill="#3182f6"/>
+      <text x="56" y="458" font-size="22" fill="#6b7684">예비창업자·소상공인·중소기업·개인</text>
+    </g>
+    <g>
+      <text x="56" y="538" font-size="30" font-weight="700" fill="#191f28">업종 키워드</text>
+      <text x="844" y="538" font-size="32" font-weight="800" fill="#1b64da" text-anchor="end">최대 24</text>
+      <rect x="56" y="554" width="788" height="26" rx="13" fill="#f2f4f6"/>
+      <rect x="56" y="554" width="480" height="26" rx="13" fill="#4a94ff"/>
+      <text x="56" y="616" font-size="22" fill="#6b7684">업종 단어 1개당 +8</text>
+    </g>
+    <g>
+      <text x="56" y="696" font-size="30" font-weight="700" fill="#191f28">창업연차</text>
+      <text x="844" y="696" font-size="32" font-weight="800" fill="#1b64da" text-anchor="end">+15</text>
+      <rect x="56" y="712" width="788" height="26" rx="13" fill="#f2f4f6"/>
+      <rect x="56" y="712" width="300" height="26" rx="13" fill="#4a94ff"/>
+      <text x="56" y="774" font-size="22" fill="#6b7684">조건을 넘으면 대상 아님</text>
+    </g>
+    <g>
+      <text x="56" y="854" font-size="30" font-weight="700" fill="#191f28">연매출</text>
+      <text x="844" y="854" font-size="32" font-weight="800" fill="#1b64da" text-anchor="end">+10</text>
+      <rect x="56" y="870" width="788" height="26" rx="13" fill="#f2f4f6"/>
+      <rect x="56" y="870" width="200" height="26" rx="13" fill="#8fb8f0"/>
+    </g>
+    <g>
+      <text x="56" y="942" font-size="30" font-weight="700" fill="#191f28">상시근로자</text>
+      <text x="844" y="942" font-size="32" font-weight="800" fill="#1b64da" text-anchor="end">+5</text>
+      <rect x="56" y="958" width="788" height="26" rx="13" fill="#f2f4f6"/>
+      <rect x="56" y="958" width="110" height="26" rx="13" fill="#8fb8f0"/>
+    </g>
+  </g>
+
+  <rect x="40" y="1016" width="820" height="80" rx="20" fill="#f2f4f6"/>
+  <text x="68" y="1066" font-family="Noto Sans CJK KR, sans-serif" font-size="23" fill="#4e5968">공고에 없는 조건은 깎지 않고 “공고문 확인”으로 표시합니다.</text>
+</svg>
