@@ -7,9 +7,9 @@ import { cn } from "@/lib/cn";
 
 const ITEMS = [
   { href: "/", label: "홈", icon: Home, match: (path: string) => path === "/" },
-  { href: "/#ai-diagnosis", label: "AI 진단", icon: Sparkles, match: () => false },
-  { href: "/#startup", label: "역설계 창업", icon: Rocket, match: () => false },
-  { href: "/#blog", label: "블로그", icon: Newspaper, match: () => false },
+  { href: "/match", label: "자격매칭", icon: Sparkles, match: (path: string) => path.startsWith("/match") },
+  { href: "/?sort=deadline", label: "마감임박", icon: Rocket, match: () => false },
+  { href: "/blog", label: "블로그", icon: Newspaper, match: (path: string) => path.startsWith("/blog") },
   { href: "/saved", label: "저장", icon: Star, match: (path: string) => path === "/saved" },
 ] as const;
 
