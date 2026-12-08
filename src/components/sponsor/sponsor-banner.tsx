@@ -48,16 +48,16 @@ export function SponsorBanner({ slotId, className = "" }: { slotId: string; clas
       aria-label={`${banner.label} · ${banner.title}`}
       className={`border-y border-line bg-surface-2/60 ${className}`}
     >
-      <div className="container-page flex flex-wrap items-center gap-x-3 gap-y-1.5 py-3">
+      <div className="container-page flex flex-col items-start gap-1.5 py-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-3">
         <span className="shrink-0 rounded-full border border-line bg-surface px-2 py-0.5 text-[11px] font-bold tracking-[0.04em] text-accent-strong">
           {banner.kind === "SPONSOR" ? "광고" : banner.label}
         </span>
-        <p className="min-w-0 flex-1 text-[13px] leading-relaxed text-muted">
+        <p className="w-full min-w-0 text-[13px] leading-relaxed text-muted sm:w-auto sm:flex-1">
           <span className="font-semibold text-fg">{banner.title}</span>
           {banner.body ? <span className="ml-2">{banner.body}</span> : null}
           {banner.affiliate ? <span className="ml-2 text-[11px] text-muted">제휴(추천) 링크</span> : null}
         </p>
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-3 sm:ml-auto">
           {external ? (
             <a
               className="text-[13px] font-semibold text-accent-strong hover:underline"
