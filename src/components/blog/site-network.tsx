@@ -83,11 +83,20 @@ export function SiteNetwork({ tone = "default" }: { tone?: "default" | "category
           제작 문의 ·{" "}
           <a
             className="font-bold text-brand-strong hover:underline"
-            href="mailto:simpleisabest@gmail.com?subject=%5B%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EC%84%B8%EC%9D%BC%EC%A6%88%EB%A7%A8%20365%5D%20%EC%A0%84%EC%9A%A9%EB%AA%B0%20%EC%A0%9C%EC%9E%91%20%EB%AC%B8%EC%9D%98"
+            href="mailto:asizio@naver.com?subject=%5B%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EC%84%B8%EC%9D%BC%EC%A6%88%EB%A7%A8%20365%5D%20%EC%A0%84%EC%9A%A9%EB%AA%B0%20%EC%A0%9C%EC%9E%91%20%EB%AC%B8%EC%9D%98"
           >
-            simpleisabest@gmail.com
+            asizio@naver.com
           </a>
-          {" "}· 사이트{" "}
+          {" "}·{" "}
+          <a
+            className="font-bold text-brand-strong hover:underline"
+            href="https://www.bizaito.com/store"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            비자이토 스토어
+          </a>
+          {" "}·{" "}
           <a
             className="font-bold text-brand-strong hover:underline"
             href="https://www.bizaito.com"
