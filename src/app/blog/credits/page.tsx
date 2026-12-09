@@ -70,6 +70,14 @@ const CHARTS = [
   "/blog/charts/score-weights.svg",
   "/blog/charts/document-checklist.svg",
   "/blog/charts/deadline-timeline.svg",
+  "/blog/charts/vat-calendar.svg",
+  "/blog/charts/refund-claim-flow.svg",
+  "/blog/charts/policy-fund-types.svg",
+  "/blog/charts/loan-total-cost.svg",
+  "/blog/charts/four-insurance-split.svg",
+  "/blog/charts/employment-flow.svg",
+  "/blog/charts/pension-timing.svg",
+  "/blog/charts/benefits-by-age.svg",
 ];
 
 export default function BlogCreditsPage() {
