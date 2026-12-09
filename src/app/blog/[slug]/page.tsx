@@ -37,7 +37,14 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
       publishedTime: post.publishedAt,
       modifiedTime: post.updatedAt,
       tags: post.tags,
-      images: [{ url: post.cover.src, width: 1200, height: 675, alt: post.cover.alt }],
+      images: [
+        {
+          url: (post.poster ?? post.cover).src,
+          width: (post.poster ?? post.cover).width ?? 1200,
+          height: (post.poster ?? post.cover).height ?? 675,
+          alt: (post.poster ?? post.cover).alt,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
@@ -138,17 +145,33 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         </nav>
 
         <article className="mt-3 overflow-hidden rounded-3xl bg-surface shadow-card">
-          <div className="relative aspect-[16/9] w-full bg-surface-2">
-            <Image
-              src={post.cover.src}
-              alt={post.cover.alt}
-              width={1200}
-              height={675}
-              unoptimized
-              priority
-              className="h-full w-full object-cover"
-            />
-          </div>
+          {post.poster ? (
+            <div className="relative w-full bg-[#0b1220] py-5">
+              <div className="mx-auto w-[86%] max-w-[420px] overflow-hidden rounded-2xl shadow-[0_18px_40px_-16px_rgba(0,0,0,0.7)]">
+                <Image
+                  src={post.poster.src}
+                  alt={post.poster.alt}
+                  width={post.poster.width ?? 1080}
+                  height={post.poster.height ?? 1920}
+                  unoptimized
+                  priority
+                  className="h-auto w-full"
+                />
+              </div>
+            </div>
+          ) : (
+            <div className="relative aspect-[16/9] w-full bg-surface-2">
+              <Image
+                src={post.cover.src}
+                alt={post.cover.alt}
+                width={1200}
+                height={675}
+                unoptimized
+                priority
+                className="h-full w-full object-cover"
+              />
+            </div>
+          )}
 
           <header className="px-5 pt-5 md:px-8 md:pt-7">
             <div className="flex flex-wrap items-center gap-2 text-[12.5px] text-subtle">
