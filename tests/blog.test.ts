@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { getAllPosts, getPost, relatedPosts, countVisuals } from "@/lib/blog/posts";
+import { getAllPosts, getPost, postsByCategory, relatedPosts, countVisuals } from "@/lib/blog/posts";
+import { BLOG_CATEGORIES, getCategory } from "@/lib/blog/categories";
 import { getRadarSnapshot, isRadarStale } from "@/lib/programs/radar";
 import type { Program } from "@/lib/types";
 
@@ -52,6 +53,47 @@ describe("블로그 글", () => {
     expect(getPost("없는-글")).toBeNull();
     const related = relatedPosts(first.slug);
     expect(related.every((post) => post.slug !== first.slug)).toBe(true);
+  });
+});
+
+describe("블로그 디렉토리", () => {
+  it("디렉토리는 5개이고 slug가 겹치지 않는다", () => {
+    expect(BLOG_CATEGORIES).toHaveLength(5);
+    const slugs = BLOG_CATEGORIES.map((category) => category.slug);
+    expect(new Set(slugs).size).toBe(slugs.length);
+    expect(slugs).toEqual(["subsidy", "tax", "finance", "insurance", "pension"]);
+  });
+
+  it("모든 글이 존재하는 디렉토리에 속한다", () => {
+    for (const post of getAllPosts()) {
+      expect(getCategory(post.category), post.slug).not.toBeNull();
+    }
+  });
+
+  it("디렉토리마다 글이 2편 이상 있다", () => {
+    for (const category of BLOG_CATEGORIES) {
+      expect(postsByCategory(category.slug).length, category.slug).toBeGreaterThanOrEqual(2);
+    }
+  });
+
+  it("디렉토리 주소가 글 주소와 충돌하지 않는다", () => {
+    // `/blog/{category}`와 `/blog/{slug}`가 같은 경로를 쓰면 한쪽이 가려진다.
+    const postSlugs = new Set(getAllPosts().map((post) => post.slug));
+    for (const category of BLOG_CATEGORIES) {
+      expect(postSlugs.has(category.slug), category.slug).toBe(false);
+    }
+  });
+
+  it("새 디렉토리 글에는 정책 변동 안내가 들어 있다", () => {
+    for (const category of BLOG_CATEGORIES) {
+      if (category.slug === "subsidy") continue;
+      for (const post of postsByCategory(category.slug)) {
+        const body = post.sections
+          .map((section) => [section.callout?.body, ...(section.paragraphs ?? [])].join(" "))
+          .join(" ");
+        expect(body.includes("공식 공고"), post.slug).toBe(true);
+      }
+    }
   });
 });
 

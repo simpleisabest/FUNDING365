@@ -1,0 +1,83 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "checkedAt": "2026-12-09T07:14:53.958Z",
+  "results": [
+    {
+      "path": "/blog",
+      "status": 200,
+      "title": "지원금365 블로그 — 지원사업·세금·4대보험·연금 가이드 · 지원금365",
+      "canonical": "https://fund.bizaito.com/blog",
+      "breadcrumbJsonLd": true,
+      "collectionJsonLd": true,
+      "horizontalScroll": false,
+      "missing": [],
+      "screenshot": "docs/screenshots/blog/blog-mobile.png"
+    },
+    {
+      "path": "/blog/subsidy",
+      "status": 200,
+      "title": "정부지원금 — 소상공인·창업자금·보조금 · 지원금365",
+      "canonical": "https://fund.bizaito.com/blog/subsidy",
+      "breadcrumbJsonLd": true,
+      "collectionJsonLd": true,
+      "horizontalScroll": false,
+      "missing": [],
+      "screenshot": "docs/screenshots/blog/subsidy-mobile.png"
+    },
+    {
+      "path": "/blog/tax",
+      "status": 200,
+      "title": "세금·절세 — 부가세·종합소득세·환급 · 지원금365",
+      "canonical": "https://fund.bizaito.com/blog/tax",
+      "breadcrumbJsonLd": true,
+      "collectionJsonLd": true,
+      "horizontalScroll": false,
+      "missing": [],
+      "screenshot": "docs/screenshots/blog/tax-mobile.png"
+    },
+    {
+      "path": "/blog/finance",
+      "status": 200,
+      "title": "정책자금·대출 — 정책자금·보증·금리 비교 · 지원금365",
+      "canonical": "https://fund.bizaito.com/blog/finance",
+      "breadcrumbJsonLd": true,
+      "collectionJsonLd": true,
+      "horizontalScroll": false,
+      "missing": [],
+      "screenshot": "docs/screenshots/blog/finance-mobile.png"
+    },
+    {
+      "path": "/blog/insurance",
+      "status": 200,
+      "title": "4대보험·노무 — 4대보험료·고용보험·산재 · 지원금365",
+      "canonical": "https://fund.bizaito.com/blog/insurance",
+      "breadcrumbJsonLd": true,
+      "collectionJsonLd": true,
+      "horizontalScroll": false,
+      "missing": [],
+      "screenshot": "docs/screenshots/blog/insurance-mobile.png"
+    },
+    {
+      "path": "/blog/pension",
+      "status": 200,
+      "title": "연금·노후 — 국민연금·기초연금·복지 · 지원금365",
+      "canonical": "https://fund.bizaito.com/blog/pension",
+      "breadcrumbJsonLd": true,
+      "collectionJsonLd": true,
+      "horizontalScroll": false,
+      "missing": [],
+      "screenshot": "docs/screenshots/blog/pension-mobile.png"
+    },
+    {
+      "path": "/blog/vat-filing-calendar",
+      "status": 200,
+      "title": "부가세 신고 일정과 준비물 — 개인사업자 연간 달력 · 지원금365",
+      "canonical": "https://fund.bizaito.com/blog/vat-filing-calendar",
+      "breadcrumbJsonLd": true,
+      "collectionJsonLd": false,
+      "horizontalScroll": false,
+      "missing": [],
+      "screenshot": "docs/screenshots/blog/post-mobile.png"
+    }
+  ]
+}

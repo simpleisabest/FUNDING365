@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1060" width="900" height="1060" role="img" aria-label="경정청구 절차 4단계: 누락 확인, 증빙 준비, 홈택스 청구, 환급">
+  <rect width="900" height="1060" fill="#f2f4f6"/>
+  <text x="56" y="86" font-family="Noto Sans CJK KR, sans-serif" font-size="46" font-weight="800" fill="#191f28">경정청구 4단계</text>
+  <text x="56" y="132" font-family="Noto Sans CJK KR, sans-serif" font-size="25" fill="#4e5968">더 낸 세금은 신고 후에도 5년 안에 돌려받을 수 있습니다.</text>
+
+  <g font-family="Noto Sans CJK KR, sans-serif">
+    <g>
+      <rect x="40" y="170" width="820" height="188" rx="28" fill="#ffffff"/>
+      <circle cx="106" cy="230" r="30" fill="#3182f6"/>
+      <text x="106" y="242" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">1</text>
+      <text x="158" y="234" font-size="32" font-weight="800" fill="#191f28">누락된 공제 찾기</text>
+      <text x="158" y="280" font-size="24" fill="#4e5968">노란우산·연금계좌·기부금·필요경비를 신고서와 대조합니다.</text>
+    </g>
+    <g>
+      <rect x="40" y="376" width="820" height="188" rx="28" fill="#ffffff"/>
+      <circle cx="106" cy="436" r="30" fill="#3182f6"/>
+      <text x="106" y="448" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">2</text>
+      <text x="158" y="440" font-size="32" font-weight="800" fill="#191f28">증빙 모으기</text>
+      <text x="158" y="486" font-size="24" fill="#4e5968">납입증명서·영수증·계약서처럼 금액을 설명하는 서류를 준비합니다.</text>
+    </g>
+    <g>
+      <rect x="40" y="582" width="820" height="188" rx="28" fill="#ffffff"/>
+      <circle cx="106" cy="642" r="30" fill="#3182f6"/>
+      <text x="106" y="654" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">3</text>
+      <text x="158" y="646" font-size="32" font-weight="800" fill="#191f28">홈택스에서 청구</text>
+      <text x="158" y="692" font-size="24" fill="#4e5968">‘경정청구’ 메뉴에서 귀속연도와 사유를 고르고 서류를 첨부합니다.</text>
+    </g>
+    <g>
+      <rect x="40" y="788" width="820" height="188" rx="28" fill="#ffffff"/>
+      <circle cx="106" cy="848" r="30" fill="#3182f6"/>
+      <text x="106" y="860" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">4</text>
+      <text x="158" y="852" font-size="32" font-weight="800" fill="#191f28">결정·환급</text>
+      <text x="158" y="898" font-size="24" fill="#4e5968">세무서는 2개월 안에 결정해 통지하고, 환급액을 지급합니다.</text>
+    </g>
+    <text x="56" y="1020" font-size="22" fill="#8b95a1">경정청구는 ‘더 낸 세금’을 돌려받는 절차입니다. 덜 낸 경우에는 수정신고입니다.</text>
+  </g>
+</svg>

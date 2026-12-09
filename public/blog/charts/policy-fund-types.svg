@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1240" width="900" height="1240" role="img" aria-label="소상공인 정책자금 선택 지도: 일반경영안정, 긴급경영안정, 대환대출, 신용취약소상공인 자금">
+  <rect width="900" height="1240" fill="#f2f4f6"/>
+  <text x="56" y="86" font-family="Noto Sans CJK KR, sans-serif" font-size="46" font-weight="800" fill="#191f28">어떤 자금을 고를까</text>
+  <text x="56" y="132" font-family="Noto Sans CJK KR, sans-serif" font-size="25" fill="#4e5968">금리보다 ‘내 상황’이 먼저입니다. 2026년 4분기 공고 기준.</text>
+
+  <g font-family="Noto Sans CJK KR, sans-serif">
+    <g>
+      <rect x="40" y="170" width="820" height="222" rx="28" fill="#ffffff"/>
+      <text x="84" y="228" font-size="32" font-weight="800" fill="#191f28">일반경영안정자금</text>
+      <text x="84" y="272" font-size="24" fill="#4e5968">운전자금이 필요한 대부분의 소상공인 · 업력 제한 없음</text>
+      <text x="84" y="322" font-size="26" font-weight="800" fill="#3182f6">연 4.72% (기준 4.12% + 0.6%p) · 연 7,000만원 · 5년(2년 거치)</text>
+      <text x="84" y="364" font-size="22" fill="#8b95a1">변동금리 · 대리대출(보증기관·은행 심사 별도)</text>
+    </g>
+    <g>
+      <rect x="40" y="410" width="820" height="222" rx="28" fill="#ffffff"/>
+      <text x="84" y="468" font-size="32" font-weight="800" fill="#191f28">긴급경영안정자금</text>
+      <text x="84" y="512" font-size="24" fill="#4e5968">매출이 15% 이상 줄었거나 재해 피해를 입은 경우</text>
+      <text x="84" y="562" font-size="26" font-weight="800" fill="#3182f6">일시적 경영애로 연 4.12% · 재해 피해 연 2.00% 고정</text>
+      <text x="84" y="604" font-size="22" fill="#8b95a1">재해는 재해확인증 등 증빙이 필요합니다.</text>
+    </g>
+    <g>
+      <rect x="40" y="650" width="820" height="222" rx="28" fill="#ffffff"/>
+      <text x="84" y="708" font-size="32" font-weight="800" fill="#191f28">대환대출</text>
+      <text x="84" y="752" font-size="24" fill="#4e5968">연 7% 이상 고금리 대출을 낮은 금리로 바꾸려는 경우</text>
+      <text x="84" y="802" font-size="26" font-weight="800" fill="#3182f6">연 4.50% 고정 · 최대 5,000만원</text>
+      <text x="84" y="844" font-size="22" fill="#8b95a1">신용점수 요건이 있어 신청 전 확인이 필요합니다.</text>
+    </g>
+    <g>
+      <rect x="40" y="890" width="820" height="222" rx="28" fill="#ffffff"/>
+      <text x="84" y="948" font-size="32" font-weight="800" fill="#191f28">신용취약소상공인자금</text>
+      <text x="84" y="992" font-size="24" fill="#4e5968">신용점수가 낮아 은행 문턱을 넘기 어려운 경우</text>
+      <text x="84" y="1042" font-size="26" font-weight="800" fill="#3182f6">연 5.72% · 최대 3,000만원 · 직접대출</text>
+      <text x="84" y="1084" font-size="22" fill="#8b95a1">신용교육 이수 등 별도 요건이 붙습니다.</text>
+    </g>
+    <text x="56" y="1180" font-size="22" fill="#8b95a1">금리·한도는 분기마다 바뀝니다. 신청 직전 소상공인시장진흥공단 공고로 확인하세요.</text>
+  </g>
+</svg>
