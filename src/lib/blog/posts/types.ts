@@ -50,6 +50,8 @@ export interface BlogPost {
   tags: string[];
   readingMinutes: number;
   cover: BlogImage;
+  /** 첫 번째 이미지(9:16 포스터). 있으면 글 상단에 세로 포스터로 먼저 보여 주고 OG 이미지로 쓴다. */
+  poster?: BlogImage;
   sections: BlogSection[];
   faq: BlogFaq[];
   /** 글 끝에서 연결하는 자격 매칭 안내 문구 */

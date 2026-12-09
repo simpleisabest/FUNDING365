@@ -53,6 +53,52 @@ export function SiteNetwork({ tone = "default" }: { tone?: "default" | "category
 
       <FamilyCards />
 
+      <section aria-labelledby="salesman365-title" className="card-toss p-5 md:p-6">
+        <p className="text-[11px] font-extrabold tracking-[0.14em] text-brand-strong">
+          ONLINE SALESMAN 365
+        </p>
+        <h2 id="salesman365-title" className="mt-1 text-[16px] leading-[1.45] font-extrabold text-fg">
+          온라인 세일즈맨 365 — 지점·사원별 전용몰 + 자동 블로그 영업 시스템
+        </h2>
+        <p className="mt-2 text-[13px] leading-relaxed text-subtle">
+          프랜차이즈·청소·에어컨·전국 지점·네트워크 사업자를 위한 구조입니다. 본사가 브랜드·상품·
+          콘텐츠를 관리하고, 사원(지점)마다 자기 이름의 전용몰과 블로그가 자동으로 쌓입니다.
+        </p>
+        <ol className="mt-3 grid gap-2 sm:grid-cols-3">
+          {[
+            { step: "1", title: "최초 구축비", body: "본사 몰·브랜드·자동 블로그 구조를 한 번 구축" },
+            { step: "2", title: "사원별 개설비", body: "사원(지점)마다 전용몰·블로그·주소 개설" },
+            { step: "3", title: "사원별 월 관리비", body: "콘텐츠·발행·운영을 매달 자동 관리" },
+          ].map((item) => (
+            <li key={item.step} className="rounded-xl bg-surface-2 px-3.5 py-3">
+              <span className="grid size-6 place-items-center rounded-full bg-brand-soft text-[11.5px] font-extrabold text-brand-strong">
+                {item.step}
+              </span>
+              <p className="mt-1.5 text-[13px] font-bold text-fg">{item.title}</p>
+              <p className="mt-0.5 text-[11.5px] leading-relaxed text-subtle">{item.body}</p>
+            </li>
+          ))}
+        </ol>
+        <p className="mt-3 text-[12.5px] leading-relaxed text-subtle">
+          제작 문의 ·{" "}
+          <a
+            className="font-bold text-brand-strong hover:underline"
+            href="mailto:simpleisabest@gmail.com?subject=%5B%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EC%84%B8%EC%9D%BC%EC%A6%88%EB%A7%A8%20365%5D%20%EC%A0%84%EC%9A%A9%EB%AA%B0%20%EC%A0%9C%EC%9E%91%20%EB%AC%B8%EC%9D%98"
+          >
+            simpleisabest@gmail.com
+          </a>
+          {" "}· 사이트{" "}
+          <a
+            className="font-bold text-brand-strong hover:underline"
+            href="https://www.bizaito.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            bizaito.com
+          </a>
+        </p>
+      </section>
+
       <section aria-labelledby="network-title" className="card-toss p-5 md:p-6">
         <h2 id="network-title" className="text-[15px] font-extrabold text-fg">
           함께 운영하는 서비스
