@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1240" width="900" height="1240" role="img" aria-label="60세, 65세, 70세, 80세에 새로 생기는 복지 혜택 정리">
+  <rect width="900" height="1240" fill="#f2f4f6"/>
+  <text x="56" y="86" font-family="Noto Sans CJK KR, sans-serif" font-size="46" font-weight="800" fill="#191f28">나이별로 새로 생기는 혜택</text>
+  <text x="56" y="132" font-family="Noto Sans CJK KR, sans-serif" font-size="25" fill="#4e5968">대부분은 신청해야 받을 수 있습니다.</text>
+
+  <g font-family="Noto Sans CJK KR, sans-serif">
+    <g>
+      <rect x="40" y="170" width="820" height="230" rx="28" fill="#ffffff"/>
+      <rect x="40" y="170" width="14" height="230" rx="7" fill="#3182f6"/>
+      <text x="86" y="228" font-size="36" font-weight="800" fill="#3182f6">만 60세</text>
+      <text x="86" y="278" font-size="25" fill="#191f28">국민연금 조기수령 검토(소득 요건) · 주택연금 가입</text>
+      <text x="86" y="322" font-size="25" fill="#191f28">60세 이상 고령자 고용지원 제도</text>
+      <text x="86" y="366" font-size="22" fill="#8b95a1">조기수령은 평생 감액이 붙으니 노후 소득 계획과 함께 판단하세요.</text>
+    </g>
+    <g>
+      <rect x="40" y="420" width="820" height="290" rx="28" fill="#ffffff"/>
+      <rect x="40" y="420" width="14" height="290" rx="7" fill="#3182f6"/>
+      <text x="86" y="478" font-size="36" font-weight="800" fill="#3182f6">만 65세</text>
+      <text x="86" y="528" font-size="25" fill="#191f28">기초연금(2026년 단독 최대 월 349,700원)</text>
+      <text x="86" y="572" font-size="25" fill="#191f28">노인일자리 · 지하철 경로 무임 · 독감 무료접종</text>
+      <text x="86" y="616" font-size="25" fill="#191f28">장기요양 인정 신청(65세 이상)</text>
+      <text x="86" y="662" font-size="22" fill="#8b95a1">기초연금은 소득인정액이 선정기준액(단독 247만원) 이하여야 합니다.</text>
+    </g>
+    <g>
+      <rect x="40" y="730" width="820" height="230" rx="28" fill="#ffffff"/>
+      <rect x="40" y="730" width="14" height="230" rx="7" fill="#d1d6db"/>
+      <text x="86" y="788" font-size="36" font-weight="800" fill="#4e5968">만 70세</text>
+      <text x="86" y="838" font-size="25" fill="#191f28">노인일자리 취업지원 · 노인맞춤돌봄 대상 확대</text>
+      <text x="86" y="882" font-size="25" fill="#191f28">고령자를 위한 금융·보험 상품 안내</text>
+      <text x="86" y="926" font-size="22" fill="#8b95a1">제도별로 연령 기준이 달라 신청 전 확인이 필요합니다.</text>
+    </g>
+    <g>
+      <rect x="40" y="980" width="820" height="200" rx="28" fill="#ffffff"/>
+      <rect x="40" y="980" width="14" height="200" rx="7" fill="#d1d6db"/>
+      <text x="86" y="1038" font-size="36" font-weight="800" fill="#4e5968">만 80세</text>
+      <text x="86" y="1088" font-size="25" fill="#191f28">장기요양 등급 · 요양보호 서비스 · 노인맞춤돌봄</text>
+      <text x="86" y="1132" font-size="22" fill="#8b95a1">등급 판정에는 방문조사가 필요합니다.</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1160" width="900" height="1160" role="img" aria-label="국민연금 수령 시기별 수령률: 60세 70퍼센트부터 70세 136퍼센트까지">
+  <rect width="900" height="1160" fill="#f2f4f6"/>
+  <text x="56" y="86" font-family="Noto Sans CJK KR, sans-serif" font-size="46" font-weight="800" fill="#191f28">언제부터 받을까</text>
+  <text x="56" y="132" font-family="Noto Sans CJK KR, sans-serif" font-size="25" fill="#4e5968">1969년 이후 출생, 정상 수령 나이 65세 기준.</text>
+
+  <g font-family="Noto Sans CJK KR, sans-serif">
+    <line x1="120" y1="900" x2="830" y2="900" stroke="#d1d6db" stroke-width="3"/>
+    <g>
+      <rect x="130" y="800" width="80" height="100" rx="10" fill="#8b95a1"/>
+      <text x="170" y="782" font-size="26" font-weight="800" fill="#4e5968" text-anchor="middle">70%</text>
+      <text x="170" y="944" font-size="24" fill="#4e5968" text-anchor="middle">60세</text>
+    </g>
+    <g>
+      <rect x="240" y="743" width="80" height="157" rx="10" fill="#8b95a1"/>
+      <text x="280" y="725" font-size="26" font-weight="800" fill="#4e5968" text-anchor="middle">82%</text>
+      <text x="280" y="944" font-size="24" fill="#4e5968" text-anchor="middle">62세</text>
+    </g>
+    <g>
+      <rect x="350" y="686" width="80" height="214" rx="10" fill="#8b95a1"/>
+      <text x="390" y="668" font-size="26" font-weight="800" fill="#4e5968" text-anchor="middle">94%</text>
+      <text x="390" y="944" font-size="24" fill="#4e5968" text-anchor="middle">64세</text>
+    </g>
+    <g>
+      <rect x="460" y="614" width="80" height="286" rx="10" fill="#3182f6"/>
+      <text x="500" y="596" font-size="30" font-weight="800" fill="#1b64da" text-anchor="middle">100%</text>
+      <text x="500" y="944" font-size="24" font-weight="800" fill="#191f28" text-anchor="middle">65세</text>
+    </g>
+    <g>
+      <rect x="570" y="512" width="80" height="388" rx="10" fill="#1b64da"/>
+      <text x="610" y="494" font-size="26" font-weight="800" fill="#1b64da" text-anchor="middle">118%</text>
+      <text x="610" y="944" font-size="24" fill="#4e5968" text-anchor="middle">67세</text>
+    </g>
+    <g>
+      <rect x="680" y="411" width="80" height="489" rx="10" fill="#1b64da"/>
+      <text x="720" y="393" font-size="26" font-weight="800" fill="#1b64da" text-anchor="middle">136%</text>
+      <text x="720" y="944" font-size="24" fill="#4e5968" text-anchor="middle">70세</text>
+    </g>
+
+    <rect x="40" y="992" width="820" height="120" rx="24" fill="#ffffff"/>
+    <text x="76" y="1046" font-size="25" font-weight="800" fill="#191f28">앞당기면 1년에 6%씩 최대 30% 감액</text>
+    <text x="76" y="1084" font-size="25" font-weight="800" fill="#3182f6">늦추면 1년에 7.2%씩 최대 36% 증액</text>
+  </g>
+</svg>

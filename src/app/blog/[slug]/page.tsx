@@ -4,8 +4,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, Clock3 } from "lucide-react";
 import { PostArticle } from "@/components/blog/post-article";
-import { FamilyCards } from "@/components/blog/family-cards";
+import { SiteNetwork } from "@/components/blog/site-network";
 import { HashtagChips } from "@/components/blog/hashtag-chips";
+import { getCategory } from "@/lib/blog/categories";
 import { getAllPosts, getPost, relatedPosts } from "@/lib/blog/posts";
 import { formatDate } from "@/lib/dates";
 import { siteConfig } from "@/lib/site";
@@ -55,6 +56,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const base = siteConfig.url.replace(/\/$/, "");
   const url = `${base}/blog/${post.slug}`;
   const related = relatedPosts(post.slug);
+  const category = getCategory(post.category);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -69,7 +71,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         dateModified: post.updatedAt,
         inLanguage: "ko-KR",
         keywords: post.tags.join(", "),
-        articleSection: "지원사업 준비",
+        articleSection: category?.name ?? "지원사업 준비",
         author: { "@type": "Organization", name: siteConfig.company.name, url: base },
         publisher: {
           "@type": "Organization",
@@ -85,7 +87,17 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "홈", item: `${base}/` },
           { "@type": "ListItem", position: 2, name: "블로그", item: `${base}/blog` },
-          { "@type": "ListItem", position: 3, name: post.title, item: url },
+          ...(category
+            ? [
+                {
+                  "@type": "ListItem",
+                  position: 3,
+                  name: category.name,
+                  item: `${base}/blog/${category.slug}`,
+                },
+              ]
+            : []),
+          { "@type": "ListItem", position: category ? 4 : 3, name: post.title, item: url },
         ],
       },
       {
@@ -107,7 +119,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <div className="container-page pt-3 md:pt-6">
-        <nav aria-label="위치" className="flex items-center gap-1 text-[12.5px] text-subtle">
+        <nav aria-label="위치" className="flex flex-wrap items-center gap-1 text-[12.5px] text-subtle">
           <Link href="/" className="hover:text-fg">
             홈
           </Link>
@@ -115,6 +127,14 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           <Link href="/blog" className="hover:text-fg">
             블로그
           </Link>
+          {category && (
+            <>
+              <span aria-hidden>/</span>
+              <Link href={`/blog/${category.slug}`} className="hover:text-fg">
+                {category.name}
+              </Link>
+            </>
+          )}
         </nav>
 
         <article className="mt-3 overflow-hidden rounded-3xl bg-surface shadow-card">
@@ -132,7 +152,15 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
           <header className="px-5 pt-5 md:px-8 md:pt-7">
             <div className="flex flex-wrap items-center gap-2 text-[12.5px] text-subtle">
-              <span className="rounded-full bg-brand-soft px-2.5 py-1 font-bold text-brand-strong">
+              {category && (
+                <Link
+                  href={`/blog/${category.slug}`}
+                  className="rounded-full bg-brand-soft px-2.5 py-1 font-bold text-brand-strong hover:underline"
+                >
+                  {category.name}
+                </Link>
+              )}
+              <span className="rounded-full bg-surface-2 px-2.5 py-1 font-bold text-muted">
                 {post.tags[0]}
               </span>
               <span className="inline-flex items-center gap-1">
@@ -168,7 +196,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         </article>
 
         <div className="mt-3">
-          <FamilyCards />
+          <SiteNetwork />
         </div>
 
         {related.length > 0 && (

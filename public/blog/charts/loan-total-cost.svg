@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1120" width="900" height="1120" role="img" aria-label="같은 3,000만원 대출이라도 상환방식에 따라 총이자가 달라지는 비교 도표">
+  <rect width="900" height="1120" fill="#f2f4f6"/>
+  <text x="56" y="86" font-family="Noto Sans CJK KR, sans-serif" font-size="46" font-weight="800" fill="#191f28">총이자를 바꾸는 5가지</text>
+  <text x="56" y="132" font-family="Noto Sans CJK KR, sans-serif" font-size="25" fill="#4e5968">금리가 같아도 조건에 따라 5년 뒤 갚는 돈이 달라집니다.</text>
+
+  <g font-family="Noto Sans CJK KR, sans-serif">
+    <g>
+      <rect x="40" y="172" width="820" height="158" rx="26" fill="#ffffff"/>
+      <text x="84" y="228" font-size="30" font-weight="800" fill="#191f28">① 상환방식</text>
+      <text x="84" y="276" font-size="24" fill="#4e5968">만기일시는 이자가 가장 많고, 원금균등은 초반 부담이 큽니다.</text>
+      <text x="84" y="310" font-size="22" fill="#8b95a1">원리금균등 · 원금균등 · 만기일시 · 거치 후 분할</text>
+    </g>
+    <g>
+      <rect x="40" y="348" width="820" height="158" rx="26" fill="#ffffff"/>
+      <text x="84" y="404" font-size="30" font-weight="800" fill="#191f28">② 보증료</text>
+      <text x="84" y="452" font-size="24" fill="#4e5968">보증서 대출은 금리와 별도로 보증료가 붙습니다.</text>
+      <text x="84" y="486" font-size="22" fill="#8b95a1">보증기관·신용등급·보증기간에 따라 다릅니다.</text>
+    </g>
+    <g>
+      <rect x="40" y="524" width="820" height="158" rx="26" fill="#ffffff"/>
+      <text x="84" y="580" font-size="30" font-weight="800" fill="#191f28">③ 부대비용</text>
+      <text x="84" y="628" font-size="24" fill="#4e5968">인지세, 근저당 설정비, 중도상환수수료까지 더해야 실제 비용입니다.</text>
+      <text x="84" y="662" font-size="22" fill="#8b95a1">중도상환수수료는 상환 시점에 따라 달라집니다.</text>
+    </g>
+    <g>
+      <rect x="40" y="700" width="820" height="158" rx="26" fill="#ffffff"/>
+      <text x="84" y="756" font-size="30" font-weight="800" fill="#191f28">④ 변동인지 고정인지</text>
+      <text x="84" y="804" font-size="24" fill="#4e5968">변동금리는 기준금리가 오르면 월 상환액도 올라갑니다.</text>
+      <text x="84" y="838" font-size="22" fill="#8b95a1">5년 만기라면 금리 상승 시나리오를 한 번 계산해 두세요.</text>
+    </g>
+    <g>
+      <rect x="40" y="876" width="820" height="158" rx="26" fill="#ffffff"/>
+      <text x="84" y="932" font-size="30" font-weight="800" fill="#191f28">⑤ 우대금리 조건</text>
+      <text x="84" y="980" font-size="24" fill="#4e5968">노란우산·비수도권·성실상환 같은 조건을 채우면 금리가 내려갑니다.</text>
+      <text x="84" y="1014" font-size="22" fill="#8b95a1">조건을 채우지 못하면 처음 안내받은 금리로 돌아갑니다.</text>
+    </g>
+    <text x="56" y="1084" font-size="22" fill="#8b95a1">비교할 때는 ‘월 상환액’이 아니라 ‘만기까지 갚는 총액’으로 보세요.</text>
+  </g>
+</svg>

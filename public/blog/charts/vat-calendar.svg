@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1180" width="900" height="1180" role="img" aria-label="개인사업자 부가가치세 신고 달력: 1월 25일, 4월 25일, 7월 25일, 10월 25일">
+  <rect width="900" height="1180" fill="#f2f4f6"/>
+  <text x="56" y="86" font-family="Noto Sans CJK KR, sans-serif" font-size="46" font-weight="800" fill="#191f28">부가세 신고 달력</text>
+  <text x="56" y="132" font-family="Noto Sans CJK KR, sans-serif" font-size="25" fill="#4e5968">개인사업자는 1월과 7월, 두 번만 기억하면 됩니다.</text>
+
+  <g font-family="Noto Sans CJK KR, sans-serif">
+    <g>
+      <rect x="40" y="170" width="820" height="200" rx="28" fill="#ffffff"/>
+      <rect x="40" y="170" width="14" height="200" rx="7" fill="#3182f6"/>
+      <text x="88" y="228" font-size="34" font-weight="800" fill="#3182f6">1월 25일</text>
+      <text x="88" y="276" font-size="30" font-weight="800" fill="#191f28">2기 확정신고 (지난해 7~12월)</text>
+      <text x="88" y="322" font-size="24" fill="#4e5968">간이과세자는 1년치를 이때 한 번에 신고합니다.</text>
+    </g>
+    <g>
+      <rect x="40" y="392" width="820" height="200" rx="28" fill="#ffffff"/>
+      <rect x="40" y="392" width="14" height="200" rx="7" fill="#d1d6db"/>
+      <text x="88" y="450" font-size="34" font-weight="800" fill="#4e5968">4월 25일</text>
+      <text x="88" y="498" font-size="30" font-weight="800" fill="#191f28">1기 예정고지 납부</text>
+      <text x="88" y="544" font-size="24" fill="#4e5968">직전 6개월 납부세액의 50%를 미리 냅니다. (일반과세자)</text>
+    </g>
+    <g>
+      <rect x="40" y="614" width="820" height="200" rx="28" fill="#ffffff"/>
+      <rect x="40" y="614" width="14" height="200" rx="7" fill="#3182f6"/>
+      <text x="88" y="672" font-size="34" font-weight="800" fill="#3182f6">7월 25일</text>
+      <text x="88" y="720" font-size="30" font-weight="800" fill="#191f28">1기 확정신고 (1~6월)</text>
+      <text x="88" y="766" font-size="24" fill="#4e5968">간이과세자도 세금계산서를 발급했다면 신고 대상입니다.</text>
+    </g>
+    <g>
+      <rect x="40" y="836" width="820" height="200" rx="28" fill="#ffffff"/>
+      <rect x="40" y="836" width="14" height="200" rx="7" fill="#d1d6db"/>
+      <text x="88" y="894" font-size="34" font-weight="800" fill="#4e5968">10월 25일</text>
+      <text x="88" y="942" font-size="30" font-weight="800" fill="#191f28">2기 예정고지 납부</text>
+      <text x="88" y="988" font-size="24" fill="#4e5968">예정고지 세액은 다음 확정신고에서 기납부세액으로 차감됩니다.</text>
+    </g>
+    <text x="56" y="1100" font-size="22" fill="#8b95a1">기한이 주말·공휴일이면 다음 영업일까지입니다. 예정고지 대상자도 사업이 부진하면 예정신고로 바꿀 수 있습니다.</text>
+  </g>
+</svg>

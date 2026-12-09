@@ -8,51 +8,15 @@
  * - 확인하지 않은 금액·마감일은 글에 쓰지 않는다. 제도 설명은 "공고문에서 확인"으로 안내한다.
  */
 
-export interface BlogImage {
-  src: string;
-  alt: string;
-  caption?: string;
-  /** 원본 픽셀 크기 (모바일에서 비율이 흔들리지 않게) */
-  width?: number;
-  height?: number;
-}
+import type { BlogPost } from "./types";
+import { PHOTO_CREDIT } from "./types";
+import { TAX_POSTS } from "./tax";
+import { FINANCE_POSTS } from "./finance";
+import { INSURANCE_POSTS } from "./insurance";
+import { PENSION_POSTS } from "./pension";
 
-export interface BlogStep {
-  title: string;
-  body: string;
-}
-
-export interface BlogSection {
-  heading?: string;
-  paragraphs?: string[];
-  bullets?: string[];
-  steps?: BlogStep[];
-  image?: BlogImage;
-  callout?: { title: string; body: string };
-}
-
-export interface BlogFaq {
-  question: string;
-  answer: string;
-}
-
-export interface BlogPost {
-  slug: string;
-  title: string;
-  /** 검색·SNS 설명 (150자 내외) */
-  description: string;
-  /** 목록 카드에서 쓰는 한 줄 요약 */
-  excerpt: string;
-  publishedAt: string;
-  updatedAt: string;
-  tags: string[];
-  readingMinutes: number;
-  cover: BlogImage;
-  sections: BlogSection[];
-  faq: BlogFaq[];
-  /** 글 끝에서 연결하는 자격 매칭 안내 문구 */
-  cta?: { title: string; body: string; href: string; label: string };
-}
+export type { BlogFaq, BlogImage, BlogPost, BlogSection, BlogStep } from "./types";
+export { POLICY_NOTICE } from "./types";
 
 export const BLOG_FAMILY = [
   {
@@ -79,18 +43,10 @@ export const BLOG_FAMILY = [
 
 export const CREDITS_PATH = "/blog/credits";
 
-const PHOTO_CREDIT = {
-  market: "사진: Visviva (퍼블릭 도메인), Wikimedia Commons",
-  street: "사진: lumoplank (CC0), Wikimedia Commons",
-  gov: "사진: Seoul Institute (CC BY 4.0), Wikimedia Commons",
-  handshake: "사진: EU2016 SK (CC0), Wikimedia Commons",
-  deskWork: "사진: Shixart1985 (CC BY 2.0), Wikimedia Commons",
-  deskCoffee: "사진: Shixart1985 (CC BY 2.0), Wikimedia Commons",
-} as const;
-
 export const POSTS: BlogPost[] = [
   {
     slug: "small-business-funding-checklist",
+    category: "subsidy",
     title: "소상공인 지원금, 신청 전에 이것부터 확인하세요 — 체크리스트 7",
     description:
       "소상공인 지원사업 공고를 보고 바로 신청하기 전에 확인해야 할 7가지를 정리했습니다. 마감일, 지원 제외 업종, 매출·고용 증빙, 대표자 자격까지 순서대로 확인하세요.",
@@ -214,6 +170,7 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "preliminary-startup-package-guide",
+    category: "subsidy",
     title: "예비창업패키지, 처음 준비하는 사람을 위한 순서",
     description:
       "예비창업패키지류 사업화 지원사업을 처음 준비할 때 필요한 순서를 정리했습니다. 공고 읽기, 자격 확인, 사업계획서 구조, 발표 평가 준비까지.",
@@ -334,6 +291,7 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "how-to-match-my-eligibility",
+    category: "subsidy",
     title: "내 조건으로 지원금 찾는 법 — 자격 매칭 4단계",
     description:
       "지역·창업연차·매출·고용 조건을 정리하고, 공고의 자격 요건과 비교하는 방법을 4단계로 설명합니다. 지원금365 자격 매칭 레이더 사용법도 함께.",
@@ -427,6 +385,7 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "december-2026-funding-deadline",
+    category: "subsidy",
     title: "12월 지원사업 마감 관리 — 연말에 놓치기 쉬운 5가지",
     description:
       "연말에는 공고가 몰리고 담당자 연락도 어려워집니다. 12월 지원사업 마감을 놓치지 않기 위한 관리 방법 5가지를 정리했습니다.",
@@ -531,6 +490,10 @@ export const POSTS: BlogPost[] = [
       label: "마감 임박 공고 보기",
     },
   },
+  ...TAX_POSTS,
+  ...FINANCE_POSTS,
+  ...INSURANCE_POSTS,
+  ...PENSION_POSTS,
 ];
 
 export function getAllPosts(): BlogPost[] {
@@ -541,6 +504,11 @@ export function getPost(slug: string): BlogPost | null {
   return POSTS.find((post) => post.slug === slug) ?? null;
 }
 
+/** 디렉토리 하나에 속한 글 (최신순) */
+export function postsByCategory(category: string): BlogPost[] {
+  return getAllPosts().filter((post) => post.category === category);
+}
+
 export function relatedPosts(slug: string, limit = 2): BlogPost[] {
   const current = getPost(slug);
   if (!current) return getAllPosts().slice(0, limit);
@@ -548,7 +516,10 @@ export function relatedPosts(slug: string, limit = 2): BlogPost[] {
     .filter((post) => post.slug !== slug)
     .map((post) => ({
       post,
-      score: post.tags.filter((tag) => current.tags.includes(tag)).length,
+      // 같은 디렉토리 글을 먼저 보여 주고, 그다음 해시태그가 겹치는 순서로.
+      score:
+        (post.category === current.category ? 10 : 0) +
+        post.tags.filter((tag) => current.tags.includes(tag)).length,
     }))
     .sort((a, b) => b.score - a.score || b.post.publishedAt.localeCompare(a.post.publishedAt))
     .slice(0, limit)
