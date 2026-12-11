@@ -135,7 +135,7 @@ export const FINANCE_POSTS: BlogPost[] = [
   },
   {
     slug: "loan-total-cost-comparison",
-    category: "finance",
+    category: "loan",
     title: "대출 비교는 총상환액으로 — 금리만 보면 놓치는 5가지",
     description:
       "같은 금리라도 상환방식과 부대비용에 따라 5년 뒤 갚는 돈이 달라집니다. 사업자 대출을 비교할 때 확인해야 할 5가지와 계산 방법을 정리했습니다.",

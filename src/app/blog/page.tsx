@@ -4,14 +4,14 @@ import { ArrowRight, Newspaper } from "lucide-react";
 import { CategoryTabs } from "@/components/blog/category-tabs";
 import { PostCard } from "@/components/blog/post-card";
 import { SiteNetwork } from "@/components/blog/site-network";
-import { BLOG_CATEGORIES } from "@/lib/blog/categories";
+import { BLOG_CATEGORIES, BLOG_CATEGORY_GROUPS } from "@/lib/blog/categories";
 import { getAllPosts, postsByCategory } from "@/lib/blog/posts";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "지원금365 블로그 — 지원사업·세금·4대보험·연금 가이드",
   description:
-    "소상공인·개인사업자를 위한 실무 가이드. 지원사업 공고 읽는 법, 부가세·종합소득세, 정책자금과 대출, 4대보험, 국민연금까지 디렉토리별로 정리합니다.",
+    "소상공인·개인사업자를 위한 실무 가이드. 지원사업 공고 읽는 법부터 자격·마감 관리, 창업·소상공인 자금, 부가세·환급, 정책자금·대출, 4대보험·고용, 연금·복지, 주거·청년·시니어·육아까지 20개 디렉토리로 정리했습니다.",
   alternates: { canonical: "/blog" },
   openGraph: {
     title: "지원금365 블로그",
@@ -84,35 +84,48 @@ export default function BlogIndexPage() {
         <CategoryTabs />
 
         <section aria-labelledby="directories-title" className="mt-4">
-          <h2 id="directories-title" className="sr-only">
-            디렉토리
-          </h2>
-          <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-            {BLOG_CATEGORIES.map((category) => {
-              const count = postsByCategory(category.slug).length;
+          <div className="flex items-baseline justify-between gap-3">
+            <h2 id="directories-title" className="text-[17px] font-extrabold text-fg">
+              디렉토리
+            </h2>
+            <span className="text-[12.5px] text-subtle">{BLOG_CATEGORIES.length}개</span>
+          </div>
+          <div className="mt-2 space-y-3">
+            {BLOG_CATEGORY_GROUPS.map((group) => {
+              const categories = BLOG_CATEGORIES.filter((category) => category.group === group);
               return (
-                <li key={category.slug}>
-                  <Link
-                    href={`/blog/${category.slug}`}
-                    className="flex h-full items-center justify-between gap-3 rounded-2xl bg-surface px-4 py-3.5 shadow-card transition-shadow hover:shadow-lift"
-                  >
-                    <span className="min-w-0">
-                      <span className="flex items-center gap-1.5 text-[14.5px] font-extrabold text-fg">
-                        {category.name}
-                        <ArrowRight aria-hidden className="size-3.5 text-subtle" />
-                      </span>
-                      <span className="mt-0.5 block truncate text-[12.5px] text-muted">
-                        {category.lead}
-                      </span>
-                    </span>
-                    <span className="shrink-0 rounded-full bg-surface-2 px-2 py-0.5 text-[11.5px] font-bold text-muted">
-                      {count}편
-                    </span>
-                  </Link>
-                </li>
+                <div key={group}>
+                  <p className="px-1 text-[12px] font-bold tracking-[0.02em] text-subtle">{group}</p>
+                  <ul className="mt-1 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                    {categories.map((category) => {
+                      const count = postsByCategory(category.slug).length;
+                      return (
+                        <li key={category.slug}>
+                          <Link
+                            href={`/blog/${category.slug}`}
+                            className="flex h-full items-center justify-between gap-3 rounded-2xl bg-surface px-4 py-3.5 shadow-card transition-shadow hover:shadow-lift"
+                          >
+                            <span className="min-w-0">
+                              <span className="flex items-center gap-1.5 text-[14.5px] font-extrabold text-fg">
+                                {category.name}
+                                <ArrowRight aria-hidden className="size-3.5 text-subtle" />
+                              </span>
+                              <span className="mt-0.5 block truncate text-[12.5px] text-muted">
+                                {category.lead}
+                              </span>
+                            </span>
+                            <span className="shrink-0 rounded-full bg-surface-2 px-2 py-0.5 text-[11.5px] font-bold text-muted">
+                              {count}편
+                            </span>
+                          </Link>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
               );
             })}
-          </ul>
+          </div>
         </section>
 
         <section aria-labelledby="posts-title" className="mt-5">

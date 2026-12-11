@@ -120,7 +120,7 @@ export const PENSION_POSTS: BlogPost[] = [
   },
   {
     slug: "benefits-by-age",
-    category: "pension",
+    category: "welfare",
     title: "60·65·70세, 나이 들수록 새로 생기는 혜택",
     description:
       "만 60세부터 80세까지, 나이가 되면 새로 신청할 수 있는 복지 제도를 정리했습니다. 2026년 기초연금 기준과 신청 방법, 자주 놓치는 부분까지.",

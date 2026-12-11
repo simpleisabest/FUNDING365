@@ -9,12 +9,13 @@
  */
 
 import type { BlogPost } from "./types";
-import { PHOTO_CREDIT } from "./types";
+import { PHOTO_CREDIT, POLICY_NOTICE } from "./types";
 import { TAX_POSTS } from "./tax";
 import { FINANCE_POSTS } from "./finance";
 import { INSURANCE_POSTS } from "./insurance";
 import { PENSION_POSTS } from "./pension";
 import { DAILY_1210_POSTS } from "./daily-1210";
+import { LIFE_FAMILY_POSTS } from "./life-family";
 
 export type { BlogFaq, BlogImage, BlogPost, BlogSection, BlogStep } from "./types";
 export { POLICY_NOTICE } from "./types";
@@ -46,6 +47,7 @@ export const CREDITS_PATH = "/blog/credits";
 
 export const POSTS: BlogPost[] = [
   ...DAILY_1210_POSTS,
+  ...LIFE_FAMILY_POSTS,
   {
     slug: "small-business-funding-checklist",
     category: "subsidy",
@@ -172,7 +174,7 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "preliminary-startup-package-guide",
-    category: "subsidy",
+    category: "startup",
     title: "예비창업패키지, 처음 준비하는 사람을 위한 순서",
     description:
       "예비창업패키지류 사업화 지원사업을 처음 준비할 때 필요한 순서를 정리했습니다. 공고 읽기, 자격 확인, 사업계획서 구조, 발표 평가 준비까지.",
@@ -266,6 +268,13 @@ export const POSTS: BlogPost[] = [
           caption: "평가도 결국 항목별 배점입니다. 배점이 큰 항목부터 채우세요.",
         },
       },
+      {
+        heading: "정책 기준은 원문 공고에서 확인합니다",
+        paragraphs: [
+          "지원 금액·마감일·제출 서류는 공고 시점과 개정에 따라 달라집니다. 이 글은 확인 순서를 설명한 것이므로, 실제 신청 전에는 주관기관의 공식 공고문과 안내를 원문으로 확인하세요.",
+        ],
+        callout: { title: "정책 기준 확인", body: POLICY_NOTICE },
+      },
     ],
     faq: [
       {
@@ -293,7 +302,7 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "how-to-match-my-eligibility",
-    category: "subsidy",
+    category: "grant-eligibility",
     title: "내 조건으로 지원금 찾는 법 — 자격 매칭 4단계",
     description:
       "지역·창업연차·매출·고용 조건을 정리하고, 공고의 자격 요건과 비교하는 방법을 4단계로 설명합니다. 지원금365 자격 매칭 레이더 사용법도 함께.",
@@ -360,6 +369,14 @@ export const POSTS: BlogPost[] = [
           body: "자격 매칭 레이더에 입력한 조건은 서버로 보내지 않습니다. 동의한 경우에만 내 브라우저에 저장되고, 언제든 삭제할 수 있습니다.",
         },
       },
+      {
+        heading: "5단계 — 매칭 결과는 '공고문 확인 목록'으로 씁니다",
+        paragraphs: [
+          "매칭 결과는 신청 가능 여부를 확정해 주는 값이 아닙니다. 내 조건과 공고 조건이 얼마나 겹치는지를 보여 주는 참고값이므로, 점수가 높은 공고부터 원문을 열어 확인하는 순서로 쓰세요.",
+          "특히 금액·마감일·제출 서류는 요약과 원문이 다를 수 있습니다. 매칭 화면에서 확인한 내용은 메모해 두고, 접수 전에 공고문 원문과 대조하는 습관이 필요합니다.",
+        ],
+        callout: { title: "정책 기준 확인", body: POLICY_NOTICE },
+      },
     ],
     faq: [
       {
@@ -387,7 +404,7 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "december-2026-funding-deadline",
-    category: "subsidy",
+    category: "grant-deadline",
     title: "12월 지원사업 마감 관리 — 연말에 놓치기 쉬운 5가지",
     description:
       "연말에는 공고가 몰리고 담당자 연락도 어려워집니다. 12월 지원사업 마감을 놓치지 않기 위한 관리 방법 5가지를 정리했습니다.",
@@ -466,6 +483,13 @@ export const POSTS: BlogPost[] = [
           title: "새 공고는 알림으로 받으세요",
           body: "지원금365는 마감이 가까운 공고를 먼저 보여 주고, 새 공고가 올라오면 무료 알림으로 알려 드립니다.",
         },
+      },
+      {
+        heading: "정책 기준은 원문 공고에서 확인합니다",
+        paragraphs: [
+          "지원 금액·마감일·제출 서류는 공고 시점과 개정에 따라 달라집니다. 이 글은 확인 순서를 설명한 것이므로, 실제 신청 전에는 주관기관의 공식 공고문과 안내를 원문으로 확인하세요.",
+        ],
+        callout: { title: "정책 기준 확인", body: POLICY_NOTICE },
       },
     ],
     faq: [

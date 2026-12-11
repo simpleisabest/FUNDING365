@@ -57,11 +57,21 @@ describe("블로그 글", () => {
 });
 
 describe("블로그 디렉토리", () => {
-  it("디렉토리는 5개이고 slug가 겹치지 않는다", () => {
-    expect(BLOG_CATEGORIES).toHaveLength(5);
+  it("디렉토리는 20개이고 slug가 겹치지 않는다", () => {
+    expect(BLOG_CATEGORIES).toHaveLength(20);
     const slugs = BLOG_CATEGORIES.map((category) => category.slug);
     expect(new Set(slugs).size).toBe(slugs.length);
-    expect(slugs).toEqual(["subsidy", "tax", "finance", "insurance", "pension"]);
+    // 기존 5개 주소(/blog/subsidy 등)는 그대로 남는다.
+    for (const legacy of ["subsidy", "tax", "finance", "insurance", "pension"]) {
+      expect(slugs).toContain(legacy);
+    }
+    for (const category of BLOG_CATEGORIES) {
+      expect(category.name.length, category.slug).toBeGreaterThan(1);
+      expect(category.description.length, category.slug).toBeGreaterThan(60);
+      expect(category.intro.length, category.slug).toBeGreaterThan(0);
+      expect(category.keywords.length, category.slug).toBeGreaterThanOrEqual(5);
+      expect(category.group.length, category.slug).toBeGreaterThan(1);
+    }
   });
 
   it("모든 글이 존재하는 디렉토리에 속한다", () => {
@@ -70,9 +80,24 @@ describe("블로그 디렉토리", () => {
     }
   });
 
-  it("디렉토리마다 글이 2편 이상 있다", () => {
+  it("20개 디렉토리 어디에도 빈 곳이 없다(최소 1편)", () => {
     for (const category of BLOG_CATEGORIES) {
-      expect(postsByCategory(category.slug).length, category.slug).toBeGreaterThanOrEqual(2);
+      expect(postsByCategory(category.slug).length, category.slug).toBeGreaterThanOrEqual(1);
+    }
+    // 글은 반드시 한 디렉토리에만 속한다 — 합계가 전체 글 수와 같아야 한다.
+    const assigned = BLOG_CATEGORIES.reduce(
+      (sum, category) => sum + postsByCategory(category.slug).length,
+      0,
+    );
+    expect(assigned).toBe(getAllPosts().length);
+  });
+
+  it("20개 디렉토리 모두 /blog/{slug} 라우트 파일이 있다", async () => {
+    const { existsSync } = await import("node:fs");
+    const { fileURLToPath } = await import("node:url");
+    const appDir = fileURLToPath(new URL("../src/app/blog", import.meta.url));
+    for (const category of BLOG_CATEGORIES) {
+      expect(existsSync(`${appDir}/${category.slug}/page.tsx`), category.slug).toBe(true);
     }
   });
 

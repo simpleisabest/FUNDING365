@@ -4,7 +4,7 @@ import { ArrowLeft } from "lucide-react";
 import { CategoryTabs } from "@/components/blog/category-tabs";
 import { PostCard } from "@/components/blog/post-card";
 import { SiteNetwork } from "@/components/blog/site-network";
-import { BLOG_CATEGORIES, type BlogCategory } from "@/lib/blog/categories";
+import { BLOG_CATEGORIES, categoriesInGroup, type BlogCategory } from "@/lib/blog/categories";
 import { postsByCategory } from "@/lib/blog/posts";
 import { siteConfig } from "@/lib/site";
 
@@ -41,7 +41,8 @@ export function CategoryHub({ category }: { category: BlogCategory }) {
   const base = siteConfig.url.replace(/\/$/, "");
   const url = `${base}/blog/${category.slug}`;
   const posts = postsByCategory(category.slug);
-  const others = BLOG_CATEGORIES.filter((item) => item.slug !== category.slug);
+  const sameGroup = categoriesInGroup(category.group);
+  const others = BLOG_CATEGORIES.filter((item) => item.group !== category.group);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -149,15 +150,29 @@ export function CategoryHub({ category }: { category: BlogCategory }) {
         <section aria-labelledby="other-categories-title" className="mt-3">
           <div className="card-toss p-5 md:p-6">
             <h2 id="other-categories-title" className="text-[15px] font-extrabold text-fg">
-              다른 디렉토리
+              같은 그룹의 디렉토리
             </h2>
-            <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-2 text-[13.5px]">
+            <ul className="mt-2 flex flex-wrap gap-1.5">
+              {sameGroup
+                .filter((item) => item.slug !== category.slug)
+                .map((item) => (
+                  <li key={item.slug}>
+                    <Link
+                      href={`/blog/${item.slug}`}
+                      className="inline-flex h-9 items-center rounded-full bg-surface-2 px-3.5 text-[13px] font-bold text-fg hover:bg-surface-3"
+                    >
+                      {item.name}
+                    </Link>
+                  </li>
+                ))}
+            </ul>
+            <h3 className="mt-4 text-[13px] font-extrabold text-fg">다른 그룹</h3>
+            <ul className="mt-1.5 flex flex-wrap gap-x-3 gap-y-1.5 text-[13px]">
               {others.map((item) => (
                 <li key={item.slug}>
                   <Link href={`/blog/${item.slug}`} className="font-semibold text-brand-strong hover:underline">
                     {item.name}
                   </Link>
-                  <span className="ml-1 text-[12px] text-subtle">{item.lead}</span>
                 </li>
               ))}
             </ul>

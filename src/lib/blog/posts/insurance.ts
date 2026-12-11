@@ -110,7 +110,7 @@ export const INSURANCE_POSTS: BlogPost[] = [
   },
   {
     slug: "employment-insurance-employer",
-    category: "insurance",
+    category: "employment",
     title: "고용보험, 사업주가 챙길 지원과 신고 기한",
     description:
       "고용보험은 근로자만의 제도가 아닙니다. 사업주가 받을 수 있는 고용유지지원금·고용장려금, 신고 기한, 2027년 보험료율 인상 내용을 정리했습니다.",
