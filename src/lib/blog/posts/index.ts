@@ -15,6 +15,7 @@ import { FINANCE_POSTS } from "./finance";
 import { INSURANCE_POSTS } from "./insurance";
 import { PENSION_POSTS } from "./pension";
 import { DAILY_1210_POSTS } from "./daily-1210";
+import { DAILY_1212_POSTS } from "./daily-1212";
 import { LIFE_FAMILY_POSTS } from "./life-family";
 
 export type { BlogFaq, BlogImage, BlogPost, BlogSection, BlogStep } from "./types";
@@ -47,6 +48,7 @@ export const CREDITS_PATH = "/blog/credits";
 
 export const POSTS: BlogPost[] = [
   ...DAILY_1210_POSTS,
+  ...DAILY_1212_POSTS,
   ...LIFE_FAMILY_POSTS,
   {
     slug: "small-business-funding-checklist",
