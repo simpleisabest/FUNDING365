@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Logo } from "@/components/logo";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { AlertDialog } from "@/components/alert-dialog";
+import { ShareButton } from "@/components/share-button";
 
 export function SiteHeader() {
   return (
@@ -15,8 +16,9 @@ export function SiteHeader() {
         >
           {[
             { href: "/match", label: "자격 매칭" },
+            { href: "/credit", label: "신용·금융" },
+            { href: "/senior-care", label: "기초연금" },
             { href: "/?sort=deadline", label: "마감 임박" },
-            { href: "/?sort=new", label: "신규 공고" },
             { href: "/blog", label: "블로그" },
             { href: "/saved", label: "저장한 공고" },
           ].map((item) => (
@@ -31,6 +33,7 @@ export function SiteHeader() {
         </nav>
 
         <div className="ml-auto flex items-center gap-1.5">
+          <ShareButton />
           <AlertDialog source="header" label="알림 받기" />
           <ThemeToggle />
         </div>

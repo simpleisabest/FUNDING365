@@ -24,6 +24,7 @@ import { ConsultCta } from "@/components/consult-cta";
 import { SponsorBanner } from "@/components/sponsor/sponsor-banner";
 import { AlertDialog } from "@/components/alert-dialog";
 import { SectionHeading } from "@/components/section-heading";
+import { OG_IMAGES } from "@/lib/site";
 
 interface ProgramPageProps {
   params: Promise<{ id: string }>;
@@ -50,6 +51,7 @@ export async function generateMetadata({ params }: ProgramPageProps): Promise<Me
       title: program.title,
       description: program.summary.slice(0, 150),
       type: "article",
+      images: [OG_IMAGES.home],
     },
   };
 }

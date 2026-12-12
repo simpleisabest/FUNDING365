@@ -4,7 +4,7 @@ import Link from "next/link";
 import { formatKstDateTime, formatKrw, monthLabel, phaseLabel } from "@/lib/sponsor/engine";
 import { getSponsorOverview } from "@/lib/sponsor/service";
 import { SITE_CONTACT_EMAIL } from "@/lib/sponsor/contracts";
-import { siteConfig } from "@/lib/site";
+import { OG_IMAGES, siteConfig } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   title: "월간 스폰서 입찰",
   description: pageDescription,
   alternates: { canonical: "/sponsor" },
-  openGraph: { title: "월간 스폰서 입찰", description: pageDescription },
+  openGraph: { title: "월간 스폰서 입찰", description: pageDescription, images: [OG_IMAGES.home] },
 };
 
 const flow = [

@@ -329,6 +329,45 @@ export default async function HomePage({ searchParams }: HomePageProps) {
           </div>
         </section>
 
+        {/* ── 자가진단 두 메뉴 (2026-12-12 추가) ─────────────── */}
+        <section aria-labelledby="diag-title" className="card-toss mt-3 p-5 md:p-6">
+          <div className="flex items-end justify-between gap-3">
+            <h2 id="diag-title" className="text-[20px] font-extrabold text-fg md:text-[22px]">
+              숫자로 먼저 확인하세요
+            </h2>
+          </div>
+          <ul className="mt-4 grid gap-2.5 sm:grid-cols-2">
+            <li>
+              <Link
+                href="/credit"
+                className="flex h-full flex-col gap-2 rounded-2xl bg-surface-2 p-4 transition-colors hover:bg-surface-3"
+              >
+                <span className="grid size-10 place-items-center rounded-xl bg-brand-soft text-brand-strong">
+                  <TrendingUp aria-hidden className="size-5" />
+                </span>
+                <span className="text-[15px] font-bold leading-snug text-fg">신용점수·금융회복 자가진단</span>
+                <span className="text-[13px] leading-snug text-muted">
+                  통신비·건보료 가점, 카드 비율, 부채상환, 새출발기금 대상 확인
+                </span>
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/senior-care"
+                className="flex h-full flex-col gap-2 rounded-2xl bg-surface-2 p-4 transition-colors hover:bg-surface-3"
+              >
+                <span className="grid size-10 place-items-center rounded-xl bg-brand-soft text-brand-strong">
+                  <ShieldCheck aria-hidden className="size-5" />
+                </span>
+                <span className="text-[15px] font-bold leading-snug text-fg">기초연금·간병비 모의계산</span>
+                <span className="text-[13px] leading-snug text-muted">
+                  기초연금 자격, 장기요양등급, 요양원·방문요양 본인부담
+                </span>
+              </Link>
+            </li>
+          </ul>
+        </section>
+
         {/* ── 새로운 사업 기회 ─────────────────────────────── */}
         <section
           id="blog"

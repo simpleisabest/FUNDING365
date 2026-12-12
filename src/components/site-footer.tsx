@@ -52,6 +52,12 @@ export function SiteFooter() {
           <Link href="/about" className="hover:text-fg">
             서비스 안내
           </Link>
+          <Link href="/credit" className="hover:text-fg">
+            신용·금융 자가진단
+          </Link>
+          <Link href="/senior-care" className="hover:text-fg">
+            기초연금·간병비 계산
+          </Link>
           <Link href="/terms" className="font-medium hover:text-fg">
             이용약관
           </Link>

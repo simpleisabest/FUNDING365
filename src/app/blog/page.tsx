@@ -6,7 +6,7 @@ import { PostCard } from "@/components/blog/post-card";
 import { SiteNetwork } from "@/components/blog/site-network";
 import { BLOG_CATEGORIES, BLOG_CATEGORY_GROUPS } from "@/lib/blog/categories";
 import { getAllPosts, postsByCategory } from "@/lib/blog/posts";
-import { siteConfig } from "@/lib/site";
+import { OG_IMAGES, siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "지원금365 블로그 — 지원사업·세금·4대보험·연금 가이드",
@@ -18,6 +18,7 @@ export const metadata: Metadata = {
     description: "지원사업·세금·4대보험·연금을 디렉토리별로 정리한 실무 가이드",
     url: `${siteConfig.url}/blog`,
     locale: "ko_KR",
+    images: [OG_IMAGES.home],
   },
 };
 

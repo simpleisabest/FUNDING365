@@ -6,7 +6,7 @@ import { getProgramCollection } from "@/lib/programs/store";
 import { filterPrograms } from "@/lib/filters";
 import { isRadarStale } from "@/lib/programs/radar";
 import { formatDate } from "@/lib/dates";
-import { siteConfig } from "@/lib/site";
+import { OG_IMAGES, siteConfig } from "@/lib/site";
 
 export const revalidate = 1_800;
 
@@ -20,6 +20,7 @@ export const metadata: Metadata = {
     description:
       "몰라서 못 받는 지원금 0원! 내 자격에 딱 맞는 보조금, 뜨자마자 푸시로 받아보세요.",
     url: `${siteConfig.url}/match`,
+    images: [OG_IMAGES.home],
   },
 };
 

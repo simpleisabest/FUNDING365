@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { SponsorLive } from "@/components/sponsor/sponsor-live";
 import { findSponsorSlot } from "@/lib/sponsor/slots";
 import { getSlotView } from "@/lib/sponsor/service";
+import { OG_IMAGES } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: SlotPageProps): Promise<Metad
     title: `${slot.name} 입찰`,
     description,
     alternates: { canonical: `/sponsor/${slot.id}` },
-    openGraph: { title: `${slot.name} 입찰`, description },
+    openGraph: { title: `${slot.name} 입찰`, description, images: [OG_IMAGES.home] },
   };
 }
 

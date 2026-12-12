@@ -5,7 +5,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { BottomNav } from "@/components/bottom-nav";
 import { PixelTracker } from "@/components/pixel/pixel-tracker";
 import { TopBanner } from "@/components/top-banner";
-import { siteConfig } from "@/lib/site";
+import { OG_COPY, OG_IMAGES, siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -46,16 +46,17 @@ export const metadata: Metadata = {
     type: "website",
     locale: "ko_KR",
     siteName: siteConfig.name,
-    title: siteConfig.title,
-    description: siteConfig.description,
+    // 공유 카드: 큰 한글 후크 + 전용 그림(1200×630). 카카오톡 미리보기 기준.
+    title: OG_COPY.home.title,
+    description: OG_COPY.home.description,
     url: siteConfig.url,
-    images: [{ url: "/icon-512.png", width: 512, height: 512, alt: siteConfig.name }],
+    images: [OG_IMAGES.home],
   },
   twitter: {
     card: "summary_large_image",
-    title: siteConfig.title,
-    description: siteConfig.description,
-    images: ["/icon-512.png"],
+    title: OG_COPY.home.title,
+    description: OG_COPY.home.description,
+    images: [OG_IMAGES.home.url],
   },
   robots: {
     index: true,
