@@ -17,6 +17,7 @@ import { PENSION_POSTS } from "./pension";
 import { DAILY_1210_POSTS } from "./daily-1210";
 import { DAILY_1212_POSTS } from "./daily-1212";
 import { LIFE_FAMILY_POSTS } from "./life-family";
+import { DAILY_1214_POSTS } from "./daily-1214";
 
 export type { BlogFaq, BlogImage, BlogPost, BlogSection, BlogStep } from "./types";
 export { POLICY_NOTICE } from "./types";
@@ -50,6 +51,7 @@ export const POSTS: BlogPost[] = [
   ...DAILY_1210_POSTS,
   ...DAILY_1212_POSTS,
   ...LIFE_FAMILY_POSTS,
+  ...DAILY_1214_POSTS,
   {
     slug: "small-business-funding-checklist",
     category: "subsidy",
