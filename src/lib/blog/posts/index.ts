@@ -19,6 +19,7 @@ import { DAILY_1212_POSTS } from "./daily-1212";
 import { DAILY_1213_POSTS } from "./daily-1213";
 import { LIFE_FAMILY_POSTS } from "./life-family";
 import { DAILY_1214_POSTS } from "./daily-1214";
+import { UPGRADE_SECTIONS } from "./upgrade-2026-12";
 import { DAILY_1215_POSTS } from "./daily-1215";
 
 export type { BlogFaq, BlogImage, BlogPost, BlogSection, BlogStep } from "./types";
@@ -49,7 +50,7 @@ export const BLOG_FAMILY = [
 
 export const CREDITS_PATH = "/blog/credits";
 
-export const POSTS: BlogPost[] = [
+const BASE_POSTS: BlogPost[] = [
   ...DAILY_1210_POSTS,
   ...DAILY_1212_POSTS,
   ...DAILY_1213_POSTS,
@@ -529,6 +530,17 @@ export const POSTS: BlogPost[] = [
   ...INSURANCE_POSTS,
   ...PENSION_POSTS,
 ];
+
+/** 2026-12 보강 섹션을 원문 뒤에 이어 붙인다(원문은 그대로). */
+export const POSTS: BlogPost[] = BASE_POSTS.map((post) => {
+  const added = UPGRADE_SECTIONS[post.slug];
+  if (!added || added.length === 0) return post;
+  return {
+    ...post,
+    updatedAt: "2026-12-15T09:00:00+09:00",
+    sections: [...post.sections, ...added],
+  };
+});
 
 export function getAllPosts(): BlogPost[] {
   return [...POSTS].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
