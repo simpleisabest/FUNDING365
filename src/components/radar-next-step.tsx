@@ -57,14 +57,13 @@ export function RadarNextStep({ className = "" }: { className?: string }) {
       </div>
 
       <div className="mt-3 flex flex-wrap items-center gap-2">
-        <span className="text-[12px] text-subtle">사업계획서·자격 검토</span>
         <a
           href={siteConfig.company.kakaoChat}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex h-8 items-center rounded-full bg-surface px-3 text-[12px] font-bold text-brand-strong hover:bg-surface-3"
         >
-          비자이토 카카오톡 채널
+          사업계획서 검토 · 카카오톡 채널
         </a>
         <a
           href="https://www.bizaito.com/salesman365"
