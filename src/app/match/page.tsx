@@ -21,6 +21,7 @@ export const metadata: Metadata = {
     description:
       "몰라서 못 받는 지원금 0원! 내 자격에 딱 맞는 보조금, 뜨자마자 푸시로 받아보세요.",
     url: `${siteConfig.url}/match`,
+    images: [{ url: "/icon-512.png", width: 512, height: 512, alt: siteConfig.name }],
   },
 };
 
