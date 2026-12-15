@@ -56,20 +56,20 @@ export function RadarNextStep({ className = "" }: { className?: string }) {
         </div>
       </div>
 
-      <div className="mt-3 flex flex-wrap items-center gap-2">
+      <div className="mt-3 grid grid-cols-2 gap-2">
         <a
           href={siteConfig.company.kakaoChat}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex h-8 items-center rounded-full bg-surface px-3 text-[12px] font-bold text-brand-strong hover:bg-surface-3"
+          className="inline-flex h-9 items-center justify-center rounded-full bg-surface px-2 text-[12px] font-bold text-brand-strong hover:bg-surface-3"
         >
-          사업계획서 검토 · 카카오톡 채널
+          사업계획서 카톡 상담
         </a>
         <a
           href="https://www.bizaito.com/salesman365"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex h-8 items-center rounded-full bg-surface px-3 text-[12px] font-bold text-brand-strong hover:bg-surface-3"
+          className="inline-flex h-9 items-center justify-center rounded-full bg-surface px-2 text-[12px] font-bold text-brand-strong hover:bg-surface-3"
         >
           온라인 세일즈맨 365
         </a>
