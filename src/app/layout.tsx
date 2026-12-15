@@ -82,6 +82,35 @@ export const viewport: Viewport = {
  * 글자가 보이지 않는 사고가 있었다. 이제 다크는 사용자가 토글을 눌러
  * 저장한 경우(localStorage 'f365-theme' === 'dark')에만 켠다.
  */
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${siteConfig.url}/#website`,
+      name: siteConfig.name,
+      alternateName: siteConfig.nameEn,
+      url: siteConfig.url,
+      description: siteConfig.description,
+      inLanguage: "ko-KR",
+      publisher: { "@id": `${siteConfig.url}/#organization` },
+      potentialAction: {
+        "@type": "SearchAction",
+        target: { "@type": "EntryPoint", urlTemplate: `${siteConfig.url}/?q={search_term_string}` },
+        "query-input": "required name=search_term_string",
+      },
+    },
+    {
+      "@type": "Organization",
+      "@id": `${siteConfig.url}/#organization`,
+      name: siteConfig.company.name,
+      url: siteConfig.url,
+      email: siteConfig.company.email,
+      sameAs: [siteConfig.company.kakaoChannel],
+    },
+  ],
+};
+
 const themeScript = `
 (function(){
   try {
@@ -102,6 +131,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* 비자이토 통계 허브 — 방문·이탈 집계(stats.bizaito.com). 쿠키·개인정보 없음. */}
         <script async src="https://stats.bizaito.com/t.js" data-site="fund" />
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        />
         <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="anonymous" />
         <link
           rel="stylesheet"
