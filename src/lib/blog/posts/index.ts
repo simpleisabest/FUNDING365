@@ -21,6 +21,7 @@ import { LIFE_FAMILY_POSTS } from "./life-family";
 import { DAILY_1214_POSTS } from "./daily-1214";
 import { UPGRADE_SECTIONS } from "./upgrade-2026-12";
 import { DAILY_1215_POSTS } from "./daily-1215";
+import { applyPostSectionUpgradeP3 } from "./upgrade-2026-12-p3";
 
 export type { BlogFaq, BlogImage, BlogPost, BlogSection, BlogStep } from "./types";
 export { POLICY_NOTICE } from "./types";
@@ -540,7 +541,7 @@ export const POSTS: BlogPost[] = BASE_POSTS.map((post) => {
     updatedAt: "2026-12-15T09:00:00+09:00",
     sections: [...post.sections, ...added],
   };
-});
+}).map(applyPostSectionUpgradeP3);
 
 export function getAllPosts(): BlogPost[] {
   return [...POSTS].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
