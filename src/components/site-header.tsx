@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Logo } from "@/components/logo";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { ShareButton } from "@/components/share-button";
 import { AlertDialog } from "@/components/alert-dialog";
 
 export function SiteHeader() {
@@ -33,6 +34,7 @@ export function SiteHeader() {
         <div className="ml-auto flex items-center gap-1.5">
           <AlertDialog source="header" label="알림 받기" />
           <ThemeToggle />
+          <ShareButton />
         </div>
       </div>
     </header>
