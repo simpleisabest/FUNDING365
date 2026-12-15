@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, BellRing, ShieldCheck, Sparkles } from "lucide-react";
 import { EligibilityRadar } from "@/components/eligibility-radar";
+import { RadarNextStep } from "@/components/radar-next-step";
 import { getProgramCollection } from "@/lib/programs/store";
 import { filterPrograms } from "@/lib/filters";
 import { isRadarStale } from "@/lib/programs/radar";
@@ -81,6 +82,8 @@ export default async function MatchPage() {
         <div className="mt-3">
           <EligibilityRadar programs={programs} />
         </div>
+
+        <RadarNextStep className="mt-3" />
 
         <section className="card-toss mt-3 p-5 md:p-6">
           <div className="flex items-center gap-2">

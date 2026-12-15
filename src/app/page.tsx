@@ -23,6 +23,7 @@ import { CategoryGrid } from "@/components/category-grid";
 import { SampleNotice } from "@/components/sample-notice";
 import { AlertSection } from "@/components/alert-section";
 import { ConsultCta } from "@/components/consult-cta";
+import { RadarNextStep } from "@/components/radar-next-step";
 import { AiDiagnosisDialog } from "@/components/ai-diagnosis-dialog";
 import { SponsorBanner } from "@/components/sponsor/sponsor-banner";
 import { getDeadlineInfo } from "@/lib/dates";
@@ -291,6 +292,8 @@ export default async function HomePage({ searchParams }: HomePageProps) {
               마감 임박 공고 {sections.closingSoon.length}건은 알림으로 먼저 챙겨 드려요.
             </p>
           )}
+
+          <RadarNextStep className="mt-3" />
         </section>
 
         {/* ── 역설계 창업 ──────────────────────────────────── */}
