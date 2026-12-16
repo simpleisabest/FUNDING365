@@ -21,6 +21,7 @@ import { LIFE_FAMILY_POSTS } from "./life-family";
 import { DAILY_1214_POSTS } from "./daily-1214";
 import { UPGRADE_SECTIONS } from "./upgrade-2026-12";
 import { DAILY_1215_POSTS } from "./daily-1215";
+import { DAILY_1216_POSTS } from "./daily-1216";
 import { applyPostSectionUpgradeP3 } from "./upgrade-2026-12-p3";
 
 export type { BlogFaq, BlogImage, BlogPost, BlogSection, BlogStep } from "./types";
@@ -58,6 +59,7 @@ const BASE_POSTS: BlogPost[] = [
   ...LIFE_FAMILY_POSTS,
   ...DAILY_1214_POSTS,
   ...DAILY_1215_POSTS,
+  ...DAILY_1216_POSTS,
   {
     slug: "small-business-funding-checklist",
     category: "subsidy",
