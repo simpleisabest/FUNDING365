@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T20:22:34.021Z",
+  "fetchedAt": "2026-12-16T20:53:10.225Z",
   "generator": "scripts/funding-radar.mjs",
   "source": {
     "id": "bizinfo",
@@ -12,7 +12,7 @@
       "id": "bizinfo",
       "label": "기업마당",
       "configured": true,
-      "lastFetchedAt": "2026-12-15T20:22:34.021Z",
+      "lastFetchedAt": "2026-12-16T20:53:10.225Z",
       "itemCount": 75
     }
   ],
@@ -23,6 +23,787 @@
     "failed": 0
   },
   "programs": [
+    {
+      "id": "bizinfo-6dd649e60f47c30d",
+      "title": "[충남] 천안시 2027년 바로셀로나 MWC 참여기업 모집 공고(글로벌 액셀러레이팅 지원사업)",
+      "summary": "천안 관내 우수 기술을 보유한 창업기업의 글로벌 진출을 지원하는 「2027년 천안 글로벌 액셀러레이팅 지원사업」바로셀로나 MWC 천안관에 참여할 기업을 다음과 같이 모집 공고하오니 많은 참여 바랍니다. 천안 C-STAR 인증기업 또는 천안 관내 소재 글로벌 진출 의지와 역량을 보유한 유망 스타트업 전시, 항공, 숙박, 전시물류, 글로벌 액셀러레이팅, 현지…",
+      "organization": "천안과학산업진흥원",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128431",
+      "applicationUrl": "https://www.cistep.re.kr/zboard/read.do?searchWrd=&searchCond=&pageIndex=1&ordrCond=&lmCode=notice&pd_pkid=14953",
+      "category": "컨설팅·멘토링",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": false,
+      "regions": [
+        "충남"
+      ],
+      "applyStart": "2026-12-15",
+      "applyEnd": "2026-12-23",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1863,
+      "industries": [
+        "전시물류",
+        "글로벌액셀러레이팅",
+        "MWC",
+        "바르셀로나",
+        "전시부스",
+        "운송"
+      ],
+      "tags": [
+        "전시물류",
+        "글로벌액셀러레이팅",
+        "MWC",
+        "바르셀로나"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-7dcbb326bbd4f32c",
+      "title": "[경남] 통영시 2027년 보스턴 국제수산박람회 참가업체 모집 공고",
+      "summary": "「2027 보스턴 국제식품박람회」 참가업체 모집을 위하여 아래와 같이 공고하오니 참가 희망자께서는 신청기간(2026. 12. 14. ~ 12. 18.) 내에 참가 신청서 및 구비서류를 제출하여 주시기 바랍니다. 관내 수협, 수산물 생산ㆍ가공ㆍ유통업체 등 부스임차비 및 장치비 전액, 항공료(일반석 1인 편도), 숙박비(1실), 기타 경비(통역비, 차량비,…",
+      "organization": "기초자치단체",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128430",
+      "applicationUrl": "https://www.tongyeong.go.kr/00852/00853/00858.web?amode=view&not_ancmt_mgt_no=52309&cpage=2",
+      "category": "수출·판로",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": true,
+      "regions": [
+        "경남"
+      ],
+      "applyStart": "2026-12-14",
+      "applyEnd": "2026-12-18",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1283,
+      "industries": [
+        "차량",
+        "부스장치비",
+        "통관비",
+        "국제식품박람회",
+        "보스턴",
+        "통영시"
+      ],
+      "tags": [
+        "차량",
+        "부스장치비",
+        "통관비",
+        "국제식품박람회"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-7d3f09e5952c873f",
+      "title": "[전남광주] 진도군 2027년 청정 농수산물 TV홈쇼핑 방송 판매 지원사업 신청 모집 공고",
+      "summary": "전라남도 지방보조금 관리조례 제22조에 따라 2027년 농특산품 TV홈쇼핑 방송판매 지원사업에 대하여 다음과 같이 모집 공고합니다. 관내 사업장을 둔 농수특산물 생산자(단체) TV홈쇼핑 방송 송출료 지원 방송시간 : 홈쇼핑사 별 상이",
+      "organization": "기초자치단체",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128429",
+      "applicationUrl": "https://www.jindo.go.kr/home/gosi/general.cs?act=view&notAncmtMgtNo=26622&searchCondition=&searchKeyword=&pageIndex=2",
+      "category": "수출·판로",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": true,
+      "regions": [
+        "전남",
+        "광주"
+      ],
+      "applyStart": "2026-12-14",
+      "applyEnd": "2026-12-21",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1375,
+      "industries": [
+        "전남광주",
+        "전남광주통합특별시",
+        "방송송출료",
+        "농수특산물",
+        "진도군",
+        "방송판매"
+      ],
+      "tags": [
+        "전남광주",
+        "전남광주통합특별시",
+        "방송송출료",
+        "농수특산물"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-24b5c708593e8c49",
+      "title": "[전남광주] 곡성군 2027년 공동영농 확산지원 사업자 모집 공고",
+      "summary": "농지의 규모화, 농업 경영주체를 조직화하고 법인 중심의 공동영농을 통해 생산성 향상, 경영의 규모화ㆍ전문화 및 농업소득 증대를 도모하기 위한 ‘공동영농 확산지원’ 사업의 2027년 사업자 모집을 위해 다음과 같이 공고합니다. 공동영농 요건을 충족한 농업법인(영농조합법인, 농업회사법인) 또는 농업협동조합 사업 대상자별 30억 원(1년차 12억, 2년차 18…",
+      "organization": "기초자치단체",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128428",
+      "applicationUrl": "https://www.gokseong.go.kr/board/GosiView.do?menuNo=102001003000&pageIndex=1&searchCnd=0&not_ancmt_mgt_no=35269&not_ancmt_se_code=&list_gubun=&srhCate=title&searchWrd=",
+      "category": "컨설팅·멘토링",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": true,
+      "regions": [
+        "전남",
+        "광주"
+      ],
+      "applyStart": "2026-12-15",
+      "applyEnd": "2027-01-08",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1207,
+      "industries": [
+        "농지규모화",
+        "공동영농확산지원",
+        "기반정비",
+        "전남광주",
+        "전남광주통합특별시",
+        "농업협동조합"
+      ],
+      "tags": [
+        "농지규모화",
+        "공동영농확산지원",
+        "기반정비",
+        "전남광주"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-ffd2a86f823322b7",
+      "title": "[세종] 2027년 (예비)마을기업 모집 공고",
+      "summary": "「세종특별자치시 사회적경제 육성 지원에 관한 조례」제9조 및 행정안전부「2027년 마을기업 육성사업 시행지침」에 따라, 2027년 마을기업 육성 사업에 참여할 (예비)마을기업을 지정하고자 아래와 같이 모집 공고합니다. 공동체성, 공공성, 지역성, 기업성 4가지 원칙을 고루 갖추고, 회원이 최소 5인 이상의 지역주민(읍ㆍ면 단위, 동지역)으로 구성된 법인…",
+      "organization": "직접수행",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128427",
+      "applicationUrl": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=73096&pageIndex=3",
+      "category": "컨설팅·멘토링",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": true,
+      "regions": [
+        "세종"
+      ],
+      "applyStart": "2026-12-21",
+      "applyEnd": "2026-12-28",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1276,
+      "industries": [
+        "마을기업육성사업",
+        "신규",
+        "재지정",
+        "고도화",
+        "사업비",
+        "컨설팅"
+      ],
+      "tags": [
+        "마을기업육성사업",
+        "신규",
+        "재지정",
+        "고도화"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-17b72cc489e12e3c",
+      "title": "[전북] 2027년 마을기업 지정 모집 공고",
+      "summary": "「마을기업 육성 및 지원에 관한 법률」제11조(마을기업의 지정 등)에 따라 전북특별자치도 마을기업을 다음과 같이 모집 공고합니다. 예비, 신규(1회차), 재지정(2회차), 고도화(3회차) 마을기업 예비 마을기업 : 5인 이상 주민이 참여하는 마을ㆍ단체 또는 법인(非 법인도 가능) 신규(1회차) 마을기업 : 민법에 따른 법인, 상법에 따른 회사, 협동조합…",
+      "organization": "직접수행",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128426",
+      "applicationUrl": "https://www.jeonbuk.go.kr/board/view.jeonbuk?boardId=BBS_0000129&menuCd=DOM_000000102002005000&orderBy=REGISTER_DATE:DESC,TMP_FIELD1:DESC&paging=ok&startPage=1&dataSid=674851",
+      "category": "컨설팅·멘토링",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": true,
+      "regions": [
+        "전북"
+      ],
+      "applyStart": "2026-12-15",
+      "applyEnd": "2027-01-05",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1272,
+      "industries": [
+        "전북특별자치도",
+        "마을기업육성사업",
+        "신규",
+        "재지정",
+        "고도화",
+        "사업비"
+      ],
+      "tags": [
+        "전북특별자치도",
+        "마을기업육성사업",
+        "신규",
+        "재지정"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-67fb729c1ac4f6ad",
+      "title": "2027년 우수조달공동상표 물품 지정계획 공고",
+      "summary": "2027년도 우수조달공동상표 물품 지정계획을 아래와 같이 공고합니다. 조달사업에 관한 법률 제26조 제1항 제2호 및 우수조달공동상표 물품 지정 관리규정 제3조에 해당하는 제품 조달청 우수조달공동상표 물품으로 지정 지원",
+      "organization": "직접수행",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128425",
+      "applicationUrl": "https://www.pps.go.kr/kor/bbs/view.do;jsessionid=Gyx4iMTiiC7-VxY-KJs91w4OHUoBVIJaUMZTCrZfB-lphWyMrxUb!-689561640?bbsSn=2612150008&key=00641&pageIndex=1&orderBy=wDate+desc&sc=&sw=",
+      "category": "사업화·창업",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": true,
+      "regions": [
+        "전국"
+      ],
+      "applyStart": "2027-01-04",
+      "applyEnd": "2027-09-17",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1481,
+      "industries": [
+        "전남광주",
+        "우수조달공동상표",
+        "공동상표",
+        "물품",
+        "지정",
+        "조달청"
+      ],
+      "tags": [
+        "전남광주",
+        "우수조달공동상표",
+        "공동상표",
+        "물품"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-fcd2768b18d5b659",
+      "title": "2027년 일본 도쿄 K-F&B 판로 정착 및 수출 확대 수출컨소시엄 참여기업 모집 수정 공고(FOODEX JAPAN 2027 & 팝업스토어)",
+      "summary": "(재)진주바이오산업진흥원은 국내 식품 관련 중소기업의 해외시장 진출 및 판로 정착을 위해 2026. 12. 15. 공고한 「2027 일본 도쿄 K-F&B 판로 정착 및 수출 확대 수출컨소시엄」 참여기업 모집공고의 일부 내용을 다음과 같이 수정 공고합니다. 아래 요건을 모두 충족하는 중소기업 「중소기업기본법」 제2조에 따른 중소기업 국내 식품 관련 사업장…",
+      "organization": "진주바이오산업진흥원",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128424",
+      "applicationUrl": "https://www.smes.go.kr/sme-expo/site/main/business/user/exhibition/list.do",
+      "category": "수출·판로",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": false,
+      "regions": [
+        "전국"
+      ],
+      "applyStart": "2026-12-15",
+      "applyEnd": "2026-12-27",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1821,
+      "industries": [
+        "전남광주",
+        "조미료",
+        "신선식품",
+        "특산품",
+        "부스",
+        "진주바이오산업진흥원"
+      ],
+      "tags": [
+        "전남광주",
+        "조미료",
+        "신선식품",
+        "특산품"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-63183e74c52ff237",
+      "title": "2027년 기업훈련 탄력운영제 참여기업 모집 공고",
+      "summary": "2026년 사업주 직업능력개발훈련 사업의 일환으로 실시하는「기업훈련 탄력운영제」를 붙임과 같이 공고하오니 많은 참여 바랍니다. 고용보험 가입한 기업 중 자체훈련 수요가 있는 모든 기업 「사업주 직업능력개발훈련 지원규정」에 따라 훈련비 지원 다만, 신기술(21개 분야) 훈련 시 직종별 훈련비용 기준단가의 300%까지 지원 자세한 지원내용 공고문 참조",
+      "organization": "한국산업인력공단",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128423",
+      "applicationUrl": "https://www.work24.go.kr/cm/main.do",
+      "category": "인력·교육",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": true,
+      "regions": [
+        "전국"
+      ],
+      "applyStart": null,
+      "applyEnd": null,
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1993,
+      "industries": [
+        "전남광주",
+        "탄력운영제",
+        "기업훈련",
+        "훈련비",
+        "한국산업인력공단",
+        "신기술"
+      ],
+      "tags": [
+        "전남광주",
+        "탄력운영제",
+        "기업훈련",
+        "훈련비"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-2bae5da7613bbb7e",
+      "title": "2027년 H-E-B Central Market 유통망 입점 지원 사업 공고",
+      "summary": "북미 대형유통기업 ‘H-E-B Central Market’에 입점을 희망하는 K-푸드 수출기업을 모집합니다. 관심있는 수출기업은 많은 신청 부탁드립니다. 아래에 해당하는 가공식품 수출(예정)업체 ① 한국 지역적 특색이 강하며 명인 등 프리미엄 K-푸드 제품 ② 국내 바이어 상품설명회에 참석가능한 기업(2월 마지막 주, 서울 예정) H-E-B Central…",
+      "organization": "한국농수산식품유통공사",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128422",
+      "applicationUrl": "https://global.at.or.kr/front/bizReq/brView.do?proj_id=8241&proj_detail_id=0",
+      "category": "수출·판로",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": true,
+      "regions": [
+        "서울"
+      ],
+      "applyStart": "2026-12-15",
+      "applyEnd": "2026-12-30",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1791,
+      "industries": [
+        "전남광주",
+        "K-푸드",
+        "유통망",
+        "오프라인",
+        "북미",
+        "입점"
+      ],
+      "tags": [
+        "전남광주",
+        "K-푸드",
+        "유통망",
+        "오프라인"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-48826c8846799b9f",
+      "title": "2026년 스타트업 법률 및 규제애로 해소 유공 포상 후보자 모집 공고",
+      "summary": "「2026년 스타트업 법률 및 규제애로 해소 유공」포상 후보자 모집을 다음과 같이 공고하오니 많은 관심과 참여 바랍니다. 창업ㆍ벤처 또는 법률ㆍ규제 관련 분야에 2년 이상 근무하고 있으며, 스타트업 법률ㆍ규제 애로 해소에 공이 큰 자 중소벤처기업부장관 표창 5점 포상",
+      "organization": "창업진흥원",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128420",
+      "applicationUrl": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=81&bcIdx=1073354&parentSeq=1073354",
+      "category": "컨설팅·멘토링",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": false,
+      "regions": [
+        "전국"
+      ],
+      "applyStart": "2026-12-16",
+      "applyEnd": "2026-12-31",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1456,
+      "industries": [
+        "전남광주",
+        "중소벤처기업부장관",
+        "규제애로",
+        "유공",
+        "표창",
+        "법률"
+      ],
+      "tags": [
+        "전남광주",
+        "중소벤처기업부장관",
+        "규제애로",
+        "유공"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-abe19ca34380e6c0",
+      "title": "2027년 스마트팜 컨소시엄 해외 수주지원사업 참가기업 모집 공고",
+      "summary": "농림축산식품부와 KOTRA는 스마트팜 기업의 해외 프로젝트 수주를 확대하기 위하여, “스마트팜 컨소시엄 해외 수주지원사업” 참가기업(컨소시엄)을 아래와 같이 모집하오니 관심 기업의 많은 참여 바랍니다. 중소, 중견, 협회, 기관 등 2개사 이상 구성된 컨소시엄 등 주요분야 : 정밀농업, 수직농장, 온실 기자재,스마트 농기계, 환경제어, 유통관리 등 수주…",
+      "organization": "대한무역투자진흥공사",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128419",
+      "applicationUrl": "https://kotra.or.kr/subList/20000020753/subhome/bizAply/selectBizMntInfoDetail.do?&dtlBizMntNo=26TF03N&cpbizYn=N",
+      "category": "수출·판로",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": false,
+      "regions": [
+        "전국"
+      ],
+      "supportAmount": "최대 1억원",
+      "applyStart": "2026-12-14",
+      "applyEnd": "2027-02-05",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1536,
+      "industries": [
+        "네트워킹ㅎ",
+        "전남광주",
+        "인프라구축",
+        "스마트팜",
+        "자문",
+        "컨소시엄"
+      ],
+      "tags": [
+        "네트워킹ㅎ",
+        "전남광주",
+        "인프라구축",
+        "스마트팜"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-c244f6678d9bdf22",
+      "title": "2026년 바이오헬스 글로벌 수출부대비용 지원 신청 공고(지원 확대)",
+      "summary": "보건복지부와 한국보건산업진흥원은 해외로 수출하는 국내 바이오헬스 기업을 지원하기 위해, 수출 과정에서 발생하는 물류ㆍ운송 등의 비용을 지원합니다. 국내 바이오헬스 기업 기업당 최대 1,000만원 지원 국내물류, 국제운송, 창고ㆍ풀필먼트, 해외 현지 운송, 수출포장, ITㆍ부가서비스 지원",
+      "organization": "한국보건산업진흥원",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128418",
+      "applicationUrl": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=20&no1=4938&linkId=48957935&refMenuId=MENU01485&menuId=MENU01484&maxIndex=&minIndex=&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=&continent=&country=",
+      "category": "수출·판로",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": true,
+      "regions": [
+        "전국"
+      ],
+      "supportAmount": "최대 1,000만원",
+      "applyStart": null,
+      "applyEnd": null,
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1729,
+      "industries": [
+        "전남광주",
+        "창고보관",
+        "미국시장",
+        "유럽시장",
+        "국내물류",
+        "풀필먼트"
+      ],
+      "tags": [
+        "전남광주",
+        "창고보관",
+        "미국시장",
+        "유럽시장"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-ef9c466e7a16a339",
+      "title": "[대구] 달서구 2026년 안심식당 신규업소 모집 공고",
+      "summary": "대구광역시 달서구에서는 감염병에 취약한 식사 문화를 개선하고 안전한 외식문화 조성을 위해 일반ㆍ휴게음식점을 대상으로 「안심식당」신규업소를 모집하오니 많은 참여 바랍니다. 식사를 제공하는 관내 일반ㆍ휴게음식점 지정표지판 부착, 달서맛나 홈페이지 및 네이버,카카오맵등 지정업소 표출 지원",
+      "organization": "기초자치단체",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128417",
+      "applicationUrl": "https://eminwon.dalseo.daegu.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?epcCheck=&pageIndex=2&jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=57561&homepage_pbs_yn=Y&subCheck=Y&ofr_page",
+      "category": "컨설팅·멘토링",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": true,
+      "regions": [
+        "대구"
+      ],
+      "applyStart": "2026-12-14",
+      "applyEnd": "2026-12-24",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1288,
+      "industries": [
+        "안심식당",
+        "달서구",
+        "지정",
+        "휴게음식점",
+        "일반음식점",
+        "대구광역시"
+      ],
+      "tags": [
+        "안심식당",
+        "달서구",
+        "지정",
+        "휴게음식점"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-2cd911b98bf024f1",
+      "title": "2027년 일본 도쿄 반려동물용품 전시회 (INTERPETS) 한국관 참가기업 모집 공고",
+      "summary": "KOTRA와 (사)한국펫산업수출협회는 2027년 4월 1일 ~ 4월 4일 (4일간) 일본 도쿄에서 개최되는 ‘2027 일본 도쿄 반려동물용품 전시회(INTERPETS)’ 한국관 참가기업을 아래와 같이 모집하오니 관심 기업들의 많은 신청 바랍니다.  2027 일본 도쿄 반려동물용품 전시회(INTERPETS) 한국관에 참가를 원하는 기업 전시품목 : 반려동물…",
+      "organization": "대한무역투자진흥공사",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128416",
+      "applicationUrl": "https://kotra.or.kr/subList/20000020753/subhome/bizAply/selectBizMntInfoDetail.do?&dtlBizMntNo=26EX04G&cpbizYn=N",
+      "category": "수출·판로",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": true,
+      "regions": [
+        "전국"
+      ],
+      "applyStart": "2026-12-16",
+      "applyEnd": "2026-12-31",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1654,
+      "industries": [
+        "전남광주",
+        "산업통상부",
+        "한국펫산업수출협회",
+        "디렉토리제작비",
+        "반려동물용품",
+        "한국관"
+      ],
+      "tags": [
+        "전남광주",
+        "산업통상부",
+        "한국펫산업수출협회",
+        "디렉토리제작비"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-8561811a23270adf",
+      "title": "독일 아헨대학 연계 글로벌 기술협력 및 공동 R&D 기획 지원 참여기업ㆍ연구기관 모집 공고 (4극3특 전북특별자치도지역자율R&D사업 오픈이노베이션 랩)",
+      "summary": "(재)전북테크노파크에서「독일 아헨대학 연계 글로벌 기술협력 및 공동 R&D 기획 지원 참여기업ㆍ연구기관 모집」을공고하오니 관련 기술과 역량을 보유한 기업 및 대학ㆍ연구기관의 많은 참여 바랍니다.  복합소재 융합 특수목적기계 분야의 기술ㆍ제품 또는 연구역량을 보유하고, 독일 아헨대학 등 해외 연구기관과 공동연구ㆍ기술개발 및 기술검증 과제를 제안할 수 있는…",
+      "organization": "전북테크노파크",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128415",
+      "applicationUrl": "https://rnd.jbtp.or.kr/main/menu?gc=PBUSI&do=view&spod=s1&program_id=Vdl1uU6pKUPw",
+      "category": "R&D·기술",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": true,
+      "regions": [
+        "전북"
+      ],
+      "applyStart": "2026-12-15",
+      "applyEnd": "2026-12-22",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1007,
+      "industries": [
+        "방산기계",
+        "오듈개발",
+        "글로벌기술협력",
+        "아헨대학",
+        "지역자율R&D",
+        "4극3특"
+      ],
+      "tags": [
+        "방산기계",
+        "오듈개발",
+        "글로벌기술협력",
+        "아헨대학"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-d7b419298c3cef56",
+      "title": "대ㆍ중견기업 오픈이노베이션 기술협업이음 프로그램 포스코 연계 비즈니스 밋업 참가기업ㆍ연구기관 모집 공고(4극3특 전북특별자치도지역자율R&D사업 오픈이노베이션 랩)",
+      "summary": "(재)전북테크노파크와 연구개발특구진흥재단에서는 「4극3특 전북특별자치도지역자율R&D사업 오픈이노베이션 랩」의 일환으로 기술협력 및 사업화 기회를 발굴하고 대ㆍ중견기업 밸류체인 진입을 지원하고자, 포스코의 기술수요와 기업ㆍ연구기관의 보유기술을 연계하는 비즈니스 밋업을 추진합니다. 관련 기술과 역량을 보유한 기업 및 연구기관의 많은 참여 바랍니다.  포스코의…",
+      "organization": "전북테크노파크",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128414",
+      "applicationUrl": "https://rnd.jbtp.or.kr/main/menu?gc=PBUSI&do=view&program_id=Vdl8KpPx5VOj",
+      "category": "R&D·기술",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": false,
+      "regions": [
+        "전북"
+      ],
+      "applyStart": "2026-12-15",
+      "applyEnd": "2027-01-04",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1041,
+      "industries": [
+        "지역자율R&D",
+        "4극3특",
+        "전남광주",
+        "전북특별자치도",
+        "공공R&D",
+        "전력"
+      ],
+      "tags": [
+        "지역자율R&D",
+        "4극3특",
+        "전남광주",
+        "전북특별자치도"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-3a44433271de1b5d",
+      "title": "[경기] 2027년 서울리빙디자인페어 참가업체 모집 공고",
+      "summary": "한국도자재단ㆍ이천시가 공동으로 경기도 도예업체의 신규시장 진출 및 판로 확대를 위하여 국내 최대 규모의 리빙ㆍ라이프스타일 전문 전시회인 「2027 서울리빙디자인페어」 참가를 지원합니다. 도예업체의 참가비 부담을 완화하고 신규 소비시장 진출 기회를 제공하고자 추진하는 본 사업에 참신하고 역량 있는 도예업체의 많은 관심과 참여 바랍니다. 수공예 도자 식기 및…",
+      "organization": "한국도자재단",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128413",
+      "applicationUrl": "https://forms.gle/x4iicz5DdG4gKVYD9",
+      "category": "수출·판로",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": true,
+      "regions": [
+        "경기"
+      ],
+      "applyStart": "2026-12-14",
+      "applyEnd": "2026-12-18",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1119,
+      "industries": [
+        "한국도자재단",
+        "도예업체",
+        "테이블",
+        "서울리빙디자인페어",
+        "이천시",
+        "인테리어"
+      ],
+      "tags": [
+        "한국도자재단",
+        "도예업체",
+        "테이블",
+        "서울리빙디자인페어"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-06deb5e41897d21b",
+      "title": "[경기] 부천시 2027년 SXSW Expo(South by Southwest Expo 2027) 참가기업 모집 공고",
+      "summary": "부천산업진흥원에서는 부천시 중소기업 활성화를 위해 기술ㆍ문화ㆍ콘텐츠가 융합된 세계적인 페스티벌인 「2027년 미국 SXSW(사우스 바이 사우스웨스트)」참가를 지원함으로써 기업의 해외 판로 개척의 기회를 제공하고 성공 비즈니스 창출 및 지역경제 활성화를 도모하고자 하오니 많은 참여 바랍니다. 관내 혁신기술, AI, XRㆍVR 등 관련분야 중소기업(본사 또는…",
+      "organization": "부천산업진흥원",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128412",
+      "applicationUrl": "https://www.bizbc.or.kr/kor/contents/BC0101010000.do?schM=view&bizPbancSn=11408",
+      "category": "수출·판로",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": false,
+      "regions": [
+        "경기"
+      ],
+      "applyStart": "2026-12-14",
+      "applyEnd": "2026-12-24",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 977,
+      "industries": [
+        "첨단하드웨어",
+        "의료기술",
+        "텍사스",
+        "홍보물제작비",
+        "헬스테크",
+        "문화기술"
+      ],
+      "tags": [
+        "첨단하드웨어",
+        "의료기술",
+        "텍사스",
+        "홍보물제작비"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-3b7e6c9b12cdc762",
+      "title": "2027년 1분기(56차) 사업재편지원사업 참여기업 모집 공고",
+      "summary": "한국경영혁신중소기업협회는 혁신형 중소기업의 자발적ㆍ선제적 사업재편 활성화를 위하여 신산업ㆍ탄소중립ㆍ디지털 전환ㆍ공급망 안정 분야 사업의 사업재편을 지원하고자, 산업통상부의 「사업재편 지원사업」을 아래와 같이 공고하오니 참여를 희망하는 기업들의 많은 신청을 바랍니다. 구조변경과 사업혁신을 동시에 준비중인 업력 4년 이상 중소ㆍ중견기업 등(법인사업자) 사업재…",
+      "organization": "한국경영혁신중소기업협회",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128411",
+      "applicationUrl": "https://www.mainbiz.or.kr/notice/notice.asp?page=1&bidx=6040&SFIELD=&GTXT=&gbn=1&bcate=&date_ing=&smem=1&bgbn=V",
+      "category": "R&D·기술",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": false,
+      "regions": [
+        "전국"
+      ],
+      "applyStart": "2026-12-15",
+      "applyEnd": "2027-01-14",
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 1288,
+      "industries": [
+        "자산매각",
+        "상법특례",
+        "전남광주",
+        "전용자금",
+        "산업통상부",
+        "규제특례"
+      ],
+      "tags": [
+        "자산매각",
+        "상법특례",
+        "전남광주",
+        "전용자금"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
+    {
+      "id": "bizinfo-b5c6eb5690610f52",
+      "title": "[전북] 정읍시 2026년 중소기업육성기금 지원계획 변경 공고",
+      "summary": "중소기업의 경영 안정 및 지역경제 활성화 도모를 위한 「2026년 정읍시 중소기업육성기금 지원계획」을 다음과 같이 변경 공고합니다. 관내 중소기업 중 제조업체 등(제조업 전업율 30%이상) 세부사업별 지원대상이 상이하므로 자세한 지원대상 공고문 참조  정읍시 중소기업 경영안정자금 이자(융자 업체당 3억원 이내), 전북 중소기업 육성자금 이자(융자 3억원…",
+      "organization": "기초자치단체",
+      "source": "bizinfo",
+      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128410",
+      "applicationUrl": "https://eminwon.jeongeup.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?epcCheck=&pageIndex=&jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=50935&homepage_pbs_yn=Y&subCheck=N&ofr_pageSize=10&not_ancmt_se_code=01%2C02%2C03%2C04%2C05%2C06%2C07&title=%EA%B3%A0%EC%8B%9C%EA%B3%B5%EA%B3%A0&cha_dep_code_nm=&initValue=Y&countYn=Y&list_gubun=&not_ancmt_sj=&not_ancmt_cn=&dept_nm=&cgg_code=&yyyy=&yyyymmdd=&recent_mm=&last_mm=&nodate_recent_mm=&nodate_last_mm=&not_ancmt_reg_no=&Key=B_Subject&temp=%EC%A7%80%EC%9B%90",
+      "category": "자금·융자",
+      "targets": [
+        "중소기업"
+      ],
+      "targetsInferred": false,
+      "regions": [
+        "전북"
+      ],
+      "applyStart": null,
+      "applyEnd": null,
+      "postedAt": "2026-12-16T00:00:00+09:00",
+      "views": 888,
+      "industries": [
+        "육성보상금",
+        "전북특별자치도",
+        "정읍시",
+        "중소기업육성기금",
+        "이자",
+        "경영안정자금"
+      ],
+      "tags": [
+        "육성보상금",
+        "전북특별자치도",
+        "정읍시",
+        "중소기업육성기금"
+      ],
+      "dataOrigin": "live",
+      "collectedAt": "2026-12-16T20:53:10.225Z"
+    },
     {
       "id": "bizinfo-f85824920105e3f9",
       "title": "[충남] 태안군 농촌 신활력플러스사업 태안군 청년농업인 공동영농서비스 기반 구축 지원사업 참여 농업법인 모집 공고",
@@ -42,7 +823,7 @@
       "applyStart": "2026-12-15",
       "applyEnd": "2026-12-21",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 1296,
+      "views": 3644,
       "ageMin": 19,
       "ageMax": 45,
       "industries": [
@@ -60,7 +841,7 @@
         "고령농"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-38a675b6401c5c89",
@@ -81,7 +862,7 @@
       "applyStart": "2026-12-15",
       "applyEnd": "2026-12-28",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 1526,
+      "views": 5217,
       "industries": [
         "호레카",
         "한국조리기계공업협동조합",
@@ -97,7 +878,7 @@
         "통역비"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-ed745800e3f1a03c",
@@ -118,7 +899,7 @@
       "applyStart": "2026-12-15",
       "applyEnd": "2027-01-04",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 1263,
+      "views": 3614,
       "ageMin": 19,
       "ageMax": 40,
       "industries": [
@@ -136,7 +917,7 @@
         "양식업"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-f4b695e018fc1848",
@@ -157,7 +938,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2026-12-24",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 1310,
+      "views": 3961,
       "ageMin": 18,
       "ageMax": 45,
       "industries": [
@@ -175,7 +956,7 @@
         "청양군"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-615a268c9c28cedd",
@@ -196,7 +977,7 @@
       "applyStart": "2027-01-02",
       "applyEnd": "2027-01-14",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 1239,
+      "views": 4045,
       "industries": [
         "전남광주",
         "산업통상부",
@@ -212,7 +993,7 @@
         "국가신약개발사업"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-365eca6a6b42d112",
@@ -233,7 +1014,7 @@
       "applyStart": "2026-12-11",
       "applyEnd": "2026-12-24",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 1227,
+      "views": 3802,
       "industries": [
         "식품안전관리인증",
         "재인증",
@@ -249,7 +1030,7 @@
         "인증수수료"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-9d84be8396c8d1e1",
@@ -271,7 +1052,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2026-12-29",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 1227,
+      "views": 3765,
       "industries": [
         "전남광주",
         "전남광주통합특별시",
@@ -287,7 +1068,7 @@
         "HDPE"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-1c735e3a540bbde2",
@@ -308,7 +1089,7 @@
       "applyStart": "2027-01-11",
       "applyEnd": "2027-01-22",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 1283,
+      "views": 3954,
       "industries": [
         "군사업화과제",
         "국방사업",
@@ -324,7 +1105,7 @@
         "국방사업화"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-43bce968973aa619",
@@ -345,7 +1126,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2027-01-08",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 1149,
+      "views": 3450,
       "industries": [
         "키르키즈스탄",
         "메디엑스포",
@@ -361,7 +1142,7 @@
         "항노화"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-7054abcc36de4d05",
@@ -383,7 +1164,7 @@
       "applyStart": "2027-01-05",
       "applyEnd": "2027-01-19",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 1057,
+      "views": 3216,
       "industries": [
         "과학영농",
         "소득작목",
@@ -399,7 +1180,7 @@
         "전남광주통합특별시"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-dff2305c2f80bb38",
@@ -420,7 +1201,7 @@
       "applyStart": null,
       "applyEnd": null,
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 4221,
+      "views": 27189,
       "industries": [
         "전남광주",
         "전통시장화재공제료",
@@ -436,7 +1217,7 @@
         "차량연료비"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-b4d357c6677a9af3",
@@ -457,7 +1238,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2026-12-28",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 1222,
+      "views": 4009,
       "industries": [
         "Korea Plus",
         "Korea Desk",
@@ -473,7 +1254,7 @@
         "산업통상부"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-eacc14689638a37d",
@@ -494,7 +1275,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2026-12-27",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 1683,
+      "views": 6668,
       "industries": [
         "전남광주",
         "전북특별자치도경제통상진흥원",
@@ -510,7 +1291,7 @@
         "상하이"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-34506b4d81f21f52",
@@ -532,7 +1313,7 @@
       "applyStart": null,
       "applyEnd": null,
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 1383,
+      "views": 5086,
       "industries": [
         "도시조성",
         "상권친화형",
@@ -548,7 +1329,7 @@
         "핵점포"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-ced455bb11c087d6",
@@ -569,7 +1350,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2026-12-28",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 1287,
+      "views": 4174,
       "industries": [
         "측량장비",
         "GNSS",
@@ -585,7 +1366,7 @@
         "건설기계완성차"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-37c5f0efae888cf7",
@@ -606,7 +1387,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2026-12-31",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 771,
+      "views": 2544,
       "industries": [
         "전남광주",
         "주얼리기업",
@@ -622,7 +1403,7 @@
         "통역비"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-30a54cc5c9bdc42c",
@@ -644,7 +1425,7 @@
       "applyStart": "2026-11-10",
       "applyEnd": "2026-12-31",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 768,
+      "views": 2565,
       "industries": [
         "차관급포상",
         "장관급포상",
@@ -660,7 +1441,7 @@
         "중소기업인"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-475d64c3c6b93763",
@@ -682,7 +1463,7 @@
       "applyStart": "2026-12-11",
       "applyEnd": "2026-12-18",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 734,
+      "views": 2406,
       "yearsMax": 5,
       "industries": [
         "전문가자문",
@@ -699,7 +1480,7 @@
         "노무"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-0ad391622eae6c8c",
@@ -721,7 +1502,7 @@
       "applyStart": null,
       "applyEnd": null,
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 915,
+      "views": 3460,
       "industries": [
         "ISTA",
         "전남광주",
@@ -737,7 +1518,7 @@
         "생산장비"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-8c594730c5510758",
@@ -759,7 +1540,7 @@
       "applyStart": null,
       "applyEnd": null,
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 900,
+      "views": 3158,
       "industries": [
         "대체포장재",
         "전남광주",
@@ -775,7 +1556,7 @@
         "그린바이오"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-bde5c37ea7e43f60",
@@ -797,7 +1578,7 @@
       "applyStart": "2026-12-10",
       "applyEnd": "2026-12-31",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 732,
+      "views": 2522,
       "industries": [
         "국가독성과학연구소",
         "실증스케일업",
@@ -813,7 +1594,7 @@
         "첨단바이오"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-c17fdd1865c98f4c",
@@ -835,7 +1616,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2027-01-08",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 857,
+      "views": 2905,
       "industries": [
         "전남광주",
         "기능성원료",
@@ -851,7 +1632,7 @@
         "한국식품산업클러스터진흥원"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-040b8a1bab0d0e26",
@@ -873,7 +1654,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2026-12-18",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 745,
+      "views": 2420,
       "industries": [
         "화장품생산",
         "전남광주",
@@ -889,7 +1670,7 @@
         "화장품제조"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-c6e76655ab8f31b2",
@@ -910,7 +1691,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2027-01-08",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 899,
+      "views": 3310,
       "industries": [
         "전남광주",
         "지역특화상품개발",
@@ -926,7 +1707,7 @@
         "한국식품산업클러스터진흥원"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-c33a06375a87978c",
@@ -947,7 +1728,7 @@
       "applyStart": "2026-12-03",
       "applyEnd": "2026-12-24",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 651,
+      "views": 2065,
       "industries": [
         "아동편의시설",
         "서원구",
@@ -963,7 +1744,7 @@
         "유모차"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-fd80d2db5c0b8877",
@@ -985,7 +1766,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2027-01-08",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 951,
+      "views": 3739,
       "industries": [
         "식물성대체식품",
         "전남광주",
@@ -1001,7 +1782,7 @@
         "식품안전 오디트"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-f25937e1d344aa85",
@@ -1022,7 +1803,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2026-12-24",
       "postedAt": "2026-12-15T00:00:00+09:00",
-      "views": 648,
+      "views": 1946,
       "industries": [
         "가족친화시설",
         "정주여건",
@@ -1038,7 +1819,7 @@
         "공용시설"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-af701117c73af945",
@@ -1062,7 +1843,7 @@
       "applyStart": "2026-12-12",
       "applyEnd": "2026-12-21",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 4783,
+      "views": 6529,
       "ageMin": 19,
       "ageMax": 49,
       "yearsMax": 1,
@@ -1081,7 +1862,7 @@
         "6차산업창업"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-a359ee7031358e43",
@@ -1102,7 +1883,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2026-12-24",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 3341,
+      "views": 4075,
       "industries": [
         "청년고용촉진",
         "강원특별자치도",
@@ -1118,7 +1899,7 @@
         "태백시"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-5df6b62f4ce851e6",
@@ -1139,7 +1920,7 @@
       "applyStart": "2026-12-22",
       "applyEnd": "2026-12-29",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 3705,
+      "views": 4598,
       "industries": [
         "마을기업지정",
         "마을기업육성사업",
@@ -1155,7 +1936,7 @@
         "시설비"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-3a6b738aec3b7afa",
@@ -1176,7 +1957,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2026-12-28",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 3757,
+      "views": 4719,
       "industries": [
         "자립",
         "마을기업육성사업",
@@ -1192,7 +1973,7 @@
         "예비마을기업"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-0d5f2e8e860230f7",
@@ -1213,7 +1994,7 @@
       "applyStart": "2026-09-28",
       "applyEnd": "2026-12-31",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 8901,
+      "views": 12490,
       "industries": [
         "부산지역화폐",
         "에너지바우처",
@@ -1229,7 +2010,7 @@
         "동백전"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-2e7bb30c2025b285",
@@ -1250,7 +2031,7 @@
       "applyStart": "2026-12-16",
       "applyEnd": "2026-12-30",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 3808,
+      "views": 5080,
       "industries": [
         "마을기업육성사업",
         "신규",
@@ -1266,7 +2047,7 @@
         "고도화"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-f2a8e8fa79bb8121",
@@ -1287,7 +2068,7 @@
       "applyStart": "2026-12-09",
       "applyEnd": "2027-01-27",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 4201,
+      "views": 5364,
       "industries": [
         "전남광주",
         "임상평가",
@@ -1303,7 +2084,7 @@
         "비교평가"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-6cbf4b4bb3603b4a",
@@ -1324,7 +2105,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2026-12-30",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 3495,
+      "views": 4320,
       "industries": [
         "강원지속가능경제지원센터",
         "강원특별자치도",
@@ -1340,7 +2121,7 @@
         "지역자원"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-6d4aa9e470b5d920",
@@ -1361,7 +2142,7 @@
       "applyStart": "2026-12-11",
       "applyEnd": "2026-12-30",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 3262,
+      "views": 4038,
       "industries": [
         "사료분쇄기",
         "액화산소탱크",
@@ -1377,7 +2158,7 @@
         "어업기반정비"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-4cedf250d9c0aa01",
@@ -1398,7 +2179,7 @@
       "applyStart": "2026-12-11",
       "applyEnd": "2026-12-28",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 4373,
+      "views": 5564,
       "industries": [
         "전통시장몰",
         "중소형몰",
@@ -1414,7 +2195,7 @@
         "전남광주"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-b3a69375c18feed1",
@@ -1435,7 +2216,7 @@
       "applyStart": null,
       "applyEnd": null,
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 4514,
+      "views": 5915,
       "industries": [
         "물김",
         "스마트수산물",
@@ -1451,7 +2232,7 @@
         "해양쓰레기"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-0fd44652c8f66e5b",
@@ -1472,7 +2253,7 @@
       "applyStart": "2026-12-31",
       "applyEnd": "2027-01-14",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 3611,
+      "views": 4678,
       "industries": [
         "특용작물류",
         "미곡류",
@@ -1488,7 +2269,7 @@
         "서류"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-d1f680b338eeb5d4",
@@ -1509,7 +2290,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2027-01-08",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 4939,
+      "views": 6210,
       "industries": [
         "기능성원료등록",
         "기능성스크리닝",
@@ -1525,7 +2306,7 @@
         "국산농산물"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-e87db41b43901a71",
@@ -1546,7 +2327,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2026-12-31",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 7576,
+      "views": 10201,
       "industries": [
         "서비스 BM 해외진출 지원사업",
         "서비스 BM",
@@ -1562,7 +2343,7 @@
         "전남광주"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-ee852dbdb5f775cb",
@@ -1584,7 +2365,7 @@
       "applyStart": "2026-12-10",
       "applyEnd": "2026-12-24",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 3311,
+      "views": 4021,
       "industries": [
         "정주여건",
         "증축",
@@ -1600,7 +2381,7 @@
         "옥천군"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-de5e67b89e927561",
@@ -1622,7 +2403,7 @@
       "applyStart": "2026-12-09",
       "applyEnd": "2026-12-23",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 16813,
+      "views": 26051,
       "industries": [
         "전남광주",
         "한국중소벤처기업유통원",
@@ -1638,7 +2419,7 @@
         "제품촬영"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-d85007ba541635b8",
@@ -1660,7 +2441,7 @@
       "applyStart": "2026-12-09",
       "applyEnd": "2026-12-23",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 12757,
+      "views": 22481,
       "industries": [
         "AI구독권",
         "패키지제공",
@@ -1676,7 +2457,7 @@
         "전남광주"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-aa4560c3988328c9",
@@ -1698,7 +2479,7 @@
       "applyStart": "2026-12-07",
       "applyEnd": "2026-12-18",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 1916,
+      "views": 2654,
       "ageMin": 60,
       "ageMax": 120,
       "industries": [
@@ -1716,7 +2497,7 @@
         "6개월"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-96d821f470664f36",
@@ -1737,7 +2518,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2026-12-28",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 2123,
+      "views": 2895,
       "industries": [
         "마을기업육성사업",
         "신규",
@@ -1753,7 +2534,7 @@
         "고도화"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-85e816efdb998b42",
@@ -1774,7 +2555,7 @@
       "applyStart": "2026-12-01",
       "applyEnd": "2026-12-18",
       "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 1834,
+      "views": 2459,
       "industries": [
         "반값",
         "편의장비",
@@ -1790,45 +2571,7 @@
         "농약"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-87cb7571defca359",
-      "title": "[전북] 2026년 2차 지역기업 성장사다리 지원사업(수출새싹기업 지원사업) 수출물류비 지원 모집 공고",
-      "summary": "2026년 중소벤처기업부와 전북특별자치도가 지원하는 지역기업 성장사다리 지원의 일환으로, 글로벌 산업 환경변화 대응과 수출경쟁력 강화를 위해 수출물류비 지원 프로그램을 안내하오니 참여를 희망하는 전북 지역 중소기업의 많은 신청 바랍니다. 사업자등록증상 본사가 전북 도내 소재, 전북 주력 산업 분야 KSIC 코드 보유 중소기업이면서 금년도 수출실적 보유기업…",
-      "organization": "전북테크노파크",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128360",
-      "applicationUrl": "http://www.smtech.go.kr/region/rms ",
-      "category": "수출·판로",
-      "targets": [
-        "중소기업"
-      ],
-      "targetsInferred": false,
-      "regions": [
-        "전북"
-      ],
-      "supportAmount": "최대 500만원",
-      "applyStart": "2026-12-10",
-      "applyEnd": "2026-12-16",
-      "postedAt": "2026-12-14T00:00:00+09:00",
-      "views": 2695,
-      "industries": [
-        "채선료",
-        "부두",
-        "국제운송료",
-        "수출실적보유기업",
-        "전북특별자치도",
-        "성장사다리지원사업"
-      ],
-      "tags": [
-        "채선료",
-        "부두",
-        "국제운송료",
-        "수출실적보유기업"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-fa8ab230754a7a9b",
@@ -1849,7 +2592,7 @@
       "applyStart": "2026-12-14",
       "applyEnd": "2027-01-21",
       "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 20204,
+      "views": 23091,
       "industries": [
         "신규자동화설비",
         "전남광주",
@@ -1865,7 +2608,7 @@
         "제조기반기업"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-9123d498290a74f4",
@@ -1887,7 +2630,7 @@
       "applyStart": "2026-12-11",
       "applyEnd": "2027-01-21",
       "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 16256,
+      "views": 18489,
       "industries": [
         "엔지니어링컨설팅",
         "로봇활용제조혁신",
@@ -1903,7 +2646,7 @@
         "한국AIㆍ로봇산업협회"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-26e0b91f54587c79",
@@ -1924,7 +2667,7 @@
       "applyStart": "2026-12-08",
       "applyEnd": "2027-01-29",
       "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 10313,
+      "views": 11054,
       "industries": [
         "전남광주",
         "홈쇼핑방송지원",
@@ -1940,7 +2683,7 @@
         "판로지원"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-7da303e78778efe5",
@@ -1961,7 +2704,7 @@
       "applyStart": "2026-11-09",
       "applyEnd": "2026-12-22",
       "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 9582,
+      "views": 10445,
       "industries": [
         "시상제도",
         "전남광주",
@@ -1977,7 +2720,7 @@
         "방콕"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-3b743489947f31dd",
@@ -1999,7 +2742,7 @@
       "applyStart": "2026-12-07",
       "applyEnd": "2026-12-31",
       "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 10773,
+      "views": 11636,
       "industries": [
         "소상공인경영안정",
         "포장재제작",
@@ -2015,7 +2758,7 @@
         "예천군"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-a252b9582ad7b8ea",
@@ -2036,7 +2779,7 @@
       "applyStart": "2026-12-10",
       "applyEnd": "2026-12-18",
       "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 9642,
+      "views": 10464,
       "industries": [
         "앵커사업단",
         "BIZ-UP",
@@ -2052,7 +2795,7 @@
         "강원특별자치도"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     },
     {
       "id": "bizinfo-ce4035fd8c1ce1ad",
@@ -2073,7 +2816,7 @@
       "applyStart": null,
       "applyEnd": null,
       "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 9100,
+      "views": 9779,
       "industries": [
         "전남광주",
         "중소기업기술마켓",
@@ -2089,755 +2832,7 @@
         "전파"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-bd896b3d370ffbda",
-      "title": "2027년 해외공동물류센터 사업 공고",
-      "summary": "해외 현지에 독자적으로 물류센터를 구축하기 어려운 중소ㆍ중견기업이 현지 KOTRA 협력물류회사의 창고를 공동으로 이용하는 사업입니다. 신청 지역에 물류센터가 필요한, 국내에서 수출 중(예정 포함)인 국내 중소ㆍ중견기업 전세계 해외공동물류센터 보유 무역관 소재지역(최대 3개 신청 가능) 1개사당 연간 KOTRA 해외공동물류센터 국고지원 사업 최대 3개 무역…",
-      "organization": "대한무역투자진흥공사",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128352",
-      "applicationUrl": "https://kotra.or.kr/subList/20000020753/subhome/bizAply/selectBizMntInfoDetail.do?&dtlBizMntNo=26TF03K&cpbizYn=N",
-      "category": "수출·판로",
-      "targets": [
-        "중소기업"
-      ],
-      "targetsInferred": false,
-      "regions": [
-        "전국"
-      ],
-      "supportAmount": "최대 1,300만원",
-      "applyStart": "2026-12-08",
-      "applyEnd": "2026-12-20",
-      "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 13612,
-      "industries": [
-        "전남광주",
-        "산업통상부",
-        "내륙운송",
-        "물류센터",
-        "보관",
-        "창고"
-      ],
-      "tags": [
-        "전남광주",
-        "산업통상부",
-        "내륙운송",
-        "물류센터"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-750a85b15fe38dee",
-      "title": "2026년 해외자원개발 특별융자사업(일반융자 포함) 집행계획 수정 공고",
-      "summary": "해외자원개발사업법 제11조 및 동법 시행령 제11조, 제11조의3의 규정에 따라 「2026년도 해외자원개발 특별융자사업 집행계획」을 다음과 같이 공고합니다. 석유개발사업자, 해외광물자원개발사업자 등 해당 사업비의 70% 이내 융자 지원",
-      "organization": "한국해외자원산업협회",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128351",
-      "applicationUrl": "https://k-resources.or.kr/business/content1",
-      "category": "자금·융자",
-      "targets": [
-        "중소기업"
-      ],
-      "targetsInferred": true,
-      "regions": [
-        "전국"
-      ],
-      "applyStart": null,
-      "applyEnd": null,
-      "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 7821,
-      "industries": [
-        "전남광주",
-        "한국해외자원산업협회",
-        "광물",
-        "해외자원개발",
-        "특별융자",
-        "석유"
-      ],
-      "tags": [
-        "전남광주",
-        "한국해외자원산업협회",
-        "광물",
-        "해외자원개발"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-215188325e290317",
-      "title": "2027년 ICT 학점연계 프로젝트 인턴십 사업 공고",
-      "summary": "과학기술정보통신부와 정보통신기획평가원에서는 2027년도「ICT 학점연계 프로젝트 인턴십」 국내 및 글로벌 과정 운영 계획을 다음과 같이 공고하오니, 동 사업에 참여를 희망하는 기관 및 대학은 관련 규정 및 절차에 따라 신청하여 주시기 바랍니다. 정보통신융합법 제12조 및 동법 시행령 제12조에 근거한 기업/대학/학생 연수업체 : ICT 관련 직무를 부여할…",
-      "organization": "정보통신기획평가원",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128350",
-      "applicationUrl": "https://ictintern.or.kr/main.do",
-      "category": "인력·교육",
-      "targets": [
-        "개인"
-      ],
-      "targetsInferred": false,
-      "regions": [
-        "전국"
-      ],
-      "applyStart": "2026-12-11",
-      "applyEnd": "2027-06-02",
-      "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 10182,
-      "industries": [
-        "전남광주",
-        "수당지급",
-        "산재보험",
-        "수당",
-        "한국방송통신전파진흥원",
-        "한국정보산업연합회"
-      ],
-      "tags": [
-        "전남광주",
-        "수당지급",
-        "산재보험",
-        "수당"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-3067563648361fba",
-      "title": "2027년 중소기업 수출지원사업 통합공고",
-      "summary": "중소기업의 글로벌시장 진출 활성화를 위한「2027년 중소기업 수출지원사업」을 다음과 같이 공고합니다. 글로벌시장 진출을 희망하는 중소기업 및 소상공인 중소기업 : 수출기반바우처, 수출성장패키지, 글로벌강소기업 1,000+ 프로젝트, 수출컨소시엄, 대중소기업 동반진출, 글로벌 온라인시장진출, 해외수출규제대응지원, 글로벌비즈니스센터(GBC), 온라인수출플랫폼…",
-      "organization": "직접수행",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128349",
-      "applicationUrl": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073228&parentSeq=1073228",
-      "category": "수출·판로",
-      "targets": [
-        "소상공인",
-        "중소기업"
-      ],
-      "targetsInferred": false,
-      "regions": [
-        "전국"
-      ],
-      "applyStart": null,
-      "applyEnd": null,
-      "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 26322,
-      "industries": [
-        "수출성장패키지",
-        "수출기반바우처",
-        "전남광주",
-        "글로벌소상공인육성",
-        "코리아스타트업센터",
-        "한국중소벤처기업유통원"
-      ],
-      "tags": [
-        "수출성장패키지",
-        "수출기반바우처",
-        "전남광주",
-        "글로벌소상공인육성"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-550a790becf27800",
-      "title": "2026년 IoT가전 개발 및 데이터분석 수요기업 모집 공고",
-      "summary": "한국전자정보통신산업진흥회(KEA) 디지털혁신실에서는 \"IoT가전 개발을 준비중이거나 IoT제품은 만들었는데 데이터는 어떻게 써야 할지 막막하다\", \"데이터는 쌓이는데 서비스나 사업으로 연결이 안 된다\" 이런 고민을 가진 기업을 위해 KEA가 IoT 제품 개발부터 데이터 분석ㆍ활용까지 실무 중심으로 무상 지원합니다. 위 지원사업과 관련하여 상담을 희망하시는…",
-      "organization": "한국전자정보통신산업진흥회",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128348",
-      "applicationUrl": "https://www.godamda.kr/platform-application/iot",
-      "category": "R&D·기술",
-      "targets": [
-        "중소기업"
-      ],
-      "targetsInferred": true,
-      "regions": [
-        "전국"
-      ],
-      "applyStart": "2026-12-10",
-      "applyEnd": "2026-12-30",
-      "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 10147,
-      "industries": [
-        "ESP32",
-        "분석모델",
-        "전남광주",
-        "산업통상부",
-        "데이터분석",
-        "IoT"
-      ],
-      "tags": [
-        "ESP32",
-        "분석모델",
-        "전남광주",
-        "산업통상부"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-350f4abc741c8ab9",
-      "title": "[경남] 의령군 2027년 청년창업농 맞춤형 지원사업 공고",
-      "summary": "청년농업인의 다양한 창농아이디어를 지원하여 경쟁력 있는 농업 경영체로 육성하기 위한「2027년 청년창업농 맞춤형 지원사업」을 다음과 같이 공고합니다. 의령군내 거주(신청일 기준)하는 청년농업인 청년농업인 :「경상남도 후계농어업인 및 청년농어업인 육성ㆍ지원에 관한 조례」제2조 농업법인 :「농어업경영체 육성 및 지원에 관한 법률」제2조제2호 청년농업인의 창농…",
-      "organization": "기초자치단체",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128347",
-      "applicationUrl": "https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000070&menuCd=DOM_000000203003001001&startPage=4&dataSid=316445&gosiNo=36863",
-      "category": "사업화·창업",
-      "targets": [
-        "개인"
-      ],
-      "targetsInferred": false,
-      "regions": [
-        "경남"
-      ],
-      "applyStart": "2026-12-03",
-      "applyEnd": "2026-12-22",
-      "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 8273,
-      "industries": [
-        "시설농업",
-        "농업창업",
-        "노지농업",
-        "창농",
-        "청년창업농",
-        "의령군"
-      ],
-      "tags": [
-        "시설농업",
-        "농업창업",
-        "노지농업",
-        "창농"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-d428f7e85e40da38",
-      "title": "2027년 미국 라스베가스 국제방송장비전시회 (NAB 2027) 한국관 참가기업 모집 공고",
-      "summary": "KOTRA와 한국정보통신기술산업협회는 2027년 04월 04일 ~ 04월 07일 (4일간) 미국에서 개최되는 ‘2027 미국 라스베이거스 국제방송장비전시회(NAB 2027)’ 한국관 참가기업을 아래와 같이 모집하오니 관심기업들의 많은 신청 바랍니다.  ‘2027 미국 라스베이거스 국제방송장비전시회(NAB 2027)’ 한국관 참가 희망하는 기업 주요전시품목…",
-      "organization": "대한무역투자진흥공사",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128346",
-      "applicationUrl": "https://www.kotra.or.kr/subList/20000020753/subhome/bizAply/selectBizMntInfoDetail.do?&dtlBizMntNo=26EX03R&cpbizYn=N",
-      "category": "수출·판로",
-      "targets": [
-        "중소기업"
-      ],
-      "targetsInferred": true,
-      "regions": [
-        "전국"
-      ],
-      "applyStart": "2026-10-20",
-      "applyEnd": "2026-12-16",
-      "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 8610,
-      "industries": [
-        "전송방비",
-        "방송제작장비",
-        "전남광주",
-        "디렉토리제작비",
-        "스트리밍",
-        "방송장비"
-      ],
-      "tags": [
-        "전송방비",
-        "방송제작장비",
-        "전남광주",
-        "디렉토리제작비"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-67aece0a1f624f6d",
-      "title": "[경남] 양산시 2026년 농어촌진흥기금 특별융자계획 공고",
-      "summary": "「경상남도 농어촌진흥기금 설치 및 운용 조례」제11조의 규정에 의하여 경상남도 소재 농어업인, 농어업 관련 법인, 생산자단체, 공동사업장에 대한 농어촌진흥기금 융자계획을 다음과 같이 공고합니다. 시설채소류 바이러스 피해 농가 중 양산시 거주하는 농어업인 및 양산시 주된 사무소를 둔 농어업관련 법인ㆍ생산자단체 농어업인 등의 농수산물 생산ㆍ가공ㆍ유통ㆍ수출을…",
-      "organization": "기초자치단체",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128345",
-      "applicationUrl": "https://www.yangsan.go.kr/portal/saeol/gosi/view.do?notAncmtMgtNo=80791&mid=0102010000",
-      "category": "시설·공간",
-      "targets": [
-        "중소기업"
-      ],
-      "targetsInferred": true,
-      "regions": [
-        "경남"
-      ],
-      "applyStart": "2026-12-04",
-      "applyEnd": "2026-12-18",
-      "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 7481,
-      "industries": [
-        "시설채소류",
-        "농어업인",
-        "바이러스",
-        "농어업",
-        "생산자단체",
-        "양산시"
-      ],
-      "tags": [
-        "시설채소류",
-        "농어업인",
-        "바이러스",
-        "농어업"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-1e0a9efde8b93fd0",
-      "title": "2026년 IP담보대출연계 지식재산평가지원사업 변경 공고",
-      "summary": "기업이 보유한 지식재산권(IP)의 가치평가를 통하여 지식재산권을 담보로 자금을 조달할 수 있도록 평가비용을 지원하는「2026년 IP담보대출연계 지식재산평가지원 사업」을 다음과 같이 공고합니다. 신청일 현재 등록된 특허권을 보유하고 사업화하여 활용하고 있는 국내 등록된 사업자(개인사업자 및 법인사업자) 중소기업기본법 제2조에 따른 중소기업 중견기업 성장촉진…",
-      "organization": "한국발명진흥회",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128343",
-      "applicationUrl": "https://www.iphub.or.kr/",
-      "category": "R&D·기술",
-      "targets": [
-        "소상공인",
-        "중소기업",
-        "개인"
-      ],
-      "targetsInferred": false,
-      "regions": [
-        "전국"
-      ],
-      "applyStart": null,
-      "applyEnd": null,
-      "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 6229,
-      "yearsMax": 3,
-      "industries": [
-        "전남광주",
-        "지방은행소액대출",
-        "재평가",
-        "양식형평가",
-        "표준형평가",
-        "지식재산처"
-      ],
-      "tags": [
-        "전남광주",
-        "지방은행소액대출",
-        "재평가",
-        "양식형평가"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-b73b2d6cb4b420fd",
-      "title": "[경북] 2026년 2차 수출기업 해외 규격 인증 지원사업 참가기업 추가 모집 공고",
-      "summary": "경상북도와 (재)경상북도경제진흥원은 해외 규격 인증 취득을 통해 무역 기술 장벽 해소를 희망하는 도내 수출 기업을 다음과 같이 추가 모집하오니, 많은 참여 바랍니다. 경북 소재 제조 또는 수출 중소기업으로 다음 중 1가지 조건 이상 충족하는 기업 경북도내 소재한 공장등록증 보유 중소기업 제조시설면적 500㎡ 미만으로 건물건축물대장 용도가 경북도내 소재로…",
-      "organization": "경상북도경제진흥원",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128342",
-      "applicationUrl": "https://www.gepa.kr/?page_id=36&stype1=type1&vid=2510",
-      "category": "수출·판로",
-      "targets": [
-        "중소기업"
-      ],
-      "targetsInferred": false,
-      "regions": [
-        "경북"
-      ],
-      "supportAmount": "최대 400만원",
-      "applyStart": "2026-12-10",
-      "applyEnd": "2026-12-17",
-      "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 5366,
-      "industries": [
-        "해외인증획득",
-        "수출중소기업",
-        "갱신",
-        "시험",
-        "해외인증",
-        "수출기업"
-      ],
-      "tags": [
-        "해외인증획득",
-        "수출중소기업",
-        "갱신",
-        "시험"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-b0167df73b5be007",
-      "title": "[전남광주] 2026년 4차 뿌리산업 선도기업 육성사업 신규지원 공고",
-      "summary": "전남테크노파크에서는 전남의 뿌리산업 육성 및 경쟁력 제고를 위해 신규지원 계획을 다음과 같이 공고하오니, 전남도 내 뿌리기업의 많은 참여를 바랍니다. 전라남도 소재 뿌리기업 뿌리기업조건(아래 조건 중 1개 이상 부합) 국가뿌리산업진흥센터에서 발행하는 뿌리기술전문기업인증을 취득한 기업 상기의 동센터에서 발행하는 뿌리기업 확인서를 취득한 기업 공장등록증에 뿌…",
-      "organization": "전남테크노파크",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128341",
-      "applicationUrl": "https://pms.jntp.or.kr/ko/sub02/sub0202?mode=view&nowPage=1&bisProjAnnceIdx=A2026-000088&reUrl=%2Fko%2Fsub02%2Fsub0202&searchRnd=&searchState=&schStDt=&schEdDt=&searchType=&searchWord=",
-      "category": "사업화·창업",
-      "targets": [
-        "중소기업"
-      ],
-      "targetsInferred": true,
-      "regions": [
-        "전남",
-        "광주"
-      ],
-      "applyStart": "2026-12-10",
-      "applyEnd": "2027-01-13",
-      "postedAt": "2026-12-11T00:00:00+09:00",
-      "views": 4464,
-      "industries": [
-        "첨단뿌리기술",
-        "전남광주",
-        "전남광주통합특별시",
-        "효율화",
-        "뿌리공정",
-        "뿌리산업"
-      ],
-      "tags": [
-        "첨단뿌리기술",
-        "전남광주",
-        "전남광주통합특별시",
-        "효율화"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-c23bda0f28a8b8f8",
-      "title": "[강원] 2027년 석탄산업전환지역 창업활성화 지원사업 모집 공고",
-      "summary": "「강원특별자치도 폐광지역개발기금 설치 조례」 제4조에 따라 석탄산업전환지역 창업기업 발굴ㆍ육성을 통한 지역 일자리 창출 및 지역경제 활성화를 위해 추진하는 2027년 석탄산업전환지역 창업활성화 지원사업의 참여기업을 아래와 같이 모집합니다. 주민창업, 지역재생창업, 정태영삼 맛캐다 분야 별 지원대상 상이 (주민창업) 석탄산업전환지역 주민 50% 이상 포함된…",
-      "organization": "강원특별자치도경제진흥원",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128340",
-      "applicationUrl": "https://gwep.or.kr/bbs/board.php?bo_table=gw_sub21&wr_id=3892&page=1",
-      "category": "사업화·창업",
-      "targets": [
-        "중소기업"
-      ],
-      "targetsInferred": true,
-      "regions": [
-        "강원"
-      ],
-      "applyStart": "2026-12-10",
-      "applyEnd": "2027-01-08",
-      "postedAt": "2026-12-10T00:00:00+09:00",
-      "views": 7997,
-      "industries": [
-        "맛캐다",
-        "위탁교육비",
-        "공간조성비",
-        "정태영삼맛캐다",
-        "지역재생창업",
-        "주민창업"
-      ],
-      "tags": [
-        "맛캐다",
-        "위탁교육비",
-        "공간조성비",
-        "정태영삼맛캐다"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-a339ee9b3c542f63",
-      "title": "2027년 독일 디지털헬스케어 전시회(DMEA 2027) 수출컨소시엄 한국관 참가기업 모집 공고",
-      "summary": "케이메디허브(대구경북첨단의료산업진흥재단)는 중소벤처기업부ㆍ중소기업중앙회「수출컨소시엄 사업」의 지원을 받아「DMEA2027」에 한국관을 구성하여 참가합니다.국내 디지털헬스케어 중소기업의 유럽 시장 진출을 지원하고자 아래와 같이 참가기업을 모집하오니,관심 있는 기업의 많은 신청 바랍니다. 「중소기업기본법」에 따른 중소기업 중 디지털헬스케어 분야 제품ㆍ솔루션…",
-      "organization": "대구경북첨단의료산업진흥재단",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128339",
-      "applicationUrl": "https://www.smes.go.kr/sme-expo/site/main/business/user/exhibition/list.do",
-      "category": "수출·판로",
-      "targets": [
-        "중소기업"
-      ],
-      "targetsInferred": false,
-      "regions": [
-        "대구",
-        "경북"
-      ],
-      "applyStart": "2026-12-10",
-      "applyEnd": "2026-12-22",
-      "postedAt": "2026-12-10T00:00:00+09:00",
-      "views": 8239,
-      "industries": [
-        "전남광주",
-        "전시품운송비",
-        "등록비",
-        "대구경북첨단의료산업진흥재단",
-        "부스임차료",
-        "수출컨소시엄"
-      ],
-      "tags": [
-        "전남광주",
-        "전시품운송비",
-        "등록비",
-        "대구경북첨단의료산업진흥재단"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-f3ee6875004aa5ff",
-      "title": "[경남] 2026년 5차 뿌리기업 맞춤형 제조로봇 공정연구 및 보급사업 지원대상기업 모집 공고",
-      "summary": "첨단 로봇기술 융합을 통한 뿌리산업 경쟁력 제고를 위해 경남테크노파크에서 수행 중인 “뿌리기업 맞춤형 제조로봇 공정연구 및 보급사업”을 다음과 같이 모집 공고하오니, 많은 참여바랍니다. 공정연구 지원 및 로봇보급 지원 수요 기업 기준 뿌리 업종 경남 김해시ㆍ사천시 소재 중소기업 (수요기업) 경남지역소재 중소기업으로 제조로봇기술을 적용하여 생산공정을 자동화…",
-      "organization": "경남테크노파크",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128338",
-      "applicationUrl": "https://www.gntp.or.kr/biz/applyInfo/3872",
-      "category": "R&D·기술",
-      "targets": [
-        "중소기업"
-      ],
-      "targetsInferred": false,
-      "regions": [
-        "경남"
-      ],
-      "applyStart": "2026-12-10",
-      "applyEnd": "2026-12-28",
-      "postedAt": "2026-12-10T00:00:00+09:00",
-      "views": 6965,
-      "industries": [
-        "제조생산시스템개발",
-        "시스템시제작",
-        "실증보급",
-        "자동화시스템",
-        "로봇보급",
-        "제조로봇"
-      ],
-      "tags": [
-        "제조생산시스템개발",
-        "시스템시제작",
-        "실증보급",
-        "자동화시스템"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-983d893199b56299",
-      "title": "2027년 희망리턴패키지 재기사업화(재창업) 홈플러스 피해 소상공인 지원 모집 공고",
-      "summary": "홈플러스 입점 소상공인의 안정적 재기를 지원하기 위한 2027년「희망리턴패키지 재기사업화(재창업)」홈플러스 입점 소상공인 지원 사업을 다음과 같이 공고합니다. 홈플러스 기업회생절차 개시(‘25.3.4.) 이후 폐업한 홈플러스 입점 소상공인 재창업(폐업 후 신규) : 홈플러스 기업회생절차 개시(‘25.3.4.) 후 폐업하고 공고마감일까지 사업자등록이 되지…",
-      "organization": "소상공인시장진흥공단",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128336",
-      "applicationUrl": "https://www.sbiz24.kr/#/pbanc/872",
-      "category": "사업화·창업",
-      "targets": [
-        "소상공인"
-      ],
-      "targetsInferred": false,
-      "regions": [
-        "전국"
-      ],
-      "applyStart": "2026-12-09",
-      "applyEnd": "2026-12-23",
-      "postedAt": "2026-12-10T00:00:00+09:00",
-      "views": 15471,
-      "industries": [
-        "재기사업",
-        "전남광주",
-        "재창업진단",
-        "실전교육",
-        "홈플러스",
-        "사전교육"
-      ],
-      "tags": [
-        "재기사업",
-        "전남광주",
-        "재창업진단",
-        "실전교육"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-d275ed57a49fa164",
-      "title": "2026년 3차 생산단계 축산물(집유장ㆍ도축장) 스마트 HACCP 현장구축 사업대상자 선정 공고",
-      "summary": "생산단계 축산물 스마트 HACCP 보급ㆍ확산을 위해 2027년 도축장(포유류ㆍ가금류), 집유장 분야 스마트 HACCP 현장구축 사업자 선정계획을 아래와 같이 공고합니다. 축산물 위생관리법 제22조에 따라 시ㆍ도지사의 허가를 받은 도축ㆍ집유업 영업자 우리부에서 구축 중인 스마트 HACCP 시스템과 연계한 작업장 맞춤형 커스터마이징 지원(업체당 사업비 100…",
-      "organization": "한국식품안전관리인증원",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128335",
-      "applicationUrl": "https://www.mafra.go.kr/home/5108/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaG9tZSUyRjc5MSUyRjU4MjU2MyUyRmFydGNsVmlldy5kbyUzRnNyY2hDb2x1bW4lM0QlMjZwYXNzd29yZCUzRCUyNmlzVmlld01pbmUlM0RmYWxzZSUyNnJvdyUzRDEwJTI2YmJzT3BlbldyZFNlcSUzRCUyNnNyY2hXcmQlM0QlMjZyZ3NFbmRkZVN0ciUzRCUyNnJnc0JnbmRlU3RyJTNEJTI2YmJzQ2xTZXElM0QlMjZwYWdlJTNEMSUyNg%3D%3D",
-      "category": "컨설팅·멘토링",
-      "targets": [
-        "중소기업"
-      ],
-      "targetsInferred": true,
-      "regions": [
-        "전국"
-      ],
-      "applyStart": "2026-12-09",
-      "applyEnd": "2026-12-31",
-      "postedAt": "2026-12-10T00:00:00+09:00",
-      "views": 6423,
-      "industries": [
-        "전남광주",
-        "현장구축",
-        "생산단계",
-        "집유장",
-        "도축장",
-        "확산"
-      ],
-      "tags": [
-        "전남광주",
-        "현장구축",
-        "생산단계",
-        "집유장"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-6eb60cb8d0d9bac0",
-      "title": "[울산] 2026년 지역기업 기술로드맵 수립 지원사업 참여기업 모집 공고",
-      "summary": "울산대학교 앵커사업단 기업지원 R&D센터는 (주)이노빌드랩과 함께 울산지역 중소ㆍ중견기업의 기술경쟁력 강화와 기술사업화 촉진을 위한 「2026년 지역기업 기술로드맵 수립 지원사업」을 추진합니다. 본 사업은 기술 및 사업화 전문가가 기업의 보유기술과 시장환경을 분석하여 기업별 맞춤형 기술로드맵과 사업화 전략을 수립하고, 향후 산학공동 R&D, 기술이전 및…",
-      "organization": "울산대학교 앵커사업단",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128334",
-      "applicationUrl": "https://anchor.ulsan.ac.kr/notice/180",
-      "category": "R&D·기술",
-      "targets": [
-        "중소기업"
-      ],
-      "targetsInferred": false,
-      "regions": [
-        "울산"
-      ],
-      "applyStart": "2026-12-08",
-      "applyEnd": "2026-12-17",
-      "postedAt": "2026-12-10T00:00:00+09:00",
-      "views": 6302,
-      "industries": [
-        "울산대학교 앵커사업단",
-        "기술로드맵",
-        "전략보고서",
-        "기술사업화",
-        "울산광역시",
-        "컨설팅"
-      ],
-      "tags": [
-        "울산대학교 앵커사업단",
-        "기술로드맵",
-        "전략보고서",
-        "기술사업화"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-040de67af8e984c8",
-      "title": "2027년 칸 시리즈 연계 방송콘텐츠 해외유통 지원 사업 공고",
-      "summary": "방송미디어통신위원회와 한국방송통신전파진흥원은 창의적이고 경쟁력 있는 국내 방송콘텐츠의 해외수출 및 홍보 등을 위해「2027년 칸 시리즈 연계 방송콘텐츠 해외유통 지원 사업」을 아래와 같이 공고하오니 많은 참여바랍니다.  2026년 이후 방영된 드라마 콘텐츠(’26년 포함), ‘25~’26년 KCA 해외진출형 지원사업 드라마 분야 선정 사업자(비드라마, K…",
-      "organization": "한국방송통신전파진흥원",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128333",
-      "applicationUrl": "https://www.kca.kr/boardView.do?pageId=www47&boardId=NOTICE&seq=8204934&movePage=1",
-      "category": "수출·판로",
-      "targets": [
-        "중소기업"
-      ],
-      "targetsInferred": true,
-      "regions": [
-        "전국"
-      ],
-      "applyStart": "2026-12-09",
-      "applyEnd": "2026-12-28",
-      "postedAt": "2026-12-10T00:00:00+09:00",
-      "views": 7428,
-      "industries": [
-        "드라마콘텐츠",
-        "전남광주",
-        "방송미디어통신위원회",
-        "해외유통",
-        "비드라마",
-        "한국방송통신전파진흥원"
-      ],
-      "tags": [
-        "드라마콘텐츠",
-        "전남광주",
-        "방송미디어통신위원회",
-        "해외유통"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-0543f4aab9eff741",
-      "title": "2027년 중국 광저우 세라믹 공급망 체인 수출컨소시엄 참여기업 모집 공고",
-      "summary": "대한도자기타일공업협동조합에서는「중소기업제품 구매촉진 및 판로지원에 관한 법률」제26조에 따라 국내 세라믹 원료ㆍ소재ㆍ부품·장비 및 첨단 파인세라믹ㆍ열관리(방열) 중소기업의 중국 및 글로벌 공급망(GVC) 진입과 수출 판로 개척을 위하여, 정부 지원「2027 중국 광저우 세라믹 공급망 체인 수출컨소시엄」한국관 참여업체를 아래와 같이 모집하고자 합니다. 세라…",
-      "organization": "대한도자기타일공업협동조합",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128332",
-      "applicationUrl": "https://www.smes.go.kr/sme-expo/site/main/business/user/exhibition/list.do?cp=5&listType=list#none",
-      "category": "수출·판로",
-      "targets": [
-        "중소기업"
-      ],
-      "targetsInferred": false,
-      "regions": [
-        "전국"
-      ],
-      "applyStart": "2027-01-04",
-      "applyEnd": "2027-02-26",
-      "postedAt": "2026-12-10T00:00:00+09:00",
-      "views": 6411,
-      "industries": [
-        "대한도자기타일공업협동조합",
-        "첨단파인세라믹",
-        "전남광주",
-        "열관리",
-        "광저우",
-        "세라믹"
-      ],
-      "tags": [
-        "대한도자기타일공업협동조합",
-        "첨단파인세라믹",
-        "전남광주",
-        "열관리"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
-    },
-    {
-      "id": "bizinfo-3994d75d1b551d5c",
-      "title": "2027년 일본 도쿄 K-ITㆍAI DX시장 전략진출 수출컨소시엄 일본 도쿄 춘계 IT 전시회 (IT Week Spring) 한국관 참가기업 모집 공고",
-      "summary": "한국디지털컨버전스협회는 중소벤처기업부 지원으로「2027 일본 도쿄 춘계 IT 전시회(IT Week spring)」 한국관에 참가할 업체를 모집합니다. 일본 및 아시아 시장에 진출하고자 하는 역량 있는 중소기업의 많은 참여를 바랍니다. 중소기업기본법 제2조 및 시행령 제3조에 따른 중소기업 해당품목 : 디지털ㆍAIㆍICT 전품목 단계별 지원 (1단계) B2…",
-      "organization": "한국디지털컨버전스협회",
-      "source": "bizinfo",
-      "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128331",
-      "applicationUrl": "https://www.smes.go.kr/sme-expo/site/main/business/user/exhibition/list.do?popId=layerPopup1&contentsId=body_contents1&mngmNo=2027-10022-01326&fromBoard=true#none",
-      "category": "수출·판로",
-      "targets": [
-        "중소기업"
-      ],
-      "targetsInferred": false,
-      "regions": [
-        "전국"
-      ],
-      "applyStart": "2026-12-09",
-      "applyEnd": "2026-12-31",
-      "postedAt": "2026-12-10T00:00:00+09:00",
-      "views": 10504,
-      "industries": [
-        "전남광주",
-        "춘계",
-        "한국디지털컨버전스협회",
-        "통역비",
-        "부스임차료",
-        "도쿄"
-      ],
-      "tags": [
-        "전남광주",
-        "춘계",
-        "한국디지털컨버전스협회",
-        "통역비"
-      ],
-      "dataOrigin": "live",
-      "collectedAt": "2026-12-15T20:22:34.021Z"
+      "collectedAt": "2026-12-16T20:53:10.225Z"
     }
   ]
 }
