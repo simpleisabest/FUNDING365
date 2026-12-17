@@ -20,6 +20,7 @@ const OTHER_SITES = [
   { name: "INDEX_WORLD", href: "https://indexworld.app", domain: "indexworld.app" },
   { name: "NEOS-TOOLS", href: "https://neostools.com", domain: "neostools.com" },
   { name: "BACKLINK-SIGNAL", href: "https://backlinksignal.com", domain: "backlinksignal.com" },
+  { name: "오토액션", href: "https://autoaction.site", domain: "autoaction.site" },
 ] as const;
 
 export function SiteNetwork({ tone = "default" }: { tone?: "default" | "category" }) {

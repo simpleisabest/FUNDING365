@@ -22,7 +22,10 @@ import { DAILY_1214_POSTS } from "./daily-1214";
 import { UPGRADE_SECTIONS } from "./upgrade-2026-12";
 import { DAILY_1215_POSTS } from "./daily-1215";
 import { DAILY_1216_POSTS } from "./daily-1216";
+import { DAILY_1217_POSTS } from "./daily-1217";
+import { applyPostSectionUpgradeP2 } from "./upgrade-2026-12-p2";
 import { applyPostSectionUpgradeP3 } from "./upgrade-2026-12-p3";
+import { applyPostSectionUpgradeP4 } from "./upgrade-2026-12-p4";
 
 export type { BlogFaq, BlogImage, BlogPost, BlogSection, BlogStep } from "./types";
 export { POLICY_NOTICE } from "./types";
@@ -60,6 +63,7 @@ const BASE_POSTS: BlogPost[] = [
   ...DAILY_1214_POSTS,
   ...DAILY_1215_POSTS,
   ...DAILY_1216_POSTS,
+  ...DAILY_1217_POSTS,
   {
     slug: "small-business-funding-checklist",
     category: "subsidy",
@@ -543,7 +547,10 @@ export const POSTS: BlogPost[] = BASE_POSTS.map((post) => {
     updatedAt: "2026-12-15T09:00:00+09:00",
     sections: [...post.sections, ...added],
   };
-}).map(applyPostSectionUpgradeP3);
+})
+  .map(applyPostSectionUpgradeP2)
+  .map(applyPostSectionUpgradeP3)
+  .map(applyPostSectionUpgradeP4);
 
 export function getAllPosts(): BlogPost[] {
   return [...POSTS].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
