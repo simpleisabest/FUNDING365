@@ -69,6 +69,14 @@ export default async function AboutPage() {
           함께 표시합니다. 각 기관의 이용약관과 공공데이터 활용 조건을 따르며, 원문을 복제하지
           않고 제목·기관·기간·링크와 짧은 요약만 담습니다.
         </p>
+        <p className="mt-2 text-[14px] leading-relaxed text-muted">
+          같은 방식(0원 공개 데이터)으로 국세청·대통령실·중소벤처기업부·대한민국 정책브리핑·서울특별시·기업마당의
+          공개 소식을 모으는{" "}
+          <Link href="/news" className="font-bold text-brand-strong hover:underline">
+            정부·국세청·공공기관 실시간 소식
+          </Link>
+          도 함께 운영합니다. 원문을 통째로 옮기지 않고 제목·출처·날짜·원문 링크와 짧은 요약만 담습니다.
+        </p>
 
         <div className="mt-4">
           <SampleNotice origin={collection.origin} sources={collection.sources} />

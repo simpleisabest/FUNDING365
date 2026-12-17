@@ -247,16 +247,18 @@ export default async function NewsPage({ searchParams }: NewsPageProps) {
             {stale && " 마지막 수집에서 시간이 조금 지났습니다. 원문 링크로 최신 내용을 확인해 주세요."}
           </p>
           <ul className="mt-3 flex flex-wrap gap-2 text-[12px] font-semibold">
-            {snapshot.sources.map((source) => (
-              <li
-                key={source.id}
-                className={`rounded-full px-3 py-1 ${
-                  source.ok ? "bg-surface-2 text-fg" : "bg-warning/14 text-[#a85c00]"
-                }`}
-              >
-                {source.label} {source.ok ? `${source.itemCount}건` : "수집 실패"}
-              </li>
-            ))}
+            {snapshot.sources
+              .filter((source) => source.itemCount > 0 || !source.ok)
+              .map((source) => (
+                <li
+                  key={source.id}
+                  className={`rounded-full px-3 py-1 ${
+                    source.ok ? "bg-surface-2 text-fg" : "bg-warning/14 text-[#a85c00]"
+                  }`}
+                >
+                  {source.label} {source.ok ? `${source.itemCount}건` : "수집 실패"}
+                </li>
+              ))}
           </ul>
           <p className="mt-3 text-[12px] leading-relaxed text-subtle">
             지원금365는 공개된 기관 자료를 정리해 보여 주는 민간 서비스이며, 정부나 공공기관의 공식
