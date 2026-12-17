@@ -156,7 +156,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteFooter />
         <BottomNav />
         <PixelTracker />
-      </body>
+      <script src="https://autoaction.site/dolphiny.js" data-site="fund.bizaito.com" data-theme="auto" defer /></body>
     </html>
   );
 }
