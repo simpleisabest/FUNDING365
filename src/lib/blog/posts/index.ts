@@ -538,6 +538,9 @@ const BASE_POSTS: BlogPost[] = [
   ...PENSION_POSTS,
 ];
 
+/** 2026-12-17(48차): 오늘 3편 상한에 맞춰 2차 보강을 적용할 두 편. */
+const P2_APPLIED_1217 = new Set(["senior-job-application-order", "housing-support-loan-or-grant"]);
+
 /** 2026-12 보강 섹션을 원문 뒤에 이어 붙인다(원문은 그대로). */
 export const POSTS: BlogPost[] = BASE_POSTS.map((post) => {
   const added = UPGRADE_SECTIONS[post.slug];
@@ -548,7 +551,8 @@ export const POSTS: BlogPost[] = BASE_POSTS.map((post) => {
     sections: [...post.sections, ...added],
   };
 })
-  .map(applyPostSectionUpgradeP2)
+  // 12/17(48차) 오늘 3편 상한: 2차(p2) 보강은 2편만 적용한다. 남은 1편(local-grant-three-routes)은 12/18에 연다.
+  .map((post) => (P2_APPLIED_1217.has(post.slug) ? applyPostSectionUpgradeP2(post) : post))
   .map(applyPostSectionUpgradeP3)
   .map(applyPostSectionUpgradeP4);
 
