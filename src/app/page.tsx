@@ -24,6 +24,7 @@ import { SampleNotice } from "@/components/sample-notice";
 import { AlertSection } from "@/components/alert-section";
 import { ConsultCta } from "@/components/consult-cta";
 import { RadarNextStep } from "@/components/radar-next-step";
+import { GovNewsTeaser } from "@/components/gov-news-teaser";
 import { AiDiagnosisDialog } from "@/components/ai-diagnosis-dialog";
 import { SponsorBanner } from "@/components/sponsor/sponsor-banner";
 import { getDeadlineInfo } from "@/lib/dates";
@@ -295,6 +296,8 @@ export default async function HomePage({ searchParams }: HomePageProps) {
 
           <RadarNextStep className="mt-3" />
         </section>
+
+        <GovNewsTeaser />
 
         {/* ── 역설계 창업 ──────────────────────────────────── */}
         <section

@@ -1,0 +1,270 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowLeft, ArrowUpRight, CalendarDays, Landmark, Megaphone, Newspaper, Sparkles } from "lucide-react";
+import { filterGovItems, formatGovDate, getGovRadar, isGovRadarStale } from "@/lib/gov-radar";
+import { siteConfig } from "@/lib/site";
+
+export const revalidate = 1_800;
+
+export const metadata: Metadata = {
+  title: "정부·국세청·공공기관 실시간 소식 — 오늘의 발표·지원사업 공고",
+  description:
+    "국세청 보도자료, 대통령실 브리핑, 중소벤처기업부·소상공인시장진흥공단·기업마당 지원사업 공고, 대한민국 정책브리핑, 서울시 소식을 하루 한 번 0원으로 모아 원문 링크와 함께 정리합니다.",
+  alternates: { canonical: "/news" },
+  openGraph: {
+    title: "정부·국세청·공공기관 실시간 소식 · 지원금365",
+    description:
+      "국세청·대통령실·중기부·정책브리핑·지자체 소식을 한눈에. 원문 링크와 함께 하루 한 번 자동 갱신합니다.",
+    url: `${siteConfig.url}/news`,
+    images: [{ url: "/icon-512.png", width: 512, height: 512, alt: siteConfig.name }],
+  },
+};
+
+interface NewsPageProps {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}
+
+function first(value: string | string[] | undefined): string | null {
+  const raw = Array.isArray(value) ? value[0] : value;
+  return raw && raw.trim() ? raw.trim() : null;
+}
+
+export default async function NewsPage({ searchParams }: NewsPageProps) {
+  const params = await searchParams;
+  const snapshot = getGovRadar();
+  const now = new Date();
+
+  if (!snapshot) {
+    return (
+      <div className="container-page pt-6 pb-24">
+        <Link href="/" className="inline-flex items-center gap-1 text-[12.5px] font-bold text-muted hover:text-fg">
+          <ArrowLeft aria-hidden className="size-3.5" /> 홈으로
+        </Link>
+        <h1 className="mt-4 text-[24px] font-extrabold text-fg">정부·국세청·공공기관 실시간 소식</h1>
+        <p className="mt-2 text-[14px] text-muted">아직 수집된 소식이 없습니다. 첫 수집이 끝나면 이곳에 표시됩니다.</p>
+      </div>
+    );
+  }
+
+  const requested = first(params.category);
+  const activeCategory = requested && snapshot.categories.includes(requested) ? requested : null;
+  const items = filterGovItems(snapshot.items, activeCategory);
+  const stale = isGovRadarStale(snapshot.fetchedAt, now);
+  const okSources = snapshot.sources.filter((source) => source.ok && source.itemCount > 0);
+
+  return (
+    <div className="pb-[84px] md:pb-4">
+      <div className="container-page pt-3 md:pt-6">
+        <section className="relative overflow-hidden rounded-3xl bg-hero px-5 pt-5 pb-6 text-hero-fg md:px-9 md:pt-7 md:pb-8">
+          <Link
+            href="/"
+            className="inline-flex items-center gap-1 text-[12.5px] font-bold text-hero-muted hover:text-hero-fg"
+          >
+            <ArrowLeft aria-hidden className="size-3.5" />
+            홈으로
+          </Link>
+
+          <p className="mt-4 inline-flex items-center gap-1.5 text-[12.5px] font-bold tracking-[0.01em]">
+            <span className="inline-block size-1.5 rounded-full bg-brand" />
+            0원 공개 데이터 레이더
+          </p>
+          <h1 className="mt-2 max-w-[18em] text-[26px] leading-[1.32] font-extrabold tracking-[-0.035em] sm:text-[31px] md:text-[36px]">
+            오늘 올라온
+            <br />
+            정부·국세청 소식.
+          </h1>
+          <p className="mt-2.5 max-w-[28em] text-[13.5px] leading-relaxed font-medium text-hero-muted md:text-[15px]">
+            국세청·대통령실·중소벤처기업부·대한민국 정책브리핑·서울특별시·기업마당의 공개 소식을
+            하루 한 번 모아 제목과 원문 링크로 정리합니다.
+          </p>
+
+          <dl className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[12.5px] font-medium text-hero-muted">
+            <div className="flex items-center gap-1">
+              <dt>오늘 소식</dt>
+              <dd className="font-extrabold text-hero-fg tabular-nums">{snapshot.stats.total.toLocaleString("ko-KR")}건</dd>
+            </div>
+            <div className="flex items-center gap-1">
+              <dt>수집 출처</dt>
+              <dd className="font-extrabold text-hero-fg">{okSources.length}곳</dd>
+            </div>
+            <div className="flex items-center gap-1">
+              <dt className="flex items-center gap-0.5">
+                <CalendarDays aria-hidden className="size-3.5" />
+                마지막 수집
+              </dt>
+              <dd className="font-extrabold text-hero-fg">{formatGovDate(snapshot.fetchedAt)}</dd>
+            </div>
+          </dl>
+        </section>
+
+        <nav aria-label="소식 분류" className="mt-3 flex flex-wrap gap-2">
+          <Link
+            href="/news"
+            className={`inline-flex h-10 items-center rounded-full px-4 text-[13px] font-bold transition-colors ${
+              activeCategory === null
+                ? "bg-brand text-brand-fg"
+                : "bg-surface-2 text-fg hover:bg-surface-3"
+            }`}
+          >
+            전체 {snapshot.items.length}
+          </Link>
+          {snapshot.categories.map((category) => {
+            const count = snapshot.stats.byCategory[category] ?? 0;
+            const active = activeCategory === category;
+            return (
+              <Link
+                key={category}
+                href={`/news?category=${encodeURIComponent(category)}`}
+                className={`inline-flex h-10 items-center rounded-full px-4 text-[13px] font-bold transition-colors ${
+                  active ? "bg-brand text-brand-fg" : "bg-surface-2 text-fg hover:bg-surface-3"
+                }`}
+              >
+                {category} {count}
+              </Link>
+            );
+          })}
+        </nav>
+
+        <section aria-labelledby="gov-news-list-title" className="card-toss mt-3 p-5 md:p-6">
+          <div className="flex items-end justify-between gap-3">
+            <div>
+              <h2 id="gov-news-list-title" className="text-[20px] leading-[1.3] font-extrabold text-fg md:text-[22px]">
+                {activeCategory ? `${activeCategory} 소식` : "실시간 정부·공공기관 소식"}
+              </h2>
+              <p className="mt-1 text-[13px] text-muted">
+                최신순 · {items.length}건 · 원문을 눌러 기관 누리집에서 확인하세요.
+              </p>
+            </div>
+          </div>
+
+          {items.length > 0 ? (
+            <div className="mt-2">
+              {items.map((item) => (
+                <article key={item.id} className="border-b border-line py-4 last:border-b-0">
+                  <p className="flex flex-wrap items-center gap-1.5 text-[12px] font-semibold text-subtle">
+                    <span className="rounded-full bg-brand-soft px-2 py-0.5 text-brand-strong">{item.sourceLabel}</span>
+                    <span>{item.channel}</span>
+                    {item.publishedAt && (
+                      <>
+                        <span aria-hidden>·</span>
+                        <span>{formatGovDate(item.publishedAt)}</span>
+                      </>
+                    )}
+                    {item.category && (
+                      <>
+                        <span aria-hidden>·</span>
+                        <span>{item.category}</span>
+                      </>
+                    )}
+                  </p>
+                  <h3 className="mt-1.5 text-[15.5px] leading-[1.45] font-bold tracking-[-0.02em] text-fg">
+                    <a
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:text-brand-strong hover:underline"
+                    >
+                      {item.title}
+                    </a>
+                  </h3>
+                  {item.summary && (
+                    <p className="mt-1 line-clamp-2 text-[13px] leading-relaxed text-muted">{item.summary}</p>
+                  )}
+                  <p className="mt-2 flex items-center gap-2 text-[12px] font-semibold text-subtle">
+                    {item.organization && <span className="truncate">{item.organization}</span>}
+                    {item.applyEnd && (
+                      <span className="rounded-full bg-positive/12 px-2 py-0.5 text-positive">
+                        접수 마감 {formatGovDate(item.applyEnd)}
+                      </span>
+                    )}
+                    <a
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="ml-auto inline-flex shrink-0 items-center gap-0.5 text-brand-strong hover:underline"
+                    >
+                      원문 보기
+                      <ArrowUpRight aria-hidden className="size-3.5" />
+                    </a>
+                  </p>
+                </article>
+              ))}
+            </div>
+          ) : (
+            <p className="mt-4 rounded-2xl bg-surface-2 px-4 py-6 text-center text-[13.5px] text-muted">
+              이 분류에 올라온 소식이 아직 없습니다.
+            </p>
+          )}
+        </section>
+
+        <section aria-labelledby="gov-news-cta-title" className="card-toss mt-3 p-5 md:p-6">
+          <p className="inline-flex items-center gap-1 text-[11.5px] font-extrabold tracking-[0.1em] text-brand-strong">
+            <Sparkles aria-hidden className="size-3.5" />
+            NEXT STEP
+          </p>
+          <h2 id="gov-news-cta-title" className="mt-1.5 text-[17px] leading-snug font-extrabold text-fg md:text-[18px]">
+            정부 소식을 읽었으면, 우리 가게에 맞게 바꿔 보세요
+          </h2>
+          <p className="mt-1 text-[13px] leading-relaxed text-muted">
+            {snapshot.cta.text} 지원금365에서 자격을 확인하고, 홍보·홈페이지·자동화가 필요하면 상담을 받아 보세요.
+          </p>
+          <div className="mt-3 flex flex-col gap-2 sm:flex-row">
+            <a
+              href={snapshot.cta.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex h-11 items-center justify-center gap-1.5 rounded-xl bg-brand px-4 text-[14px] font-bold text-brand-fg transition-colors hover:bg-brand-strong"
+            >
+              <Landmark aria-hidden className="size-4" />
+              {snapshot.cta.label}
+              <ArrowUpRight aria-hidden className="size-4" />
+            </a>
+            <a
+              href={siteConfig.company.kakaoChat}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex h-11 items-center justify-center gap-1.5 rounded-xl bg-surface-2 px-4 text-[14px] font-bold text-fg transition-colors hover:bg-surface-3"
+            >
+              <Megaphone aria-hidden className="size-4" />
+              카톡 상담
+            </a>
+            <Link
+              href="/match"
+              className="inline-flex h-11 items-center justify-center gap-1.5 rounded-xl bg-surface-2 px-4 text-[14px] font-bold text-fg transition-colors hover:bg-surface-3"
+            >
+              <Newspaper aria-hidden className="size-4" />
+              내 자격 확인
+            </Link>
+          </div>
+        </section>
+
+        <section aria-labelledby="gov-news-about-title" className="card-toss mt-3 p-5 md:p-6">
+          <h2 id="gov-news-about-title" className="text-[16px] font-extrabold text-fg">
+            데이터는 이렇게 채워집니다
+          </h2>
+          <p className="mt-2 text-[13px] leading-relaxed text-muted">
+            {snapshot.note}
+            {stale && " 마지막 수집에서 시간이 조금 지났습니다. 원문 링크로 최신 내용을 확인해 주세요."}
+          </p>
+          <ul className="mt-3 flex flex-wrap gap-2 text-[12px] font-semibold">
+            {snapshot.sources.map((source) => (
+              <li
+                key={source.id}
+                className={`rounded-full px-3 py-1 ${
+                  source.ok ? "bg-surface-2 text-fg" : "bg-warning/14 text-[#a85c00]"
+                }`}
+              >
+                {source.label} {source.ok ? `${source.itemCount}건` : "수집 실패"}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 text-[12px] leading-relaxed text-subtle">
+            지원금365는 공개된 기관 자료를 정리해 보여 주는 민간 서비스이며, 정부나 공공기관의 공식
+            사이트가 아닙니다. 내용은 원문과 다를 수 있으니 신청·신고 전에 반드시 해당 기관의
+            누리집에서 확인하세요.
+          </p>
+        </section>
+      </div>
+    </div>
+  );
+}

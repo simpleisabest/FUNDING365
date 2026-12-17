@@ -18,6 +18,7 @@ export function SiteHeader() {
             { href: "/match", label: "자격 매칭" },
             { href: "/?sort=deadline", label: "마감 임박" },
             { href: "/?sort=new", label: "신규 공고" },
+            { href: "/news", label: "정부소식" },
             { href: "/blog", label: "블로그" },
             { href: "/saved", label: "저장한 공고" },
           ].map((item) => (
