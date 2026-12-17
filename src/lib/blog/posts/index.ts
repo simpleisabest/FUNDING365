@@ -26,6 +26,7 @@ import { DAILY_1217_POSTS } from "./daily-1217";
 import { applyPostSectionUpgradeP2 } from "./upgrade-2026-12-p2";
 import { applyPostSectionUpgradeP3 } from "./upgrade-2026-12-p3";
 import { applyPostSectionUpgradeP4 } from "./upgrade-2026-12-p4";
+import { applyPostSectionUpgradeP5 } from "./upgrade-2026-12-18-p5";
 
 export type { BlogFaq, BlogImage, BlogPost, BlogSection, BlogStep } from "./types";
 export { POLICY_NOTICE } from "./types";
@@ -554,7 +555,8 @@ export const POSTS: BlogPost[] = BASE_POSTS.map((post) => {
   // 12/17(48차) 오늘 3편 상한: 2차(p2) 보강은 2편만 적용한다. 남은 1편(local-grant-three-routes)은 12/18에 연다.
   .map((post) => (P2_APPLIED_1217.has(post.slug) ? applyPostSectionUpgradeP2(post) : post))
   .map(applyPostSectionUpgradeP3)
-  .map(applyPostSectionUpgradeP4);
+  .map(applyPostSectionUpgradeP4)
+  .map(applyPostSectionUpgradeP5);
 
 export function getAllPosts(): BlogPost[] {
   return [...POSTS].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
