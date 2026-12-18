@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -99,15 +98,7 @@ export default async function HomePage({ searchParams }: HomePageProps) {
           aria-labelledby="hero-title"
           className="relative overflow-hidden rounded-3xl bg-hero px-5 pt-6 pb-5 text-hero-fg md:px-9 md:pt-9 md:pb-8"
         >
-          <Image
-            src="/brand-logo.png"
-            alt=""
-            width={256}
-            height={256}
-            priority
-            unoptimized
-            className="pointer-events-none absolute -top-2 -right-3 h-[92px] w-[92px] object-contain opacity-95 drop-shadow-sm md:top-6 md:right-6 md:h-[132px] md:w-[132px]"
-          />
+          {/* 2026-12-18: 헤더에 이미 365 로고가 있어 히어로 카드 안의 로고는 뺐다(대표님 지시). */}
           <p className="inline-flex items-center gap-1.5 text-[12.5px] font-bold tracking-[0.01em]">
             <span className="inline-block size-1.5 rounded-full bg-brand" />
             대한민국 지원사업 통합 플랫폼

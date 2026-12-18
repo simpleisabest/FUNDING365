@@ -53,7 +53,7 @@ export function ShareButton() {
         onClick={share}
         aria-label="이 페이지 공유"
         title="공유"
-        className="inline-flex size-10 items-center justify-center rounded-full bg-surface-2 text-muted transition-colors hover:bg-surface-3 hover:text-fg"
+        className="inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-surface-2 text-muted transition-colors hover:bg-surface-3 hover:text-fg"
       >
         {done ? <Check aria-hidden className="size-[18px]" strokeWidth={2} /> : <Share2 aria-hidden className="size-[18px]" strokeWidth={2} />}
       </button>

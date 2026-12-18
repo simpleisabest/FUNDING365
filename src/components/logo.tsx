@@ -17,7 +17,7 @@ export function Logo({
     <Link
       href="/"
       aria-label="지원금365 홈으로 이동"
-      className={cn("group inline-flex items-center gap-2 rounded-xl", className)}
+      className={cn("group inline-flex shrink-0 items-center gap-1.5 rounded-xl sm:gap-2", className)}
     >
       <Image
         src="/brand-logo.png"
@@ -25,9 +25,9 @@ export function Logo({
         width={compact ? 36 : 44}
         height={compact ? 36 : 44}
         priority
-        className="size-9 rounded-xl object-contain transition-transform duration-150 group-hover:-translate-y-0.5 sm:size-11"
+        className="size-9 shrink-0 rounded-xl object-contain transition-transform duration-150 group-hover:-translate-y-0.5 sm:size-11"
       />
-      <span className="text-[21px] font-extrabold tracking-[-0.04em] text-fg sm:text-[23px]">
+      <span className="whitespace-nowrap text-[19px] font-extrabold tracking-[-0.04em] text-fg sm:text-[23px]">
         지원금<span className="text-brand-strong">365</span>
       </span>
     </Link>

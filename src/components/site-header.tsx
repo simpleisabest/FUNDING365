@@ -7,7 +7,7 @@ import { AlertDialog } from "@/components/alert-dialog";
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-surface/95 backdrop-blur-md">
-      <div className="container-page flex h-16 items-center gap-3">
+      <div className="container-page flex h-16 flex-nowrap items-center gap-2 sm:gap-3">
         <Logo />
 
         <nav
@@ -32,7 +32,7 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        <div className="ml-auto flex items-center gap-1.5">
+        <div className="ml-auto flex shrink-0 items-center gap-1 sm:gap-1.5">
           <AlertDialog source="header" label="알림 받기" />
           <ThemeToggle />
           <ShareButton />

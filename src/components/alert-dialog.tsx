@@ -37,7 +37,7 @@ export function AlertDialog({
         onClick={open}
         className={cn(
           variant === "header"
-            ? "inline-flex h-10 items-center gap-1.5 rounded-full bg-brand px-3.5 text-[13px] font-bold text-brand-fg transition-colors hover:bg-brand-strong active:scale-[0.98]"
+            ? "inline-flex h-10 shrink-0 items-center gap-1 whitespace-nowrap rounded-full bg-brand px-3 text-[12.5px] font-bold text-brand-fg transition-colors hover:bg-brand-strong active:scale-[0.98] sm:gap-1.5 sm:px-3.5 sm:text-[13px]"
             : "inline-flex items-center gap-1.5 text-sm font-semibold text-brand underline underline-offset-2",
         )}
       >

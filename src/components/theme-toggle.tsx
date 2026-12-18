@@ -29,7 +29,7 @@ export function ThemeToggle() {
       onClick={toggle}
       aria-label="다크 모드와 라이트 모드 전환"
       title="다크 모드 / 라이트 모드"
-      className="inline-flex size-10 items-center justify-center rounded-full bg-surface-2 text-muted transition-colors hover:bg-surface-3 hover:text-fg"
+      className="inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-surface-2 text-muted transition-colors hover:bg-surface-3 hover:text-fg"
     >
       <Moon aria-hidden className="size-[18px] dark:hidden" strokeWidth={2} />
       <Sun aria-hidden className="hidden size-[18px] dark:block" strokeWidth={2} />
