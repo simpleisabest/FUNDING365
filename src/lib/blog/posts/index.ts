@@ -20,6 +20,7 @@ import { DAILY_1213_POSTS } from "./daily-1213";
 import { LIFE_FAMILY_POSTS } from "./life-family";
 import { DAILY_1214_POSTS } from "./daily-1214";
 import { DAILY_1218_POSTS } from "./daily-1218";
+import { DAILY_1219_POSTS } from "./daily-1219";
 import { UPGRADE_SECTIONS } from "./upgrade-2026-12";
 import { DAILY_1215_POSTS } from "./daily-1215";
 import { DAILY_1216_POSTS } from "./daily-1216";
@@ -28,6 +29,7 @@ import { applyPostSectionUpgradeP2 } from "./upgrade-2026-12-p2";
 import { applyPostSectionUpgradeP3 } from "./upgrade-2026-12-p3";
 import { applyPostSectionUpgradeP4 } from "./upgrade-2026-12-p4";
 import { applyPostSectionUpgradeP5 } from "./upgrade-2026-12-18-p5";
+import { applyPostSectionUpgradeP6 } from "./upgrade-2026-12-19-p6";
 
 export type { BlogFaq, BlogImage, BlogPost, BlogSection, BlogStep } from "./types";
 export { POLICY_NOTICE } from "./types";
@@ -64,6 +66,7 @@ const BASE_POSTS: BlogPost[] = [
   ...LIFE_FAMILY_POSTS,
   ...DAILY_1214_POSTS,
   ...DAILY_1218_POSTS,
+  ...DAILY_1219_POSTS,
   ...DAILY_1215_POSTS,
   ...DAILY_1216_POSTS,
   ...DAILY_1217_POSTS,
@@ -558,7 +561,8 @@ export const POSTS: BlogPost[] = BASE_POSTS.map((post) => {
   .map((post) => (P2_APPLIED_1217.has(post.slug) ? applyPostSectionUpgradeP2(post) : post))
   .map(applyPostSectionUpgradeP3)
   .map(applyPostSectionUpgradeP4)
-  .map(applyPostSectionUpgradeP5);
+  .map(applyPostSectionUpgradeP5)
+  .map(applyPostSectionUpgradeP6);
 
 export function getAllPosts(): BlogPost[] {
   return [...POSTS].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
