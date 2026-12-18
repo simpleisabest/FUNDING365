@@ -10,6 +10,68 @@ import { getCategory } from "@/lib/blog/categories";
 import { getAllPosts, getPost, relatedPosts } from "@/lib/blog/posts";
 import { formatDate } from "@/lib/dates";
 import { siteConfig } from "@/lib/site";
+import { BlogInteractiveDock, type DockNextTool } from "@/components/blog/BlogInteractiveDock";
+import type { BlogPost } from "@/lib/blog/posts";
+
+const DOCK_SKIP = /자주 묻는 질문|이어서 읽기|함께 읽|관련 글|목차/i;
+const DOCK_FALLBACK = [
+  "이 글에서 설명한 첫 번째 준비 항목을 내 상황에 대입해 봤다",
+  "마감일·금액을 내 달력과 숫자로 바꿔 적었다",
+  "공고문 원문과 주관기관 안내에서 최신 조건을 확인했다",
+  "예외·주의 항목을 따로 메모했다",
+  "아래 자격 매칭으로 내가 받을 수 있는 지원금을 확인했다",
+];
+
+/** 글 내용(소제목·짧은 목록)에서 자가진단 5~8문항을 뽑는다(2026-12-19). */
+function checklistItems(post: BlogPost): string[] {
+  const out: string[] = [];
+  const add = (raw: string, max = 44) => {
+    const t = raw.replace(/^\d+[.)]\s*/, "").replace(/\s+/g, " ").trim().replace(/[.。]+$/, "");
+    if (t.length < 4 || t.length > max || DOCK_SKIP.test(t)) return;
+    if (out.some((x) => x === t || x.includes(t) || t.includes(x))) return;
+    out.push(t);
+  };
+  for (const section of post.sections) if (section.heading) add(section.heading);
+  if (out.length < 5) {
+    for (const section of post.sections) {
+      for (const bullet of section.bullets ?? []) if (out.length < 8) add(bullet, 36);
+    }
+  }
+  if (out.length < 5) {
+    for (const section of post.sections) {
+      for (const step of section.steps ?? []) if (out.length < 8) add(step.title, 36);
+    }
+  }
+  for (const f of DOCK_FALLBACK) {
+    if (out.length >= 5) break;
+    out.push(f);
+  }
+  return out.slice(0, 8);
+}
+
+/** 본문 40% 지점에서 가장 가까운 소제목이 있는 섹션 뒤에 위젯을 끼워 넣는다. */
+function dockAfterIndex(post: BlogPost): number {
+  const n = post.sections.length;
+  if (n <= 2) return 0;
+  const target = Math.floor(n * 0.4);
+  let best = target;
+  let bestDist = Infinity;
+  post.sections.forEach((section, i) => {
+    if (!section.heading || i < 1 || i > n - 2) return;
+    const d = Math.abs(i - target);
+    if (d < bestDist) {
+      bestDist = d;
+      best = i;
+    }
+  });
+  return best;
+}
+
+const DOCK_NEXT: DockNextTool[] = [
+  { href: "/match", label: "내 자격으로 지원금·환급금 확인", note: "몇 가지만 고르면 받을 수 있는 지원금이 나옵니다", badge: "무료" },
+  { href: "/saved", label: "저장한 지원사업 보기", note: "관심 공고를 모아 마감일을 확인" },
+  { href: "/news", label: "정부·국세청 실시간 소식", note: "오늘 올라온 공고·발표" },
+];
 
 interface BlogPostPageProps {
   params: Promise<{ slug: string }>;
@@ -64,6 +126,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const url = `${base}/blog/${post.slug}`;
   const related = relatedPosts(post.slug);
   const category = getCategory(post.category);
+  const dockItems = checklistItems(post);
+  const dockAfter = dockAfterIndex(post);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -205,7 +269,21 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           </header>
 
           <div className="px-5 py-6 md:px-8 md:py-8">
-            <PostArticle post={post} />
+            <PostArticle
+              post={post}
+              dockAfter={dockAfter}
+              dock={
+                <BlogInteractiveDock
+                  slug={post.slug}
+                  accent="#3182f6"
+                  checklist={{
+                    title: `${category?.name ?? "지원사업"} 자가진단 — 이 글 핵심만 체크`,
+                    items: dockItems,
+                  }}
+                  nextTools={DOCK_NEXT}
+                />
+              }
+            />
 
             <div className="mt-7 border-t border-line pt-5">
               <HashtagChips tags={post.tags} />
