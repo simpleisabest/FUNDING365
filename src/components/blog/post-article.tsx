@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Fragment, type ReactNode } from "react";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Info } from "lucide-react";
 import type { BlogPost } from "@/lib/blog/posts";
@@ -7,11 +8,22 @@ import type { BlogPost } from "@/lib/blog/posts";
  * 글 본문 렌더러.
  * 데이터(posts.ts)와 화면이 1:1이라, 글을 추가할 때 컴포넌트를 고칠 일이 없다.
  */
-export function PostArticle({ post }: { post: BlogPost }) {
+export function PostArticle({
+  post,
+  dock,
+  dockAfter,
+}: {
+  post: BlogPost;
+  /** 본문 중간에 끼워 넣을 인터랙티브 자가진단 위젯(2026-12-19). */
+  dock?: ReactNode;
+  /** 위젯을 sectionIndex === dockAfter 섹션 바로 뒤에 끼워 넣는다. */
+  dockAfter?: number;
+}) {
   return (
     <article className="flex flex-col gap-5">
       {post.sections.map((section, index) => (
-        <section key={`${post.slug}-section-${index}`} className="flex flex-col gap-3">
+        <Fragment key={`${post.slug}-section-${index}`}>
+        <section className="flex flex-col gap-3">
           {section.heading && (
             <h2 className="text-[19px] leading-[1.4] font-extrabold tracking-[-0.02em] text-fg md:text-[21px]">
               {section.heading}
@@ -87,6 +99,8 @@ export function PostArticle({ post }: { post: BlogPost }) {
             </aside>
           )}
         </section>
+        {dock && dockAfter === index ? dock : null}
+        </Fragment>
       ))}
 
       {post.faq.length > 0 && (
