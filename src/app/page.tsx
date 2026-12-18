@@ -15,6 +15,7 @@ import {
   Globe2,
 } from "lucide-react";
 import { getProgramCollection } from "@/lib/programs/store";
+import { featuredPrograms } from "@/lib/programs/curation";
 import { parseProgramQuery, filterPrograms, buildHomeSections } from "@/lib/filters";
 import { SearchForm } from "@/components/search-form";
 import { FilterBar } from "@/components/filter-bar";
@@ -22,6 +23,8 @@ import { ProgramRow } from "@/components/program-row";
 import { CategoryGrid } from "@/components/category-grid";
 import { SampleNotice } from "@/components/sample-notice";
 import { AlertSection } from "@/components/alert-section";
+import { QuickAlertSection } from "@/components/quick-alert-section";
+import { VoucherSpotlight } from "@/components/voucher-spotlight";
 import { ConsultCta } from "@/components/consult-cta";
 import { RadarNextStep } from "@/components/radar-next-step";
 import { GovNewsTeaser } from "@/components/gov-news-teaser";
@@ -79,6 +82,7 @@ export default async function HomePage({ searchParams }: HomePageProps) {
   const collection = await getProgramCollection(now);
   const { items, filtered, total } = filterPrograms(collection.programs, query, now);
   const sections = buildHomeSections(collection.programs, now);
+  const spotlight = featuredPrograms(collection.programs, now, 1)[0] ?? null;
 
   const closingSoon = collection.programs.filter((program) => {
     const info = getDeadlineInfo(program, now);
@@ -112,12 +116,13 @@ export default async function HomePage({ searchParams }: HomePageProps) {
             id="hero-title"
             className="mt-2 max-w-[15em] text-[27px] leading-[1.32] font-extrabold tracking-[-0.035em] text-hero-fg sm:text-[34px] md:text-[40px]"
           >
-            놓치고 있는 지원금,
+            숨은 환급금·지원금
             <br />
-            찾아드릴게요.
+            <span className="text-brand-strong">[?][?][?]만 원</span>, 찾아가세요.
           </h1>
           <p className="mt-2 max-w-[22em] text-[14px] leading-relaxed font-medium text-hero-muted md:text-[15.5px]">
-            나에게 맞는 지원사업을 쉽고 빠르게. 회원가입 없이 3분이면 충분해요.
+            내 자격에 딱 맞는 정부 지원금을 회원가입 없이 30초 만에. 실제 금액은 공고와 자격에
+            따라 안내해요.
           </p>
 
           <div className="mt-4 max-w-2xl md:mt-6">
@@ -143,7 +148,18 @@ export default async function HomePage({ searchParams }: HomePageProps) {
               <dd className="font-extrabold text-hero-fg">무료</dd>
             </div>
           </dl>
+          <p className="mt-2 max-w-[30em] text-[12px] leading-relaxed text-hero-muted/90">
+            [?][?][?]만 원은 공고·자격·예산에 따라 달라서 미리 정할 수 없어요. 지금 열린 실제
+            공고 기준으로 내 조건에 맞는 금액을 찾아 드려요.
+          </p>
         </section>
+
+        {spotlight && <VoucherSpotlight program={spotlight} now={now} />}
+
+        {/* ── 간편 알림: 성명 + 휴대폰 번호 두 칸 → 웹 푸시 ────────── */}
+        <div className="mt-3">
+          <QuickAlertSection />
+        </div>
 
         {/* ── 카테고리 ─────────────────────────────────────── */}
         <section aria-label="분야 바로가기" className="card-toss mt-3 px-3 py-4 md:px-5">
@@ -168,7 +184,7 @@ export default async function HomePage({ searchParams }: HomePageProps) {
               >
                 몰라서 못 받는 지원금 0원!
                 <br className="hidden sm:block" />
-                내 자격에 딱 맞는 보조금만 골라 보기
+                숨은 지원금 [?][?][?]만 원, 내 자격으로 골라 보기
               </h2>
               <p className="mt-1 text-[13.5px] leading-relaxed text-muted">
                 매번 찾지 마세요. 내 조건에 맞는 정부 지원금이 뜰 때마다 푸시로 챙겨 드립니다.

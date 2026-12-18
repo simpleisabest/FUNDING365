@@ -101,6 +101,18 @@ function clamp(value: number): number {
   return Math.max(0, Math.min(MAX_SCORE, value));
 }
 
+/** 1.04 → "1억 400만 원", 3 → "3억 원" — 연매출 한도 표시용 */
+export function formatRevenueLimit(eok: number): string {
+  if (Number.isInteger(eok)) return `${eok}억 원`;
+  const man = Math.round(eok * 10_000);
+  const eokPart = Math.floor(man / 10_000);
+  const manPart = man % 10_000;
+  if (eokPart <= 0) return `${manPart.toLocaleString("ko-KR")}만 원`;
+  return manPart === 0
+    ? `${eokPart}억 원`
+    : `${eokPart}억 ${manPart.toLocaleString("ko-KR")}만 원`;
+}
+
 function industryTokens(industry: string | undefined): string[] {
   if (!industry) return [];
   return Array.from(
@@ -214,7 +226,7 @@ export function evaluateEligibility(profile: EligibilityProfile, program: Progra
       unknown.push("매출");
       reasons.push({
         code: "revenue",
-        label: `연매출 ${program.revenueMaxEok}억원 이하 공고 — 내 매출 확인 필요`,
+        label: `연매출 ${formatRevenueLimit(program.revenueMaxEok)} 이하 공고 — 내 매출 확인 필요`,
         points: 0,
         state: "unknown",
       });
@@ -222,7 +234,7 @@ export function evaluateEligibility(profile: EligibilityProfile, program: Progra
       score += 10;
       reasons.push({
         code: "revenue",
-        label: `연매출 ${program.revenueMaxEok}억원 이하 조건 충족`,
+        label: `연매출 ${formatRevenueLimit(program.revenueMaxEok)} 이하 조건 충족`,
         points: 10,
         state: "ok",
       });
@@ -234,7 +246,7 @@ export function evaluateEligibility(profile: EligibilityProfile, program: Progra
         reasons: [
           {
             code: "revenue",
-            label: `연매출 ${program.revenueMaxEok}억원 이하 대상 — 내 매출 초과`,
+            label: `연매출 ${formatRevenueLimit(program.revenueMaxEok)} 이하 대상 — 내 매출 초과`,
             points: 0,
             state: "warn",
           },

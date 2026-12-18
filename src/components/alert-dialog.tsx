@@ -1,12 +1,13 @@
 "use client";
 
 import { useRef } from "react";
+import Link from "next/link";
 import { Bell, X } from "lucide-react";
-import { AlertForm } from "@/components/alert-form";
+import { QuickAlertForm } from "@/components/quick-alert-form";
 import { cn } from "@/lib/cn";
 
 /**
- * 비회원 알림 등록 모달.
+ * 간편 알림 신청 모달 (성명 + 휴대폰 번호 두 칸).
  * 네이티브 <dialog>를 써서 ESC 닫기·포커스 가둠·배경 비활성을 브라우저에 맡긴다.
  * 모바일에서는 하단 시트로 올라온다.
  */
@@ -51,16 +52,16 @@ export function AlertDialog({
         onClick={(event) => {
           if (event.target === dialogRef.current) close();
         }}
-        className="fixed inset-0 m-auto max-h-[92dvh] w-[min(calc(100%-1.5rem),560px)] rounded-3xl border-0 bg-surface p-0 text-fg shadow-lift backdrop:bg-black/55 backdrop:backdrop-blur-[2px] max-sm:inset-x-0 max-sm:top-auto max-sm:bottom-0 max-sm:m-0 max-sm:w-full max-sm:max-h-[94dvh] max-sm:rounded-t-3xl max-sm:rounded-b-none"
+        className="fixed inset-0 m-auto max-h-[92dvh] w-[min(calc(100%-1.5rem),480px)] rounded-3xl border-0 bg-surface p-0 text-fg shadow-lift backdrop:bg-black/55 backdrop:backdrop-blur-[2px] max-sm:inset-x-0 max-sm:top-auto max-sm:bottom-0 max-sm:m-0 max-sm:w-full max-sm:max-h-[94dvh] max-sm:rounded-t-3xl max-sm:rounded-b-none"
       >
         <div className="flex max-h-[92dvh] flex-col max-sm:max-h-[94dvh]">
           <header className="flex items-start justify-between gap-4 border-b border-line px-5 py-4">
             <div>
-              <h2 id="alert-dialog-title" className="text-[17px] font-extrabold tracking-[-0.01em]">
-                회원가입 없이 맞춤 알림
+              <h2 id="alert-dialog-title" className="text-[18px] font-extrabold tracking-[-0.01em]">
+                회원가입 없이 간편 알림
               </h2>
-              <p className="mt-0.5 text-[13px] text-muted">
-                조건만 고르면 새 공고가 올 때 알려드려요. 30초면 끝납니다.
+              <p className="mt-0.5 text-[13.5px] text-muted">
+                성명·휴대폰 번호 두 칸이면 끝. 새 지원금이 뜨면 웹 푸시로 먼저 알려드려요.
               </p>
             </div>
             <button
@@ -74,7 +75,14 @@ export function AlertDialog({
           </header>
 
           <div className="overflow-y-auto px-5 py-5">
-            <AlertForm formId={`dialog-${source}`} source={source} />
+            <QuickAlertForm formId={`dialog-${source}`} source={source} />
+            <p className="mt-4 border-t border-line pt-3 text-center text-[13px] text-muted">
+              지역·대상·업종까지 골라 받고 싶다면{" "}
+              <Link href="/#alert-detail" onClick={close} className="font-bold text-brand-strong underline underline-offset-2">
+                조건 맞춤 알림
+              </Link>
+              으로 이어서 신청할 수 있어요.
+            </p>
           </div>
         </div>
       </dialog>

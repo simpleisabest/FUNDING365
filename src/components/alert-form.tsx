@@ -153,6 +153,9 @@ export function AlertForm({ formId, source, onSuccess }: AlertFormProps) {
             {status.maskedPhone} 번호로, 지금 조건에 맞는 공고{" "}
             <strong className="text-fg tabular-nums">{status.matched}건</strong>을 찾았어요.
           </p>
+          <p className="mt-1 text-sm font-bold text-brand-strong">
+            숫은 환급금·지원금 [?][?][?]만 원 — 지금 확인하세요.
+          </p>
         </div>
         <Link
           href={status.previewUrl}

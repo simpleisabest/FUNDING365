@@ -6,9 +6,9 @@
 export const siteConfig = {
   name: "지원금365",
   nameEn: "FUNDING365",
-  title: "지원금365 — 내 자격에 딱 맞는 지원금을 한눈에",
+  title: "지원금365 — 숨은 환급금·지원금 [?][?][?]만 원 찾기",
   description:
-    "몰라서 못 받는 지원금 0원! 내 자격에 딱 맞는 보조금을 회원가입 없이 찾아보고, 새 공고가 뜨자마자 알림으로 받아보세요.",
+    "숨은 환급금·지원금 [?][?][?]만 원! 내 자격에 딱 맞는 정부 지원금을 회원가입 없이 30초 만에 확인하고, 새 공고가 뜨면 웹 푸시로 받아보세요. 실제 금액은 공고와 자격에 따라 다릅니다.",
   url: process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://fund.bizaito.com",
   company: {
     name: "비자이토(BIZAITO)",

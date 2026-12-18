@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   evaluateEligibility,
+  formatRevenueLimit,
   matchByEligibility,
   type EligibilityProfile,
 } from "@/lib/eligibility";
@@ -104,5 +105,14 @@ describe("자격 매칭", () => {
     expect(match.items).toHaveLength(2);
     expect(match.items[0]?.program.regions).toEqual(["서울"]);
     expect(match.items.some((item) => item.program.id === "a")).toBe(false);
+  });
+});
+
+describe("연매출 한도 표시", () => {
+  it("소수 억원은 억·만 원으로 읽기 쉽게 쓴다", () => {
+    expect(formatRevenueLimit(1.04)).toBe("1억 400만 원");
+    expect(formatRevenueLimit(3)).toBe("3억 원");
+    expect(formatRevenueLimit(0.5)).toBe("5,000만 원");
+    expect(formatRevenueLimit(1.5)).toBe("1억 5,000만 원");
   });
 });

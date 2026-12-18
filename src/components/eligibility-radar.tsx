@@ -436,6 +436,11 @@ export function EligibilityRadar({ programs }: { programs: Program[] }) {
                 ? `확인한 공고 ${match.evaluated.toLocaleString("ko-KR")}건 · 조건 확인 필요 ${match.check}건 · 지역 불일치 ${match.out}건`
                 : "입력한 조건은 브라우저 밖으로 나가지 않습니다."}
             </p>
+            {consent && topItems.length > 0 && (
+              <p className="mt-1.5 text-[13.5px] leading-snug font-bold text-brand-strong">
+                숨은 환급금·지원금 [?][?][?]만 원 — 아래 공고에서 내 몫을 확인하세요.
+              </p>
+            )}
           </div>
           <Link
             href="/?sort=deadline#programs"
@@ -536,7 +541,7 @@ export function EligibilityRadar({ programs }: { programs: Program[] }) {
             href="/#alert"
             className="inline-flex items-center gap-1 font-bold text-brand-strong hover:underline"
           >
-            조건 저장 대신 카카오 알림톡으로 받기(무료)
+            이름·전화번호만 남기고 웹 푸시로 받기(무료)
             <ChevronRight aria-hidden className="size-3.5" />
           </Link>
         </div>

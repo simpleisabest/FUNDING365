@@ -3,6 +3,7 @@ import path from "node:path";
 import type { Program, ProgramCollection, SourceStatus } from "@/lib/types";
 import { createSeedPrograms } from "@/lib/programs/seed";
 import { getRadarSnapshot } from "@/lib/programs/radar";
+import { curatePrograms } from "@/lib/programs/curation";
 import { configuredSourceCount } from "@/lib/sources/collect";
 
 /**
@@ -186,7 +187,8 @@ export async function getProgramCollection(now: Date = new Date()): Promise<Prog
   if (stored) {
     const isLive = stored.programs.some((program) => program.dataOrigin === "live");
     return {
-      programs: stored.programs,
+      // 레이더 스냅샷 위에 큐레이션(마감일·지원 금액 보정)을 읽을 때마다 적용한다.
+      programs: curatePrograms(stored.programs, now),
       origin: isLive ? "live" : "sample",
       collectedAt: stored.fetchedAt,
       sources: stored.statuses.length > 0 ? stored.statuses : defaultStatuses(),
@@ -194,7 +196,7 @@ export async function getProgramCollection(now: Date = new Date()): Promise<Prog
   }
 
   return {
-    programs: createSeedPrograms(now),
+    programs: curatePrograms(createSeedPrograms(now), now),
     origin: "sample",
     collectedAt: null,
     sources: defaultStatuses(),

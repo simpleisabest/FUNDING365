@@ -117,6 +117,16 @@ export interface Program {
   employeesMax?: number;
   /** 대상이 키워드 추정인지. true면 "대상은 공고문 확인"으로 안내한다. */
   targetsInferred?: boolean;
+  /** 공고에 적힌 마감 시각·유의 문구 (예: "2026.12.31(목) 18시 마감 · 예산 96.4% 소진") */
+  applyNote?: string;
+  /** 지원금 사용 기한 (예: "2027.2.26(금)까지") */
+  usagePeriod?: string;
+  /** 문의처 (예: "소상공인 경영안정 바우처 전용 콜센터 1533-0600") */
+  contact?: string;
+  /** 공고 원문에서 확인한 핵심 요약 (3~5줄) */
+  highlights?: string[];
+  /** 첫 화면 상단에 우선 노출할 레이더 포착 공고 */
+  featured?: boolean;
   dataOrigin: DataOrigin;
   /** 수집기가 마지막으로 원본을 확인한 시각 (ISO) */
   collectedAt: string;

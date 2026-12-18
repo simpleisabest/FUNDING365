@@ -25,8 +25,8 @@ export function ShareButton() {
   async function share() {
     const url = "https://fund.bizaito.com/";
     const payload = {
-      title: "지원금365 — 내 자격에 딱 맞는 지원금을 한눈에",
-      text: "몰라서 못 받는 지원금 0원! 내 자격에 맞는 지원금을 회원가입 없이 찾아보세요.",
+      title: "숨은 환급금·지원금 [?][?][?]만 원 — 지원금365",
+      text: "내 자격에 딱 맞는 정부 지원금, 회원가입 없이 30초 만에 확인하고 마감 전 알림 받으세요. (금액은 공고·자격에 따라 달라요)",
       url,
     };
     const nav = navigator as Navigator & { share?: (data: ShareData) => Promise<void> };

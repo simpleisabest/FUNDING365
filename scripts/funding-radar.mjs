@@ -470,6 +470,51 @@ export function toProgram(row, detail, now = new Date()) {
   };
 }
 
+/* ────────────────────────────── 큐레이션 ────────────────────────────── */
+
+/**
+ * 기업마당 목록의 신청기간이 "예산 소진 시까지"라 날짜가 없거나 신청 주소가 임시 주소로 잡힌
+ * 공고를 **수정 공고 원문에서 확인한 값으로 보정**한다.
+ * (앱은 src/lib/programs/curation.ts 에서 같은 규칙을 읽을 때 한 번 더 적용한다)
+ */
+const VOUCHER_ID = "bizinfo-dff2305c2f80bb38";
+const VOUCHER_PATCH = {
+  title: "소상공인 경영안정 바우처 (최대 25만 원)",
+  summary:
+    "중소벤처기업부 수정 공고(제2026-673호)로 접수 마감이 2026년 12월 31일(목) 18시까지 연장됐어요. 2025년 연매출 0원 초과~1억 400만 원 미만이면서 2025년 12월 31일 이전에 개업한 소상공인이면 사업체당 최대 25만 원을 카드형 바우처로 받아 공과금·4대 보험료·차량 연료비·전통시장 화재공제료에 쓸 수 있어요. 예산이 96.4% 소진돼 조기 마감될 수 있고, 사용 기한은 2027년 2월 26일까지예요.",
+  organization: "소상공인시장진흥공단",
+  applicationUrl: "https://voucher.sbiz24.kr",
+  category: "자금·융자",
+  targets: ["소상공인"],
+  targetsInferred: false,
+  regions: ["전국"],
+  supportAmount: "최대 25만 원",
+  applyStart: null,
+  applyEnd: "2026-12-31",
+  applyNote: "2026.12.31(목) 18시 마감 · 예산 96.4% 소진으로 조기 마감 가능",
+  usagePeriod: "2027.2.26(금)까지 (기한 내 쓰지 않은 잔액은 이월 없이 환수)",
+  contact: "소상공인 경영안정 바우처 전용 콜센터 1533-0600",
+  revenueMaxEok: 1.04,
+  highlights: [
+    "지원 금액: 소상공인 1개 사업체당 최대 25만 원 (카드형 디지털 바우처)",
+    "신청 자격: 2025.12.31 이전 개업해 영업 중이고, 2025년 연매출 0원 초과~1억 400만 원 미만",
+    "접수 기한: 2026.12.31(목) 18시까지 · 예산 96.4% 소진으로 조기 마감 가능",
+    "사용 기한: 2027.2.26(금)까지 — 전기·가스·수도 등 공과금, 4대 보험료, 차량 연료비, 전통시장 화재공제료",
+    "신청 방법: voucher.sbiz24.kr 온라인 접수 · 문의 1533-0600",
+  ],
+  tags: ["소상공인", "경영안정바우처", "25만원", "공과금", "4대보험료", "차량연료비"],
+  industries: ["소상공인", "경영안정바우처", "공과금", "4대보험료", "차량연료비", "전통시장"],
+  featured: true,
+};
+
+export function applyCuration(programs) {
+  return programs.map((program) => {
+    const isVoucher =
+      program.id === VOUCHER_ID || /소상공인\s*경영안정\s*바우처/.test(program.title ?? "");
+    return isVoucher ? { ...program, ...VOUCHER_PATCH } : program;
+  });
+}
+
 /* ────────────────────────────── 수집 ────────────────────────────── */
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -560,6 +605,7 @@ export async function collect({ pages = 5, detailLimit = 75, now = new Date(), l
   }
 
   programs.sort((a, b) => (b.postedAt ?? "").localeCompare(a.postedAt ?? ""));
+  const curated = applyCuration(programs);
 
   return {
     fetchedAt: now.toISOString(),
@@ -576,11 +622,11 @@ export async function collect({ pages = 5, detailLimit = 75, now = new Date(), l
         label: "기업마당",
         configured: true,
         lastFetchedAt: now.toISOString(),
-        itemCount: programs.length,
+        itemCount: curated.length,
       },
     ],
     stats: { listRows: rows.length, unique: unique.length, details: detailCalls, failed: failed.length },
-    programs,
+    programs: curated,
   };
 }
 

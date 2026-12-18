@@ -50,6 +50,8 @@ export async function generateMetadata({ params }: ProgramPageProps): Promise<Me
       title: program.title,
       description: program.summary.slice(0, 150),
       type: "article",
+      url: `/programs/${program.id}`,
+      images: [{ url: "/icon-512.png", width: 512, height: 512, alt: program.title }],
     },
   };
 }
@@ -99,6 +101,17 @@ export default async function ProgramPage({ params, searchParams }: ProgramPageP
             </div>
             <p className="mt-3 text-[14.5px] leading-relaxed text-muted">{program.summary}</p>
 
+            {program.highlights && program.highlights.length > 0 && (
+              <ul className="mt-4 flex flex-col gap-2 rounded-2xl bg-brand-soft/60 p-4 text-[13.5px] leading-relaxed text-fg dark:bg-brand-soft/40">
+                {program.highlights.map((item) => (
+                  <li key={item} className="flex items-start gap-2">
+                    <CheckCircle2 aria-hidden className="mt-0.5 size-4 shrink-0 text-brand" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+
             {program.dataOrigin === "sample" && (
               <div className="mt-5 flex gap-2.5 rounded-2xl bg-warning/14 px-4 py-3">
                 <Info aria-hidden className="mt-0.5 size-4 shrink-0 text-warning" />
@@ -111,15 +124,38 @@ export default async function ProgramPage({ params, searchParams }: ProgramPageP
             )}
 
             <div className="mt-5 flex flex-col gap-2.5 sm:flex-row">
-              <a
-                href={program.sourceUrl}
-                target="_blank"
-                rel="noopener noreferrer nofollow"
-                className="inline-flex h-13 min-h-12 flex-1 items-center justify-center gap-1.5 rounded-2xl bg-brand px-5 text-[15px] font-bold text-brand-fg transition-colors hover:bg-brand-strong"
-              >
-                공식 공고 원문 보기
-                <ArrowUpRight aria-hidden className="size-4" />
-              </a>
+              {program.applicationUrl ? (
+                <>
+                  <a
+                    href={program.applicationUrl}
+                    target="_blank"
+                    rel="noopener noreferrer nofollow"
+                    className="inline-flex h-13 min-h-12 flex-1 items-center justify-center gap-1.5 rounded-2xl bg-brand px-5 text-[15px] font-bold text-brand-fg transition-colors hover:bg-brand-strong"
+                  >
+                    신청 사이트 바로가기
+                    <ArrowUpRight aria-hidden className="size-4" />
+                  </a>
+                  <a
+                    href={program.sourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer nofollow"
+                    className="inline-flex h-13 min-h-12 flex-1 items-center justify-center gap-1.5 rounded-2xl bg-surface-2 px-5 text-[15px] font-bold text-fg transition-colors hover:bg-surface-3"
+                  >
+                    공고 원문 보기
+                    <ArrowUpRight aria-hidden className="size-4" />
+                  </a>
+                </>
+              ) : (
+                <a
+                  href={program.sourceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer nofollow"
+                  className="inline-flex h-13 min-h-12 flex-1 items-center justify-center gap-1.5 rounded-2xl bg-brand px-5 text-[15px] font-bold text-brand-fg transition-colors hover:bg-brand-strong"
+                >
+                  공식 공고 원문 보기
+                  <ArrowUpRight aria-hidden className="size-4" />
+                </a>
+              )}
               <AlertDialog source={`detail-${program.id}`} label="이런 공고 알림 받기" />
             </div>
 
@@ -138,6 +174,12 @@ export default async function ProgramPage({ params, searchParams }: ProgramPageP
                     : "상시 접수"
                 }
               />
+              {program.applyNote ? (
+                <FactRow icon={<CalendarClock />} label="마감 안내" value={program.applyNote} />
+              ) : null}
+              {program.usagePeriod ? (
+                <FactRow icon={<CalendarClock />} label="사용 기한" value={program.usagePeriod} />
+              ) : null}
               <FactRow icon={<Building2 />} label="주관 기관" value={program.organization} />
               <FactRow icon={<Users />} label="지원 대상" value={program.targets.join(" · ")} />
               <FactRow icon={<MapPin />} label="지역" value={program.regions.join(" · ")} />
@@ -146,6 +188,9 @@ export default async function ProgramPage({ params, searchParams }: ProgramPageP
                 label="지원 규모"
                 value={program.supportAmount ?? "공고 원문 확인"}
               />
+              {program.contact ? (
+                <FactRow icon={<Building2 />} label="문의처" value={program.contact} />
+              ) : null}
             </dl>
 
             <p className="mt-3 text-[12px] leading-relaxed text-subtle">

@@ -12,14 +12,14 @@ import { siteConfig } from "@/lib/site";
 export const revalidate = 1_800;
 
 export const metadata: Metadata = {
-  title: "내 자격에 맞는 지원금 찾기 — 자격 매칭 레이더",
+  title: "숨은 환급금·지원금 [?][?][?]만 원 — 내 자격으로 확인",
   description:
-    "지역·창업연차·매출·고용 조건을 고르면 지금 신청 가능한 정부 지원사업을 바로 골라 드립니다. 회원가입 없이, 입력한 조건은 내 브라우저에만 저장됩니다.",
+    "지역·창업연차·매출·고용 조건을 고르면 지금 신청 가능한 정부 지원사업을 바로 골라 드립니다. 숨은 환급금·지원금 [?][?][?]만 원, 내 자격으로 30초 만에 확인하세요. 회원가입 없이, 입력한 조건은 내 브라우저에만 저장됩니다.",
   alternates: { canonical: "/match" },
   openGraph: {
-    title: "내 자격에 맞는 지원금 찾기 · 지원금365",
+    title: "숨은 환급금·지원금 [?][?][?]만 원 — 내 자격으로 확인 · 지원금365",
     description:
-      "몰라서 못 받는 지원금 0원! 내 자격에 딱 맞는 보조금, 뜨자마자 푸시로 받아보세요.",
+      "내 자격에 딱 맞는 정부 지원금, 회원가입 없이 30초 만에 확인하고 새 공고가 뜨면 웹 푸시로 받아보세요. (금액은 공고·자격에 따라 달라요)",
     url: `${siteConfig.url}/match`,
     images: [{ url: "/icon-512.png", width: 512, height: 512, alt: siteConfig.name }],
   },
@@ -49,14 +49,15 @@ export default async function MatchPage() {
             <span className="inline-block size-1.5 rounded-full bg-brand" />
             개인정보 동의 기반 자격 매칭
           </p>
-          <h1 className="mt-2 max-w-[16em] text-[26px] leading-[1.32] font-extrabold tracking-[-0.035em] sm:text-[31px] md:text-[36px]">
-            몰라서 못 받는 지원금 0원!
+          <h1 className="mt-2 max-w-[16em] text-[27px] leading-[1.28] font-extrabold tracking-[-0.04em] sm:text-[32px] md:text-[38px]">
+            숨은 환급금·지원금
             <br />
-            내 자격에 딱 맞는 보조금,
-            <br className="sm:hidden" /> 뜨자마자 푸시로 받아보세요.
+            <span className="text-brand-strong">[?][?][?]만 원</span>,
+            <br className="sm:hidden" /> 내 자격으로 확인
           </h1>
           <p className="mt-2.5 max-w-[26em] text-[13.5px] leading-relaxed font-medium text-hero-muted md:text-[15px]">
-            매번 찾지 마세요. 내 조건에 맞는 정부 지원금이 뜰 때마다 푸시로 챙겨 드립니다.
+            지역·연차·매출만 고르면 지금 신청 가능한 공고를 골라 드립니다. 새 공고가 뜨면
+            이름·전화번호만 남기고 웹 푸시로 받아보세요.
           </p>
 
           <dl className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[12.5px] font-medium text-hero-muted">
