@@ -281,6 +281,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                     items: dockItems,
                   }}
                   nextTools={DOCK_NEXT}
+                  cta={{ href: "/match", label: "내 조건 맞는 지원금 바로 찾기 →" }}
                 />
               }
             />

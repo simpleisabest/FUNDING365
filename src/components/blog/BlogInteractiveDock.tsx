@@ -128,6 +128,8 @@ export type DockNextTool = {
   badge?: string;
 };
 
+export type DockWidgetCta = { href: string; label: string };
+
 export type BlogInteractiveDockProps = {
   /** 글 slug. localStorage 키에 쓰인다. */
   slug: string;
@@ -141,6 +143,8 @@ export type BlogInteractiveDockProps = {
   calculator?: DockCalculator;
   /** 글 끝 다음 도구 추천 바 2~4개 (없으면 생략). */
   nextTools?: DockNextTool[];
+  /** 자가진단 결과 바로 아래 대표 전환 CTA 버튼 (선택, 2026-12-19) */
+  cta?: DockWidgetCta;
   /** 선택: 1분 미니게임 등 별도 강조 카드 1개. nextTools와 함께 그려진다. */
   game?: DockNextTool;
   /** 섹션 사이에 끼워 넣을 위치: above = 체크리스트 위에 계산기, below = 체크리스트 아래에 계산기. */
@@ -233,6 +237,7 @@ export function BlogInteractiveDock({
   calculator,
   nextTools,
   game,
+  cta,
   order = "check-first",
   style,
   className,
@@ -438,6 +443,13 @@ export function BlogInteractiveDock({
           </button>
         ) : null}
       </div>
+
+      {/* 핵심 전환 CTA — 체크 전에도·완료 후에도 늘 누를 수 있다 */}
+      {cta ? (
+        <a href={cta.href} className="bid-wcta" data-testid="widget-cta" data-cta="widget" {...linkAttrs(cta.href)}>
+          {cta.label}
+        </a>
+      ) : null}
     </section>
   ) : null;
 
@@ -692,6 +704,8 @@ const STYLES = `
 .bid-progress{height:10px;margin-top:6px;background:var(--bid-line);border-radius:999px;overflow:hidden}
 .bid-progress-bar{height:100%;border-radius:999px;transition:width .18s ease}
 .bid-result{margin:10px 0 0;font-size:15px;font-weight:700;line-height:1.55}
+.bid-wcta{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;margin-top:14px;padding:13px 16px;border-radius:14px;background:var(--bid-accent);color:#fff;font-size:16px;font-weight:800;line-height:1.35;text-align:center;text-decoration:none;box-shadow:0 4px 0 0 rgba(11,42,110,.45);transition:transform .12s ease,box-shadow .12s ease}
+.bid-wcta:active{transform:translateY(3px);box-shadow:0 1px 0 0 rgba(11,42,110,.45)}
 .bid-reset{margin-top:6px;padding:4px 2px;border:0;background:none;font:inherit;font-size:13px;font-weight:600;color:var(--bid-muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .bid-calc-grid{display:grid;gap:16px;margin-top:14px}
 @media(min-width:720px){.bid-calc-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:start}}
@@ -701,7 +715,7 @@ const STYLES = `
 .bid-label{font-size:14px;font-weight:800;color:var(--bid-ink)}
 .bid-range-value{font-size:14px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--bid-accent)}
 .bid-input{width:100%;min-height:46px;padding:8px 12px;border:1.5px solid var(--bid-line);border-radius:10px;background:var(--bid-bg);color:var(--bid-ink);font:inherit;font-size:16px;font-weight:700}
-.bid-input:focus-visible,.bid-range:focus-visible,.bid-checkbox:focus-visible,.bid-reset:focus-visible,.bid-copy:focus-visible,.bid-cta:focus-visible,.bid-next-link:focus-visible,.bid-game:focus-visible{outline:3px solid var(--bid-accent);outline-offset:2px}
+.bid-input:focus-visible,.bid-range:focus-visible,.bid-checkbox:focus-visible,.bid-reset:focus-visible,.bid-copy:focus-visible,.bid-cta:focus-visible,.bid-next-link:focus-visible,.bid-game:focus-visible,.bid-wcta:focus-visible{outline:3px solid var(--bid-accent);outline-offset:2px}
 .bid-input-wrap{position:relative}
 .bid-input-num{padding-right:52px;font-variant-numeric:tabular-nums}
 .bid-unit{position:absolute;top:0;right:12px;bottom:0;display:flex;align-items:center;font-size:13px;font-weight:700;color:var(--bid-muted);pointer-events:none}
