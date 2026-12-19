@@ -24,13 +24,11 @@ export function ConsultCta({ variant = "card" }: { variant?: "card" | "banner" }
           </div>
           <div className="flex gap-2">
             <a
-              href={siteConfig.company.kakaoChat}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={`mailto:${siteConfig.company.email}`}
               className="inline-flex h-11 flex-1 items-center justify-center gap-1.5 rounded-xl bg-brand px-4 text-[13.5px] font-bold text-brand-fg transition-colors hover:bg-brand-strong sm:flex-none"
             >
               <MessageCircle aria-hidden className="size-4" />
-              카톡 상담
+              이메일 상담
             </a>
             <a
               href={siteConfig.company.phoneHref}
@@ -58,18 +56,16 @@ export function ConsultCta({ variant = "card" }: { variant?: "card" | "banner" }
         무엇부터 할지 함께 정리합니다
       </p>
       <p className="mt-2 text-[13px] leading-relaxed text-muted">
-        지원금 공고를 봐도 사업계획서와 자격 요건에서 막히기 쉽습니다. 비자이토 카카오톡
-        채널로 바로 물어보세요.
+        지원금 공고를 봐도 사업계획서와 자격 요건에서 막히기 쉽습니다. 비자이토 상담
+        이메일로 바로 물어보세요.
       </p>
       <div className="mt-4 flex flex-col gap-2">
         <a
-          href={siteConfig.company.kakaoChat}
-          target="_blank"
-          rel="noopener noreferrer"
+          href={`mailto:${siteConfig.company.email}`}
           className="inline-flex h-11 items-center justify-center gap-1.5 rounded-xl bg-brand px-4 text-[13.5px] font-bold text-brand-fg transition-colors hover:bg-brand-strong"
         >
           <MessageCircle aria-hidden className="size-4" />
-          카카오톡으로 상담하기
+          이메일로 상담하기
           <ArrowUpRight aria-hidden className="size-3.5" />
         </a>
         <a

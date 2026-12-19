@@ -148,16 +148,14 @@ export default async function AboutPage() {
           지원금을 찾았다면, 다음 단계
         </h2>
         <p className="mt-1.5 text-[13.5px] leading-relaxed text-muted">
-          사업계획서와 자격 요건 정리에서 막힌다면 비자이토 채널에서 역설계 창업·AI 기업진단
+          사업계획서와 자격 요건 정리에서 막힌다면 비자이토 상담 이메일로 역설계 창업·AI 기업진단
           상담을 받아보세요.
         </p>
         <a
-          href={siteConfig.company.kakaoChannel}
-          target="_blank"
-          rel="noopener noreferrer"
+          href={`mailto:${siteConfig.company.email}`}
           className="mt-3 inline-flex items-center gap-1 text-[13.5px] font-semibold text-brand hover:underline"
         >
-          비자이토 카카오톡 채널
+          이메일로 문의하기
           <ArrowRight aria-hidden className="size-4" />
         </a>
       </section>

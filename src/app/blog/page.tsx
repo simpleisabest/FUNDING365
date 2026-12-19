@@ -38,7 +38,7 @@ export default function BlogIndexPage() {
         publisher: {
           "@type": "Organization",
           name: siteConfig.company.name,
-          url: siteConfig.company.kakaoChannel,
+          url: `${base}/`,
         },
         blogPost: posts.map((post) => ({
           "@type": "BlogPosting",

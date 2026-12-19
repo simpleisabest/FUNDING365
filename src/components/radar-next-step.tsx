@@ -58,12 +58,10 @@ export function RadarNextStep({ className = "" }: { className?: string }) {
 
       <div className="mt-3 grid grid-cols-2 gap-2">
         <a
-          href={siteConfig.company.kakaoChat}
-          target="_blank"
-          rel="noopener noreferrer"
+          href={`mailto:${siteConfig.company.email}`}
           className="inline-flex h-9 items-center justify-center rounded-full bg-surface px-2 text-[12px] font-bold text-brand-strong hover:bg-surface-3"
         >
-          사업계획서 카톡 상담
+          사업계획서 이메일 상담
         </a>
         <a
           href="https://www.bizaito.com/salesman365"

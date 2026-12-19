@@ -18,8 +18,6 @@ export const siteConfig = {
     email: "simpleisabest@gmail.com",
     phone: "010-8040-7997",
     phoneHref: "tel:+821080407997",
-    kakaoChannel: "http://pf.kakao.com/_TxhpeX",
-    kakaoChat: "http://pf.kakao.com/_TxhpeX/chat",
   },
   /** 알림·약관 문서의 시행일 */
   effectiveDate: "2026-12-05",
