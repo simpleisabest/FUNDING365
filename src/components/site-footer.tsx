@@ -20,15 +20,6 @@ export function SiteFooter() {
           <div className="flex flex-col gap-2.5 text-[13px]">
             <span className="text-[11.5px] font-bold tracking-[0.06em] text-subtle">상담·문의</span>
             <a
-              href={siteConfig.company.kakaoChannel}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-fg hover:text-brand-strong"
-            >
-              <MessageCircle aria-hidden className="size-4 text-brand" />
-              비자이토 카카오톡 채널
-            </a>
-            <a
               href={siteConfig.company.phoneHref}
               className="inline-flex items-center gap-2 text-fg hover:text-brand-strong"
             >

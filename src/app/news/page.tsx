@@ -220,13 +220,11 @@ export default async function NewsPage({ searchParams }: NewsPageProps) {
               <ArrowUpRight aria-hidden className="size-4" />
             </a>
             <a
-              href={siteConfig.company.kakaoChat}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={`mailto:${siteConfig.company.email}`}
               className="inline-flex h-11 items-center justify-center gap-1.5 rounded-xl bg-surface-2 px-4 text-[14px] font-bold text-fg transition-colors hover:bg-surface-3"
             >
               <Megaphone aria-hidden className="size-4" />
-              카톡 상담
+              이메일 상담
             </a>
             <Link
               href="/match"

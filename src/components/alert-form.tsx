@@ -394,7 +394,7 @@ export function AlertForm({ formId, source, onSuccess }: AlertFormProps) {
       <p className="flex items-start gap-1.5 text-xs leading-relaxed text-muted">
         <ShieldCheck aria-hidden className="mt-0.5 size-3.5 shrink-0" />
         번호는 알림 발송 목적으로만 저장하며, 언제든 삭제를 요청할 수 있습니다. 현재 알림 발송은
-        카카오톡 채널 연동 준비 중입니다.
+        준비 중입니다.
       </p>
     </form>
   );

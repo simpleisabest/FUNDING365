@@ -339,15 +339,13 @@ export default async function HomePage({ searchParams }: HomePageProps) {
                 정부 정책과 시장 수요를 연결하는 AI 역설계 창업 진단.
               </p>
             </div>
-            <a
-              href={siteConfig.company.kakaoChat}
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/match"
               className="inline-flex h-12 shrink-0 items-center justify-center gap-1.5 rounded-2xl bg-brand px-5 text-[15px] font-bold text-brand-fg transition-colors hover:bg-brand-strong"
             >
               <Compass aria-hidden className="size-4" />
               내 창업 아이디어 찾기
-            </a>
+            </Link>
           </div>
         </section>
 

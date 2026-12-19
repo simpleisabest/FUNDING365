@@ -106,7 +106,6 @@ const structuredData = {
       name: siteConfig.company.name,
       url: siteConfig.url,
       email: siteConfig.company.email,
-      sameAs: [siteConfig.company.kakaoChannel],
     },
   ],
 };
