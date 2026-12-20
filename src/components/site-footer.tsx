@@ -1,6 +1,8 @@
 import Link from "next/link";
-import { MessageCircle, Mail, Phone } from "lucide-react";
+import { Phone } from "lucide-react";
 import { legalFooter, siteConfig } from "@/lib/site";
+import { B2bPromo } from "@/components/b2b-promo";
+import { SupportMail } from "@/components/support-mail";
 
 export function SiteFooter() {
   return (
@@ -26,13 +28,6 @@ export function SiteFooter() {
               <Phone aria-hidden className="size-4 text-brand" />
               {siteConfig.company.phone}
             </a>
-            <a
-              href={`mailto:${siteConfig.company.email}`}
-              className="inline-flex items-center gap-2 text-fg hover:text-brand-strong"
-            >
-              <Mail aria-hidden className="size-4 text-brand" />
-              {siteConfig.company.email}
-            </a>
           </div>
         </div>
 
@@ -54,6 +49,11 @@ export function SiteFooter() {
           </Link>
         </nav>
 
+        {/* 2026-12-20 대표님 최종 확정(`[#133112]`) — 푸터 법적 고지 바로 위, 운영사 안내 박스 1장. */}
+        <div className="mt-2">
+          <B2bPromo />
+        </div>
+
         <div className="border-t border-line pt-5">
           <p className="text-[11.5px] leading-relaxed text-subtle">{legalFooter}</p>
           <p className="mt-2 text-[11.5px] leading-relaxed text-subtle">
@@ -63,6 +63,10 @@ export function SiteFooter() {
           </p>
           <p className="mt-3 text-[11.5px] text-subtle">
             © {new Date().getFullYear()} {siteConfig.company.name}. All rights reserved.
+          </p>
+          {/* 2026-12-20 대표님 지시(`[#132980]`·`[#132995]`) — 푸터 최하단 `[편지] support@도메인` 한 줄. */}
+          <p className="mt-3 text-[11.5px] font-bold text-subtle">
+            <SupportMail email={siteConfig.supportEmail} />
           </p>
         </div>
       </div>

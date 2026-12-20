@@ -4,7 +4,7 @@ import { ProgramCard } from "@/components/program-card";
 import { DeadlineBadge } from "@/components/deadline-badge";
 import { SampleNotice } from "@/components/sample-notice";
 import { createSeedPrograms } from "@/lib/programs/seed";
-import { legalFooter } from "@/lib/site";
+import { legalFooter, siteConfig } from "@/lib/site";
 
 const NOW = new Date("2026-12-05T09:00:00+09:00");
 const [PROGRAM] = createSeedPrograms(NOW);
@@ -43,7 +43,9 @@ describe("마크업 렌더링", () => {
     expect(legalFooter).toContain("대표 유광호");
     expect(legalFooter).toContain("496-11-03655");
     expect(legalFooter).toContain("제2026-서울강서-3402호");
-    expect(legalFooter).toContain("simpleisabest@gmail.com");
+    // 2026-12-20 대표님 지시(`[#132980]`·`[#132995]`) — 푸터 최하단 `[편지] support@도메인` 한 줄로 통일
+    expect(siteConfig.supportEmail).toBe("support@fund.bizaito.com");
+    expect(legalFooter).not.toContain("simpleisabest@gmail.com");
   });
 });
 

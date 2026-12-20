@@ -240,3 +240,136 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ─────────────────────────────────────────────────────────────
+   2026-12-20 운영사 안내 박스 (푸터 법적 고지 바로 위 · 대표님 직할 사이트 전용)
+   NEORA-PARTNER 확정 `b2b-promo` 4줄 포스터 박스를 그대로 복제.
+   · 4줄: 24시간 / 365일 / 100% / 무인 자동화 — "사업" 단어 0건
+   · container-type: inline-size + 줄별 맞춤 cqw(scaleX·textLength 없음)
+   · 오토액션 4색 팔레트 (다크 #8AB8F8·#60A5FA·#F8FAFC·무인 #A78BFA·자동화 #FB923C /
+     라이트 #1D4ED8·#2563EB·#0F172A·무인 #6D28D9·자동화 #C2410C)
+   · 4줄 포스터는 NEORA-PARTNER 확정 실측값(Pretendard 기준 cqw)을 그대로 쓰므로 800 굵기 Pretendard만 불러온다.
+   ───────────────────────────────────────────────────────────── */
+@font-face {
+  font-family: "Pretendard B2B";
+  src: url("https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-ExtraBold.woff") format("woff");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+.b2b-promo {
+  --b2b-ink: #161d27;
+  --b2b-ink-2: #3c4655;
+  margin: 0 0 18px;
+  padding: 24px 20px 26px;
+  border-radius: 18px;
+  border: 1px solid rgba(109, 40, 217, 0.14);
+  background: #f5f3fb;
+  text-align: left;
+  color: var(--b2b-ink);
+}
+[data-theme="dark"] .b2b-promo,
+.dark .b2b-promo {
+  --b2b-ink: #f4f6fa;
+  --b2b-ink-2: #d3dae6;
+  border-color: rgba(167, 139, 250, 0.22);
+  background: linear-gradient(180deg, #262b3e 0%, #232838 100%);
+}
+.b2b-poster {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  --bp-1: #1d4ed8;
+  --bp-2: #2563eb;
+  --bp-3: #0f172a;
+  --bp-muin: #6d28d9;
+  --bp-auto: #c2410c;
+}
+[data-theme="dark"] .b2b-poster,
+.dark .b2b-poster {
+  --bp-1: #8ab8f8;
+  --bp-2: #60a5fa;
+  --bp-3: #f8fafc;
+  --bp-muin: #a78bfa;
+  --bp-auto: #fb923c;
+}
+.b2b-poster-line {
+  display: block;
+  width: 100%;
+  font-family: "Pretendard B2B", "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 0.96;
+  white-space: nowrap;
+  text-align: center;
+}
+/* 100px 기준 실측 글자 폭: 24시간 283 / 365일 264 / 100% 252 / 무인 자동화 428 → 99.4% 맞춤 cqw */
+.b2b-poster-1 { color: var(--bp-1); font-size: clamp(40px, 27.68vw, 160px); font-size: clamp(40px, 35.05cqw, 160px); }
+.b2b-poster-2 { color: var(--bp-2); font-size: clamp(44px, 29.82vw, 172px); font-size: clamp(44px, 37.76cqw, 172px); }
+.b2b-poster-3 { color: var(--bp-3); font-size: clamp(46px, 31.12vw, 180px); font-size: clamp(46px, 39.41cqw, 180px); }
+.b2b-poster-4 { font-size: clamp(28px, 18.2vw, 106px); font-size: clamp(28px, 23.05cqw, 106px); }
+.b2b-word-muin { color: var(--bp-muin); }
+.b2b-word-auto { color: var(--bp-auto); }
+.b2b-promo-title {
+  margin: 20px 0 0;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+  color: var(--b2b-ink);
+}
+@media (min-width: 640px) {
+  .b2b-promo-title { font-size: 24px; }
+}
+.b2b-promo-p {
+  margin: 12px 0 0;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--b2b-ink-2);
+  word-break: keep-all;
+}
+.b2b-promo-strong { font-weight: 700; color: var(--b2b-ink); }
+.b2b-promo-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 20px;
+}
+.b2b-btn-demo,
+.b2b-btn-ghost {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 8px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  text-decoration: none;
+}
+@media (min-width: 640px) {
+  .b2b-btn-demo, .b2b-btn-ghost { font-size: 14.5px; }
+}
+.b2b-btn-demo { background-color: #6d28d9; color: #ffffff; }
+.b2b-btn-demo:hover { background-color: #5b21b6; }
+[data-theme="dark"] .b2b-btn-demo,
+.dark .b2b-btn-demo { background-color: #7c3aed; color: #ffffff; }
+[data-theme="dark"] .b2b-btn-demo:hover,
+.dark .b2b-btn-demo:hover { background-color: #6d28d9; }
+.b2b-btn-ghost {
+  border: 1px solid rgba(109, 40, 217, 0.18);
+  background-color: #eae5f7;
+  color: #2b1d4d;
+}
+.b2b-btn-ghost:hover { background-color: #e1daf3; }
+[data-theme="dark"] .b2b-btn-ghost,
+.dark .b2b-btn-ghost {
+  border-color: rgba(167, 139, 250, 0.28);
+  background-color: rgba(167, 139, 250, 0.14);
+  color: #ede9fe;
+}
+[data-theme="dark"] .b2b-btn-ghost:hover,
+.dark .b2b-btn-ghost:hover { background-color: rgba(167, 139, 250, 0.22); }
