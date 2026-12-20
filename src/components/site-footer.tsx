@@ -38,6 +38,9 @@ export function SiteFooter() {
           <Link href="/about" className="hover:text-fg">
             서비스 안내
           </Link>
+          <Link href="/global-finder" className="font-medium hover:text-fg">
+            해외 지원금 찾기
+          </Link>
           <Link href="/terms" className="font-medium hover:text-fg">
             이용약관
           </Link>
