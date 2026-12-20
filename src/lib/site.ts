@@ -18,8 +18,8 @@ export const siteConfig = {
     businessNumber: "496-11-03655",
     mailOrderNumber: "제2026-서울강서-3402호",
     email: "simpleisabest@gmail.com",
-    phone: "010-8040-7997",
-    phoneHref: "tel:+821080407997",
+    phone: "0507-0179-3889",
+    phoneHref: "tel:050701793889",
   },
   /** 알림·약관 문서의 시행일 */
   effectiveDate: "2026-12-05",
