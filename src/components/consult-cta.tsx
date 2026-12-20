@@ -1,4 +1,5 @@
 import { ArrowUpRight, MessageCircle, Phone, Sparkles } from "lucide-react";
+import { DolpinyCallButton } from "@/components/dolphiny-call-button";
 import { siteConfig } from "@/lib/site";
 import { cn } from "@/lib/cn";
 
@@ -75,6 +76,7 @@ export function ConsultCta({ variant = "card" }: { variant?: "card" | "banner" }
           <Phone aria-hidden className="size-4" />
           {siteConfig.company.phone}
         </a>
+        <DolpinyCallButton siteName="지원금365" className="justify-center" />
       </div>
     </aside>
   );

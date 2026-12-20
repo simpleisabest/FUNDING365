@@ -3,6 +3,7 @@ import { Phone } from "lucide-react";
 import { legalFooter, siteConfig } from "@/lib/site";
 import { B2bPromo } from "@/components/b2b-promo";
 import { SupportMail } from "@/components/support-mail";
+import { DolpinyCallButton } from "@/components/dolphiny-call-button";
 
 export function SiteFooter() {
   return (
@@ -28,6 +29,7 @@ export function SiteFooter() {
               <Phone aria-hidden className="size-4 text-brand" />
               {siteConfig.company.phone}
             </a>
+            <DolpinyCallButton siteName="지원금365" />
           </div>
         </div>
 

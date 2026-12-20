@@ -7,6 +7,12 @@ import { PixelTracker } from "@/components/pixel/pixel-tracker";
 import { TopBanner } from "@/components/top-banner";
 import { siteConfig } from "@/lib/site";
 
+/**
+ * 2026-12-20 대표님 긴급 지시 — 2027-01-01 00:00 공개 전까지 돌피니 위젯 스크립트 비노출.
+ * 2027-01-01 00:00 정시에 이 값만 true로 바꾸면 위젯이 그대로 다시 켜진다.
+ */
+const SHOW_DOLPHINY_SCRIPT = false;
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
@@ -155,7 +161,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteFooter />
         <BottomNav />
         <PixelTracker />
-      <script src="https://autoaction.site/dolphiny.js" data-site="fund.bizaito.com" data-theme="auto" defer /></body>
+      {SHOW_DOLPHINY_SCRIPT && (<script src="https://autoaction.site/dolphiny.js" data-site="fund.bizaito.com" data-theme="auto" defer />)}</body>
     </html>
   );
 }
