@@ -94,6 +94,14 @@ function normalize(value: string): string {
   return value.toLowerCase().replace(/[\s\-_.,/·()[\]{}"'“”‘’!?~:;]+/g, " ").trim();
 }
 
+/** 영문·숫자 토큰은 단어 경계로 찾아 'ssi'가 'assistance'에 걸리는 일을 막는다. */
+function containsToken(hay: string, token: string): boolean {
+  if (/^[a-z0-9]+$/.test(token)) {
+    return new RegExp(`(^|[^a-z0-9])${token}([^a-z0-9]|$)`).test(hay);
+  }
+  return hay.includes(token);
+}
+
 export function findCategory(dataset: GlobalBenefitsDataset, id: string): GlobalCategory | undefined {
   return dataset.categories.find((category) => category.id === id);
 }
@@ -142,9 +150,23 @@ function haystack(program: GlobalBenefitProgram): string {
  * - 한·중·일 문자는 띄어쓰기가 없어도 찾을 수 있게 2글자 조각으로 나눠 검색한다.
  * - 검색어가 없으면 신청 가능한 항목(open → always → seasonal → upcoming → closed) 순.
  */
+// 검색어에서 빼는 흔한 말 — 이 말만으로는 제도를 가려낼 수 없다.
+const STOP_WORDS = new Set([
+  "수", "것", "등", "때", "년", "월", "일", "세", "분", "내", "나", "제", "저",
+  "있나요", "있어요", "있습니다", "합니다", "되나요", "인가요", "받을", "받는", "받고",
+  "이상", "이하", "경우", "대한", "위해", "통해", "어떻게", "얼마", "얼마나", "어디", "무엇", "뭐",
+  "그리고", "또는", "및", "좀", "사람", "부모님", "가장", "많이", "어느", "나라", "혜택",
+  "do", "i", "the", "a", "an", "to", "for", "of", "and", "or", "is", "are", "can", "get",
+  "what", "how", "much", "will", "my", "me", "you", "it", "if", "am", "with", "about", "from",
+  "does", "there", "qualify", "eligible", "am", "in", "on", "at", "be",
+  "wie", "viel", "ich", "habe", "ein", "eine", "mir", "was", "steht", "bekomme",
+]);
+
 export function searchCountryPrograms(country: GlobalCountry, query: GlobalFinderQuery = {}): GlobalProgramHit[] {
   const q = normalize(query.q ?? "");
-  const rawTokens = q.split(" ").filter((token) => token.length >= 1);
+  const rawTokens = q
+    .split(" ")
+    .filter((token) => token.length >= 1 && !STOP_WORDS.has(token));
   const CJK = /[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/;
   const tokens: string[] = [];
   for (const token of rawTokens) {
@@ -168,9 +190,9 @@ export function searchCountryPrograms(country: GlobalCountry, query: GlobalFinde
       const titleText = normalize(`${program.title} ${program.titleLocal}`);
       const keywordText = normalize(program.keywords.join(" "));
       for (const token of uniqueTokens) {
-        if (titleText.includes(token)) score += 5;
-        if (keywordText.includes(token)) score += 4;
-        if (text.includes(token)) score += 2;
+        if (containsToken(titleText, token)) score += 5;
+        if (containsToken(keywordText, token)) score += 4;
+        if (containsToken(text, token)) score += 2;
       }
       if (score === 0) continue;
     }
