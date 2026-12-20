@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T20:27:53.875Z",
+  "fetchedAt": "2026-12-20T20:24:12.347Z",
   "generator": "scripts/gov-radar.mjs",
   "title": "정부·국세청·공공기관 실시간 소식 레이더",
   "note": "각 기관의 공개 목록·RSS·공개 브리핑만 하루 한 번 읽어 제목·출처·날짜·원문 링크와 짧은 요약으로 정리합니다. 내용은 원문 기관에서 확인하세요.",
@@ -23,7 +23,7 @@
       "url": "https://www.nts.go.kr",
       "ok": true,
       "itemCount": 19,
-      "fetchedAt": "2026-12-19T20:27:53.885Z"
+      "fetchedAt": "2026-12-20T20:24:12.360Z"
     },
     {
       "id": "president",
@@ -31,7 +31,7 @@
       "url": "https://www.president.go.kr/briefings",
       "ok": true,
       "itemCount": 16,
-      "fetchedAt": "2026-12-19T20:28:20.617Z"
+      "fetchedAt": "2026-12-20T20:24:35.220Z"
     },
     {
       "id": "mss",
@@ -39,7 +39,7 @@
       "url": "https://www.mss.go.kr/site/smba",
       "ok": true,
       "itemCount": 20,
-      "fetchedAt": "2026-12-19T20:28:21.588Z"
+      "fetchedAt": "2026-12-20T20:24:35.760Z"
     },
     {
       "id": "korea",
@@ -47,7 +47,7 @@
       "url": "https://www.korea.kr/briefing/pressReleaseList.do",
       "ok": true,
       "itemCount": 33,
-      "fetchedAt": "2026-12-19T20:29:00.784Z"
+      "fetchedAt": "2026-12-20T20:25:17.376Z"
     },
     {
       "id": "seoul",
@@ -55,7 +55,7 @@
       "url": "https://news.seoul.go.kr/gov/feed",
       "ok": true,
       "itemCount": 10,
-      "fetchedAt": "2026-12-19T20:29:03.419Z"
+      "fetchedAt": "2026-12-20T20:25:21.999Z"
     },
     {
       "id": "bizinfo",
@@ -63,7 +63,7 @@
       "url": "https://www.bizinfo.go.kr",
       "ok": true,
       "itemCount": 22,
-      "fetchedAt": "2026-12-19T20:29:05.147Z"
+      "fetchedAt": "2026-12-20T20:25:23.900Z"
     },
     {
       "id": "sbiz",
@@ -71,7 +71,7 @@
       "url": "https://www.bizinfo.go.kr",
       "ok": true,
       "itemCount": 0,
-      "fetchedAt": "2026-12-19T20:27:53.875Z",
+      "fetchedAt": "2026-12-20T20:24:12.347Z",
       "note": "소상공인시장진흥공단 공고는 기업마당 공개 공고 중 기관명으로 분류합니다."
     }
   ],
@@ -80,14 +80,183 @@
     "collected": 160,
     "byCategory": {
       "세금·연말정산": 19,
-      "지원금·공고": 29,
-      "소상공인·중기부": 22,
-      "정부정책": 23,
+      "지원금·공고": 30,
+      "소상공인·중기부": 23,
+      "정부정책": 21,
       "대통령실": 16,
       "지자체": 11
     }
   },
   "items": [
+    {
+      "id": "korea-978bf20f4e60",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "\"병원 가지 않고 집에서 진료받는다\" 비대면진료 제도화, 12월 24일부터 본격 시행",
+      "summary": "처방일수 별도 제한 없음 -- 국민 의료이용 편의와 환자 안전 간 균형 고려한 실시기준 마련 -- 환자·의료기관·약국별 이용·실시절차 안내 및 제도 시행 초기 6개월간 계도기간 운영 - 보건복지부(장관 정은경)는 개정 「의료법」에 따라 2026년 12월 24일부터 비대면진료 제도를…",
+      "organization": "보건복지부",
+      "publishedAt": "2026-12-20T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794583",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
+    {
+      "id": "korea-b078467bc2be",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "국립생물자원관, 국회와 함께 독도 생물다양성 보전과 미래 논의",
+      "summary": "▷ 12월 24일 국회의원회관에서 '독도의 생명, 함께 지키는 미래' 토론회 개최기후에너지환경부 소속 국립생물자원관(관장 유호)은 12월 24일 오후 2시부터 국회의원회관 제2소회의실(서울 영등포구 소재)에서 국회 김정호, 박정, 안호영, 김주영, 곽상언, 박해철, 이건태 의원실과…",
+      "organization": "기후에너지환경부",
+      "publishedAt": "2026-12-20T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794587",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
+    {
+      "id": "korea-99fcbe3268a6",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "찍고 보고 머무는 국립공원 여권 여행 즐겨요",
+      "summary": "▷ 12월 21일부터 전국 24개 국립공원에서 도장찍기여행(스탬프투어) 운영 ▷ 총 96개 도장(스탬프) 수집 가능한 여권 1만 1천 부 제작▷ 내년(2027년) 하반기 디지털 스탬프투어 도입으로 탐방객 편의 높여기후에너지환경부 산하 국립공원공단(이사장 주대영)은 전국 24개…",
+      "organization": "기후에너지환경부",
+      "publishedAt": "2026-12-20T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794586",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
+    {
+      "id": "korea-cfb0274629da",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "자연과 사람이 어우러지는 생태여행, 경남 고성과 전북 부안 생태관광지역 신규 지정",
+      "summary": "▷ 2026년 신규 생태관광 지역으로 경남 고성 마동호, 전북 부안 줄포만 선정기후에너지환경부(장관 김성환)는 경남 고성군 마동호와 전북 부안군 줄포만을 생태관광지역으로 신규 지정(12월 21일 자)했다고 밝혔다.기후에너지환경부는 우수한 자연환경을 보전하고, 지역 주도의 지속가능한…",
+      "organization": "기후에너지환경부",
+      "publishedAt": "2026-12-20T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794585",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
+    {
+      "id": "korea-1dfadc3ce20c",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "규제 넘어 지원으로 냉매 전환 문턱 낮춘다… 친환경 냉매사용기기 교체 지원사업 본격 추진",
+      "summary": "▷ 자연냉매 또는 저GWP 냉매사용기기로 교체 시 50~70% 설치비 보조▷ 2026년 12월 21일부터 2027년 1월 22일 18:00까지 사업 신청 접수기후에너지환경부(장관 김성환)와 한국환경공단은 내년(2027년)부터 새롭게 추진하는 '친환경 냉매사용기기 교체 지원사업'의…",
+      "organization": "기후에너지환경부",
+      "publishedAt": "2026-12-20T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794584",
+      "dataOrigin": "live",
+      "category": "지원금·공고"
+    },
+    {
+      "id": "korea-a699274dc765",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "(주)일룸의 대리점법 위반행위 제재",
+      "summary": "'(주)일룸'의 대리점법 위반행위 제재- 대리점에 사다리차 비용을 일방적으로 전가하는 행위에 대해 시정명령 부과 -공정거래위원회(위원장 주병기, 이하 '공정위')는 생활용 가구 제조·판매 업체 (주)일룸(이하 '일룸')이 상품 배송 시 사용하는 사다리차 비용을 합리적인 이유 없이…",
+      "organization": "공정거래위원회",
+      "publishedAt": "2026-12-20T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794582",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
+    {
+      "id": "korea-ce5ad4199134",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "2026년 공동주택 우수관리단지 선정",
+      "summary": "2026년 공동주택 우수관리단지 선정 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "organization": "국토교통부",
+      "publishedAt": "2026-12-20T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794581",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
+    {
+      "id": "korea-84ecf357d013",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "소화물배송대행서비스사업자 인증제 시행 5년, 안전과 상생의 문화 확산",
+      "summary": "소화물배송대행서비스사업자 인증제 시행 5년, 안전과 상생의 문화 확산 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "organization": "국토교통부",
+      "publishedAt": "2026-12-20T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794580",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
+    {
+      "id": "korea-d57c0ea54deb",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "양양공항, 3년 7개월 만에국제선 정기편 하늘길 다시 열린다",
+      "summary": "양양공항, 3년 7개월 만에국제선 정기편 하늘길 다시 열린다 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "organization": "국토교통부",
+      "publishedAt": "2026-12-20T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794579",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
+    {
+      "id": "korea-29bf84cca692",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "인천 제물포역에 주택 3,497호 첫 삽, 도심 공공주택 복합사업 본격화",
+      "summary": "인천 제물포역에 주택 3,497호 첫 삽, 도심 공공주택 복합사업 본격화 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "organization": "국토교통부",
+      "publishedAt": "2026-12-20T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794578",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
+    {
+      "id": "korea-7c03726ae321",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "육상폐기물 해양배출 금지 10년, 되살아나는 바다",
+      "summary": "육상폐기물 해양배출 금지 10년, 되살아나는 바다 - 해저퇴적물 내 유해 유기오염물질 농도 최대 89% 감소 - 해양수산부의 폐기물 해양배출 규제 및 배출해역 관리 정책 효과 확인 해양수산부(장관 황종우)는 한국해양과학기술원(원장 이희승)의 폐기물 배출 해역에 대한 장기 연구 결과,…",
+      "organization": "해양수산부",
+      "publishedAt": "2026-12-20T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794577",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
+    {
+      "id": "korea-88ddb6a74105",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "해수부, 부산시·금융기관 등과 1,000억 원 규모의 '해양수도권 육성 지원 펀드' 공식 출범",
+      "summary": "금융기관 등과 1,000억 원 규모의 '해양수도권 육성 지원 펀드' 공식 출범 - 해진공·캠코·부산시·BNK와 공동 출자로 내년 초부터 선박금융·지역 스타트업 등 본격 투자 해양수산부(장관 황종우)는 12월 21일(월) 14시 부산 롯데 시그니엘에서 부산광역시(시장 전재수),…",
+      "organization": "해양수산부",
+      "publishedAt": "2026-12-20T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794576",
+      "dataOrigin": "live",
+      "category": "소상공인·중기부"
+    },
+    {
+      "id": "korea-e88a70d38cb8",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
+      "summary": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
+      "organization": "국가보훈부",
+      "publishedAt": "2026-12-20T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794575",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
     {
       "id": "president-f0c369436562",
       "sourceId": "president",
@@ -397,175 +566,6 @@
       "organization": "방송미디어통신위원회",
       "publishedAt": "2026-12-18T00:00:00+09:00",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794544",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-d9d8f4a453de",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "「모두의 AI」, 국민적 관심과 참여 속에 첫걸음",
-      "summary": "- 출시 후 3일간 일일 평균 이용자 203.3만명, 활성 이용자 63.1만 명,누적 앱 내려받기 수 120.1만 건 기록 -- 국민체험단 활용 사례 2,500여 건 접수, 오류·이용 불편 개선에 속도 -",
-      "organization": "과학기술정보통신부",
-      "publishedAt": "2026-12-18T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794540",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-c9d0cd6cb474",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "「함안 아라가야」, 여섯 번째 고도(古都)로 지정된다",
-      "summary": "국가유산청(청장 허민)은 12월 18일 개최된 고도보존육성중앙심의위원회(이하 '고도중심위')에서 '함안 아라가야'를 신규 고도로 지정하는 안건을 의결하였다. 이에 따라 함안은 경주·부여·공주·익산·고령에 이어 우리나라의 여섯 번째 고도가 된다.",
-      "organization": "국가유산청",
-      "publishedAt": "2026-12-18T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794541",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-824b072741d7",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "법무부, 주한 아세안 대사단과 인적교류 협력 강화",
-      "summary": "법무부, 주한 아세안 대사단과 인적교류 협력 강화- 2027년 상반기 정례협의체 구축 MOU 체결, 대사 포럼 추진 등 논의 - 법무부(장관 이용철)는 12월 17일(목) 서울 용산구 국립중앙박물관에서 차용호 출입국·외국인정책본부장 주재로 주한 아세안 대사단(ASEAN…",
-      "organization": "법무부",
-      "publishedAt": "2026-12-18T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794538",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-793d0796f5a3",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "(참고자료)철강산업 위기 확산 방지를 위해 인천 제물포구를 '산업위기 선제대응지역'으로 신규 지정",
-      "summary": "철강산업 위기 확산 방지를 위해 인천 제물포구를 '산업위기 선제대응지역'으로 신규 지정 산업통상부(장관 김정관)는 산업위기대응 심의위원회(위원장: 산업통상부 장관)를 개최(서면)하고, 인천 제물포구를 2026년 12월 18일부터 2028년 12월 17일까지 2년간…",
-      "organization": "산업통상부",
-      "publishedAt": "2026-12-18T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794543",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-2595ff5e820b",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "(참고) 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제15차 실무협의체 개최",
-      "summary": "고용노동부(장관 김영훈)는 12.18.(금) 이해당사자인 노 사와 관계부처가 모두 참여하는 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제15차 실무협의체(실장급)*를 개최했다고 밝혔다.* 실무협의체 참석자 (노동계) 한국노총 정책본부장, 민주노총 정책실장 (경영계) 경총 이사,…",
-      "organization": "고용노동부",
-      "publishedAt": "2026-12-18T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794537",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-425782e05a38",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "참고 위례과천선·CTX 민자철도사업 추진 본격화",
-      "summary": "CTX 민자철도사업 추진 본격화 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
-      "organization": "국토교통부",
-      "publishedAt": "2026-12-18T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794535",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-833fa2159c23",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "(참고자료)한일 간 자원안보·공급망 강화 협력 본격화",
-      "summary": "공급망 강화 협력 본격화- 김정관 장관, 日 경제산업성 대신과 올해 세 번째 한일 산업통상 장관회의- 산업통상부 - 日 경제산업성 간 「LNG 수급 MoC(협력각서)」 체결 산업통상부(이하 산업부) 김정관 장관은 12.",
-      "organization": "산업통상부",
-      "publishedAt": "2026-12-18T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794536",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-c0d2a87a8461",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "\"청년의 목소리, 정책으로 잇는다\" 제4차 청년 장애인정책 포럼 개최",
-      "summary": "\"청년의 목소리, 정책으로 잇는다\" 제4차 청년 장애인정책 포럼 개최- 제4차 청년장애인 포럼 '이음' 개최, 청년들이 직접 발굴한 정책제안 전달 -- 장애인인권헌장 낭독, JTBC 아는형님 촬영 등 다양한 활동 공유 -【관련 국정과제】 79.",
-      "organization": "보건복지부",
-      "publishedAt": "2026-12-18T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794533",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-e85387d08e4b",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "난민정책, 현장의 목소리를 듣다.",
-      "summary": "난민정책, 현장의 목소리를 듣다.- 법무부,「난민협약」가입 34년 만에 「난민참여자문단」 첫 출범 - 법무부(장관 이용철)는 2026. 12. 18.(금) 정부과천청사에서 난민 배경의 이민자 17명으로 구성된 제1기「난민참여자문단」 위촉식을 개최하고 공식 출범을 알렸다.",
-      "organization": "법무부",
-      "publishedAt": "2026-12-18T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794531",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-fa7a75c482c7",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "장관동정 홍지선 장관, 청년과 함께 '다시 찾고 싶은 휴게소' 만든다",
-      "summary": "장관동정 홍지선 장관, 청년과 함께 '다시 찾고 싶은 휴게소' 만든다 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
-      "organization": "국토교통부",
-      "publishedAt": "2026-12-18T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794530",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-3a76b6d0c327",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "건설근로자공제회, 2026년 2학기 건설노동자 대학생 장학금 수여식 개최",
-      "summary": "- 건설노동자 본인 및 자녀 장학생 90여 명 참석- 장학금 직접 지급 전환 후 첫 수여식에 전국 장학생들의 미래를 향한 포부 공유건설근로자공제회(이사장 장건)는 12월 18일「2026년 건설노동자 대학생 장학금 수여식」을 개최했다.",
-      "organization": "고용노동부",
-      "publishedAt": "2026-12-18T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794527",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-9511e9117f16",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "한국잡월드·대한적십자사, 혈액 관리 분야 직업 체험실 개관식 개최",
-      "summary": "- 대한적십자사와 함께 가상현실(VR) 콘텐츠 및 장비 등 체험 환경 개선- 헌혈부터 혈액 검사, 공급까지 혈액 관리 분야 직무 체험종합직업체험관 한국잡월드(이사장 박효진)는 대한적십자사 혈액관리본부(본부장 권소영)와 함께 청소년 직업 체험실 '혈액관리본부'를 새로 단장하고 18일…",
-      "organization": "고용노동부",
-      "publishedAt": "2026-12-18T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794526",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-45d8b764a65d",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "해경청, 해양사고 대응 혁신 나선다... 인공지능 기반 해상 긴급신고 시스템 핵심 기능 구현",
-      "summary": "보고서 초안 작성까지...1차연도 연구성과 공개- -'28년까지 기술 고도화 거쳐 '29년 전국 해경 상황실 적용 목표- 해양경찰청(청장 하만식)은 해양사고 발생 시 인공지능(AI)을 활용해 해상 긴급신고 내용을 실시간으로 분석하고, 사고정보 파악부터 상황판단·대응까지 지원하는…",
-      "organization": "해양경찰청",
-      "publishedAt": "2026-12-18T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794522",
       "dataOrigin": "live",
       "category": "정부정책"
     },
