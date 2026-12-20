@@ -10,6 +10,8 @@ export const siteConfig = {
   description:
     "숨은 환급금·지원금 [?][?][?]만 원! 내 자격에 딱 맞는 정부 지원금을 회원가입 없이 30초 만에 확인하고, 새 공고가 뜨면 웹 푸시로 받아보세요. 실제 금액은 공고와 자격에 따라 다릅니다.",
   url: process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://fund.bizaito.com",
+  /** 2026-12-20 대표님 지시(`[#132980]`·`[#132995]`) — 푸터 최하단 `[편지] support@도메인` 한 줄. */
+  supportEmail: "support@fund.bizaito.com",
   company: {
     name: "비자이토(BIZAITO)",
     ceo: "유광호",
@@ -23,4 +25,4 @@ export const siteConfig = {
   effectiveDate: "2026-12-05",
 } as const;
 
-export const legalFooter = `${siteConfig.company.name} · 대표 ${siteConfig.company.ceo} · 사업자등록번호 ${siteConfig.company.businessNumber} · 통신판매업 ${siteConfig.company.mailOrderNumber} · ${siteConfig.company.email}`;
+export const legalFooter = `${siteConfig.company.name} · 대표 ${siteConfig.company.ceo} · 사업자등록번호 ${siteConfig.company.businessNumber} · 통신판매업 ${siteConfig.company.mailOrderNumber}`;
