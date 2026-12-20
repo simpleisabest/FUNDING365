@@ -86,6 +86,33 @@ describe("글로벌 매칭 엔진", () => {
     expect(taxDe.map((hit) => hit.program.id)).toEqual(["de-tax-return"]);
   });
 
+  it("6개국 추천 칩이 모두 관련 제도를 첫 카드로 보여 준다", () => {
+    const cases: [string, string, string][] = [
+      ["KR", "월급쟁이인데 돌려받을 세금·장려금 있나요?", "kr-eitc"],
+      ["KR", "65세 이상 부모님 기초연금 받을 수 있나요?", "kr-basic-pension"],
+      ["KR", "소상공인 25만 원 바우처 아직 신청되나요?", "kr-business-voucher"],
+      ["US", "Do I qualify for the Earned Income Tax Credit?", "us-eitc"],
+      ["US", "How much Child Tax Credit can I get for 2026?", "us-ctc"],
+      ["US", "What is the maximum SSI payment in 2026?", "us-ssi"],
+      ["JP", "児童手当はいくらもらえますか？", "jp-child-allowance"],
+      ["JP", "高校の授業料は無償化された？", "jp-high-school-support"],
+      ["JP", "年金生活者支援給付金の条件は？", "jp-pension-support"],
+      ["DE", "Wie viel Kindergeld bekomme ich 2026?", "de-kindergeld"],
+      ["DE", "Habe ich Anspruch auf Wohngeld?", "de-wohngeld"],
+      ["DE", "Was steht mir beim Bürgergeld zu?", "de-buergergeld"],
+      ["GB", "How much Child Benefit will I get?", "gb-child-benefit"],
+      ["GB", "Am I eligible for Pension Credit?", "gb-pension-credit"],
+      ["GB", "Can I get 30 hours free childcare?", "gb-free-childcare"],
+      ["AU", "How much Age Pension can I get?", "au-age-pension"],
+      ["AU", "What is the JobSeeker rate in 2026?", "au-jobseeker"],
+      ["AU", "Is my family eligible for Child Care Subsidy?", "au-child-care-subsidy"],
+    ];
+    for (const [country, q, expected] of cases) {
+      const hits = findGlobalPrograms({ country, q });
+      expect(hits[0]?.program.id, `${country} · ${q} → ${hits.map((h) => h.program.id).join(",")}`).toBe(expected);
+    }
+  });
+
   it("검색 결과가 없으면 빈 배열을 돌려준다", () => {
     expect(findGlobalPrograms({ country: "AU", q: "zzzzqqqq-xkcd" })).toEqual([]);
   });
