@@ -1,0 +1,1715 @@
+{
+  "version": "1.0.0",
+  "asOf": "2026-12-20",
+  "updatedAt": "2026-12-20T13:00:00+09:00",
+  "title": "글로벌 내 돈 찾기 — 6개국 공식 지원금·환급·세액공제 안내 데이터",
+  "intro": "한국·미국·일본·독일·영국·호주의 정부 공식 포털에서 확인한 지원금, 환급, 세액공제, 복지 급여를 한곳에 정리했습니다. 모두 공식 원문으로 바로 이동하는 링크이며, 대리 신청이나 수령 보장은 하지 않습니다.",
+  "disclaimer": "이 데이터는 각국 정부·공공기관의 공개 안내를 2026-12-20 기준으로 요약한 참고 자료입니다. 금액·요건·기간은 법령과 예산에 따라 바뀔 수 있으니 신청 전 반드시 공식 원문을 확인하세요. 신용 심사 기반 대출·보증 상품은 다루지 않습니다. 최종 자격과 지급 여부는 해당 기관이 결정합니다.",
+  "principles": [
+    "공식 정부·공공기관 URL(.go.kr, .gov, .go.jp, .de, .gov.uk, .gov.au 등)만 사용",
+    "대리 신청 없음 — 공식 요약과 신청 직행 링크만 제공",
+    "허위·과장 수령액 없음 — 최대치·예시임을 명시하고 자격 조건과 기준일을 함께 표기",
+    "신용 심사 기반 대출·보증 제외 — 무상 지원금·환급·세액공제·복지 급여만 수록",
+    "기준일(asOf)과 확인일(verifiedAt)을 모든 항목에 기록"
+  ],
+  "categories": [
+    { "id": "tax", "label": "세금 환급·세액공제", "emoji": "🧾" },
+    { "id": "family", "label": "가족·육아·교육", "emoji": "👨‍👩‍👧" },
+    { "id": "senior", "label": "노후·돌봄", "emoji": "🧓" },
+    { "id": "housing", "label": "주거·에너지", "emoji": "🏠" },
+    { "id": "income", "label": "생활·소득 지원", "emoji": "💼" },
+    { "id": "work", "label": "일자리·직업훈련", "emoji": "🎓" },
+    { "id": "business", "label": "소상공인·사업", "emoji": "🏪" }
+  ],
+  "audiences": [
+    { "id": "worker", "label": "월급 받는 직장인" },
+    { "id": "low-income", "label": "소득이 적은 가구" },
+    { "id": "parent", "label": "자녀를 키우는 부모" },
+    { "id": "single-parent", "label": "한부모 가구" },
+    { "id": "senior", "label": "노인·연금 수급자" },
+    { "id": "student", "label": "학생·학부모" },
+    { "id": "renter", "label": "월세·임대 거주자" },
+    { "id": "unemployed", "label": "구직자·실직자" },
+    { "id": "small-business", "label": "소상공인·자영업자" },
+    { "id": "disabled", "label": "장애인·돌봄 필요 가구" },
+    { "id": "carer", "label": "가족을 돌보는 사람" },
+    { "id": "homeowner", "label": "자가 주택 소유자" }
+  ],
+  "countries": [
+    {
+      "code": "KR",
+      "slug": "kr",
+      "flag": "🇰🇷",
+      "nameKo": "대한민국",
+      "nameEn": "South Korea",
+      "nameLocal": "대한민국",
+      "language": "ko",
+      "currency": "KRW",
+      "officialDomainSuffixes": [".go.kr", ".or.kr", ".kr"],
+      "portals": [
+        { "name": "보조금24", "url": "https://www.gov.kr/portal/rcvfvrSvc/main", "desc": "정부가 나에게 맞는 혜택을 찾아주는 정부24 서비스" },
+        { "name": "기업마당", "url": "https://www.bizinfo.go.kr", "desc": "중소벤처기업부 지원사업 공고 포털" },
+        { "name": "복지로", "url": "https://www.bokjiro.go.kr", "desc": "보건복지부 온라인 복지 민원 포털" },
+        { "name": "국세청 홈택스", "url": "https://www.hometax.go.kr", "desc": "장려금·연말정산·경정청구 신청" },
+        { "name": "고용24", "url": "https://www.work24.go.kr", "desc": "고용노동부 취업·훈련·실업급여 포털" }
+      ],
+      "chips": [
+        "월급쟁이인데 돌려받을 세금·장려금 있나요?",
+        "65세 이상 부모님 기초연금 받을 수 있나요?",
+        "소상공인 25만 원 바우처 아직 신청되나요?"
+      ],
+      "note": "대한민국은 중앙부처(.go.kr)와 지자체·공공기관 포털을 함께 씁니다. 소상공인시장진흥공단(semas.or.kr)과 소상공인24(sbiz24.kr)는 공단이 운영하는 공식 신청 사이트입니다.",
+      "programs": [
+        {
+          "id": "kr-eitc",
+          "title": "근로장려금·자녀장려금",
+          "titleLocal": "근로장려금·자녀장려금",
+          "org": "국세청",
+          "category": "tax",
+          "audience": ["worker", "low-income", "parent", "small-business"],
+          "benefitShort": "근로장려금 최대 330만 원 · 자녀장려금 자녀 1명당 최대 100만 원",
+          "benefitDetail": "근로장려금은 가구 유형별 최대 단독 165만 원, 홑벌이 285만 원, 맞벌이 330만 원까지 지급됩니다. 자녀장려금은 18세 미만 부양자녀 1명당 최소 50만 원에서 최대 100만 원입니다. (2025년 귀속·2026년 신청 기준, 국세청)",
+          "summary": "일은 하지만 소득이 적은 가구에 현금을 지급하는 국세청 환급형 장려금입니다. 신청하지 않으면 받을 수 없으니 대상이면 꼭 신청하세요.",
+          "eligibility": [
+            "2025년에 근로·사업·종교인 소득이 있는 거주자(배우자 포함)",
+            "2025년 부부합산 총소득: 단독 2,200만 원 / 홑벌이 3,200만 원 / 맞벌이 4,400만 원 미만 (자녀장려금은 7,000만 원 미만)",
+            "2025.6.1. 기준 가구원 전체 재산 합계 2억 4천만 원 미만(1억 7천만 원 이상은 산정액의 50%만 지급)",
+            "전문직 사업자, 월 평균 근로소득 500만 원 이상 상용근로자 등은 제외"
+          ],
+          "howToApply": [
+            "국세청 안내문을 받은 경우 국민비서·모바일 안내문·ARS·홈택스에서 신청",
+            "정기 신청 기간: 매년 5월 1일~6월 1일(2026년 기준). 기한 후 신청은 12월 1일까지 가능하나 5% 감액",
+            "근로소득만 있는 가구는 3월·9월 반기 신청도 가능"
+          ],
+          "applyPeriod": "2026년 정기 신청 5.1~6.1 종료 · 다음 정기 신청은 2027년 5월 예정",
+          "status": "seasonal",
+          "statusNote": "2026년 신청 기간은 끝났습니다. 2027년 신청 일정은 국세청 공지를 확인하세요.",
+          "officialUrl": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7783&mi=2449",
+          "applyUrl": "https://www.hometax.go.kr",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["근로장려금", "자녀장려금", "장려금", "연말정산", "환급", "세금 환급", "EITC", "tax refund", "Korea", "한국", "국세청"]
+        },
+        {
+          "id": "kr-basic-pension",
+          "title": "기초연금",
+          "titleLocal": "기초연금",
+          "org": "보건복지부·국민연금공단",
+          "category": "senior",
+          "audience": ["senior", "low-income"],
+          "benefitShort": "2026년 단독 최대 월 349,700원 · 부부 최대 월 559,520원",
+          "benefitDetail": "2026년 기준연금액은 단독 최대 월 349,700원, 부부 합산 최대 월 559,520원입니다. 소득인정액이 낮을수록 기준연금액에 가깝게 받고, 국민연금 가입 기간 등에 따라 금액이 달라집니다.",
+          "summary": "만 65세 이상 어르신 중 소득인정액이 기준선 이하인 분에게 매달 기초연금을 드립니다. 2026년 선정기준액은 단독 월 247만 원, 부부 월 395만 2,000원입니다.",
+          "eligibility": [
+            "만 65세 이상 (2026년에 65세가 되는 1961년생부터 신청 가능)",
+            "2026년 월 소득인정액: 단독가구 247만 원 이하 · 부부가구 395만 2,000원 이하",
+            "대한민국 국적 또는 국내 거주 요건 등 공고 확인"
+          ],
+          "howToApply": [
+            "생일이 속한 달의 한 달 전부터 주소지 읍·면·동 주민센터 또는 복지로 온라인 신청",
+            "신분증, 신청서, 소득·재산 신고서 등 제출",
+            "국민연금공단과 보건복지부가 소득·재산 조사 후 결정"
+          ],
+          "applyPeriod": "상시 신청 (생일 전 한 달부터)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.mohw.go.kr/board.es?act=view&bid=0027&list_no=1488478&mid=a10503000000",
+          "applyUrl": "https://www.bokjiro.go.kr",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["기초연금", "노령연금", "어르신", "65세", "연금", "basic pension", "Korea", "한국", "복지"]
+        },
+        {
+          "id": "kr-business-voucher",
+          "title": "소상공인 경영안정 바우처",
+          "titleLocal": "소상공인 경영안정 바우처",
+          "org": "중소벤처기업부·소상공인시장진흥공단",
+          "category": "business",
+          "audience": ["small-business"],
+          "benefitShort": "사업체당 25만 원 바우처 (공과금·4대 보험료·연료비)",
+          "benefitDetail": "영세 소상공인 1개사당 25만 원 한도의 바우처를 지급합니다. 전기·가스·수도요금, 4대 보험료(국민연금·건강보험·고용보험·산재보험), 차량 연료비, 전통시장 화재공제료에 쓸 수 있습니다.",
+          "summary": "고정비 부담이 큰 영세 소상공인에게 25만 원 바우처를 주는 2026년 사업입니다. 2026년 12월 31일 18시까지 신청하며 예산 소진 시 조기 마감될 수 있습니다.",
+          "eligibility": [
+            "2025년 12월 31일 이전 개업 (사업자등록증상 개업일 기준)",
+            "2025년 연 매출액 0원 초과 ~ 1억 400만 원 미만",
+            "신청일 기준 휴·폐업이 아닌 영업 중인 소상공인",
+            "소상공인 정책자금 융자제외 업종(유흥업·도박·가상자산 매매 등)이 아닌 모든 업종",
+            "1인이 여러 사업체 대표인 경우 1곳만 신청 가능"
+          ],
+          "howToApply": [
+            "소상공인24(sbiz24.kr) 또는 소상공인경영안정바우처.kr 온라인 신청",
+            "본인인증 후 사업자등록번호 입력, 지급받을 카드사(9개사) 선택",
+            "별도 서류 없이 국세청 과세정보로 매출액 검증 → 선정 알림톡 → 카드 자동 등록"
+          ],
+          "applyPeriod": "2026.2.9 ~ 2026.12.31 18시 (예산 소진 시 조기 마감) · 바우처 사용기한 2027.2.26",
+          "status": "open",
+          "statusNote": "12월 31일 18시 마감 — 남은 기간이 짧습니다.",
+          "officialUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?cat=&condition=&condition1=&cpage=&hashCode=10&keyword=&orderGb=&pblancId=PBLN_000000000128398&preKeywords=&rows=15",
+          "applyUrl": "https://voucher.sbiz24.kr/",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["소상공인", "바우처", "25만원", "경영안정", "자영업", "공과금", "small business", "voucher", "Korea", "한국"]
+        },
+        {
+          "id": "kr-naeil-card",
+          "title": "국민내일배움카드",
+          "titleLocal": "국민내일배움카드",
+          "org": "고용노동부",
+          "category": "work",
+          "audience": ["worker", "unemployed", "student", "small-business"],
+          "benefitShort": "5년간 300만 원 + 최대 200만 원 추가 (총 500만 원) 훈련비",
+          "benefitDetail": "1인당 5년간 300만 원의 훈련비를 지원하고, 기간제·파견·단시간 근로자, 저소득층, 장애인 등은 200만 원을 추가해 최대 500만 원까지 받을 수 있습니다. 본인이 내는 비율은 과정에 따라 0~55%입니다.",
+          "summary": "직업능력개발 훈련을 받고 싶은 국민 누구나 발급받는 훈련비 카드입니다. 고용24에서 과정을 고르고 카드로 결제하면 정부가 나머지를 부담합니다.",
+          "eligibility": [
+            "직업능력개발훈련이 필요한 국민 누구나(상시 신청)",
+            "공무원, 사립학교 교직원, 75세 이상, 대규모 기업의 월 임금 300만 원 이상 45세 미만 근로자 등은 제외",
+            "카드 유효기간은 발급일부터 5년, 잔액은 기간이 지나면 소멸"
+          ],
+          "howToApply": [
+            "고용24 온라인 또는 가까운 고용센터 방문 신청",
+            "고용24에서 훈련과정 검색·수강 신청, 카드로 훈련비 결제",
+            "140시간 이상 장기 과정은 진단·상담 후 수강 신청"
+          ],
+          "applyPeriod": "상시 신청",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.work24.go.kr/hr/h/a/1100/selectIssuGudn.do",
+          "applyUrl": "https://www.work24.go.kr/hr/h/a/1100/selectIssuGudn.do",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["내일배움카드", "국민내일배움카드", "직업훈련", "훈련비", "교육", "취업", "training", "reskilling", "Korea", "한국"]
+        },
+        {
+          "id": "kr-unemployment-benefit",
+          "title": "구직급여(실업급여)",
+          "titleLocal": "구직급여(실업급여)",
+          "org": "고용노동부·근로복지공단",
+          "category": "income",
+          "audience": ["worker", "unemployed"],
+          "benefitShort": "1일 최대 68,100원 · 최소 66,048원 (2026년 이직자, 8시간 기준)",
+          "benefitDetail": "퇴직 전 3개월 평균임금의 60%를 지급하되 1일 상한 68,100원, 하한 66,048원을 적용합니다(2026년 1월 1일 이후 이직자·1일 8시간 기준). 수급 기간은 나이와 고용보험 가입 기간에 따라 120~270일입니다.",
+          "summary": "비자발적으로 일자리를 잃었을 때 재취업 활동을 하는 동안 나오는 고용보험 급여입니다. 퇴직 후 바로 수급자격 신청을 해야 합니다.",
+          "eligibility": [
+            "이직일 전 18개월 중 고용보험 피보험 단위기간이 180일 이상",
+            "계약 만료·권고사직 등 비자발적 이직(중대한 귀책사유 있는 자발적 이직 제외)",
+            "근로 의사와 능력이 있고 적극적인 재취업 활동 가능",
+            "수급자격 신청 후 실업 인정(재취업 활동)을 받아야 지급"
+          ],
+          "howToApply": [
+            "퇴직 후 고용24 온라인 또는 거주지 고용센터에서 수급자격 신청",
+            "온라인 교육 이수 후 실업 인정 신청(보통 1~2주 간격)",
+            "고용24 또는 고용센터에서 취업 활동 내역 제출"
+          ],
+          "applyPeriod": "퇴직 후 수급자격 신청 가능 (이직일 다음 날부터 12개월 이내)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.work24.go.kr/cm/main.do",
+          "applyUrl": "https://www.work24.go.kr/cm/main.do",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["실업급여", "구직급여", "퇴직", "해고", "고용보험", "unemployment benefit", "jobseeker", "Korea", "한국"]
+        },
+        {
+          "id": "kr-rent-tax-credit",
+          "title": "월세 세액공제",
+          "titleLocal": "월세액 세액공제",
+          "org": "국세청",
+          "category": "tax",
+          "audience": ["worker", "renter", "low-income"],
+          "benefitShort": "월세의 15~17% 세액공제 · 연 최대 170만 원",
+          "benefitDetail": "총급여 5,500만 원 이하(종합소득금액 4,500만 원 이하)는 월세액의 17%, 총급여 5,500만 원 초과~8,000만 원 이하는 15%를 세금에서 빼 줍니다. 공제 대상 월세액은 연 1,000만 원(세대주·배우자 합산)까지입니다.",
+          "summary": "무주택 세대가 월세를 내고 있으면 연말정산 때 세금을 돌려받는 공제입니다. 전입신고를 하지 않았거나 12월 31일 현재 유주택이면 받을 수 없습니다.",
+          "eligibility": [
+            "총급여 8,000만 원(종합소득금액 7,000만 원) 이하 근로자",
+            "2026.12.31. 기준 무주택 세대주(요건을 갖춘 세대원·배우자 일부 가능)",
+            "국민주택규모 또는 기준시가 4억 원 이하 주택(주거용 오피스텔·고시원 포함)",
+            "임대차계약서 주소지로 전입신고를 해 주민등록 주소지와 일치할 것",
+            "본인 또는 기본공제 대상자 명의로 계약하고 본인이 월세를 지급"
+          ],
+          "howToApply": [
+            "연말정산 때 회사에 주민등록표등본, 임대차계약서 사본, 월세 지급 증빙 제출",
+            "또는 종합소득세 신고 시 신청 (2026년 귀속분은 2027년 초 연말정산)",
+            "현금영수증 소득공제와는 중복 불가하므로 유리한 쪽을 선택"
+          ],
+          "applyPeriod": "2026년 귀속분 연말정산 2027년 1~2월 (종합소득세 신고는 5월)",
+          "status": "seasonal",
+          "statusNote": "",
+          "officialUrl": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239025&mi=2304",
+          "applyUrl": "https://www.hometax.go.kr",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["월세", "세액공제", "월세 세액공제", "연말정산", "환급", "무주택", "rent credit", "tax", "Korea", "한국"]
+        },
+        {
+          "id": "kr-housing-benefit",
+          "title": "주거급여 (임차급여·수선유지급여)",
+          "titleLocal": "주거급여",
+          "org": "국토교통부·보건복지부",
+          "category": "housing",
+          "audience": ["low-income", "renter"],
+          "benefitShort": "임차급여 월 최대 36.9만 원(서울 1인) 외 지역별 차등",
+          "benefitDetail": "임차가구에는 기준임대료를 상한으로 월 임차급여를 지급합니다. 2026년 기준임대료는 1급지(서울) 1인 36.9만 원, 2급지(경기·인천) 1인 30.0만 원, 3급지 24.7만 원, 4급지 21.2만 원입니다(가구원 수에 따라 상승). 자가 가구는 수선유지급여를 받을 수 있습니다.",
+          "summary": "기준중위소득 48% 이하 저소득 가구에 월세 같은 주거비를 지원합니다. 실제 내는 임차료와 기준임대료 중 적은 금액을 상한으로 소득 수준에 따라 차등 지급합니다.",
+          "eligibility": [
+            "2026년 소득인정액이 기준중위소득 48% 이하 (1인 1,230,834원 · 4인 3,117,474원)",
+            "타인 주택 등에 임대차계약을 맺고 실제 임차료를 지불하는 임차가구",
+            "신청일 기준 실제 거주 및 임대차 계약 관계 확인 가능",
+            "직계혈족과의 임대차 계약은 인정되지 않음"
+          ],
+          "howToApply": [
+            "주민등록상 주소지 읍·면·동 행정복지센터 방문 또는 복지로 온라인 신청",
+            "신청서, 임대차계약서 사본, 소득·재산 신고서, 금융정보 제공 동의서 제출",
+            "지자체·LH 주택조사 후 보장 결정"
+          ],
+          "applyPeriod": "상시 신청",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.mohw.go.kr/menu.es?mid=a10708010300",
+          "applyUrl": "https://www.bokjiro.go.kr",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["주거급여", "월세 지원", "임차급여", "복지", "기초생활", "housing benefit", "rent", "Korea", "한국"]
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "slug": "us",
+      "flag": "🇺🇸",
+      "nameKo": "미국",
+      "nameEn": "United States",
+      "nameLocal": "United States",
+      "language": "en",
+      "currency": "USD",
+      "officialDomainSuffixes": [".gov"],
+      "portals": [
+        { "name": "USA.gov Benefits", "url": "https://www.usa.gov/benefits", "desc": "연방·주 정부 혜택 공식 안내" },
+        { "name": "IRS", "url": "https://www.irs.gov", "desc": "세액공제·환급·무료 신고" },
+        { "name": "SSA", "url": "https://www.ssa.gov", "desc": "SSI·사회보장·장애 급여" },
+        { "name": "USDA Food and Nutrition Administration (SNAP)", "url": "https://www.fna.usda.gov", "desc": "SNAP 푸드 지원" },
+        { "name": "HealthCare.gov", "url": "https://www.healthcare.gov", "desc": "건강보험·프리미엄 세액공제" },
+        { "name": "StudentAid.gov", "url": "https://studentaid.gov", "desc": "FAFSA·펠 그랜트" }
+      ],
+      "chips": [
+        "Do I qualify for the Earned Income Tax Credit?",
+        "How much Child Tax Credit can I get for 2026?",
+        "What is the maximum SSI payment in 2026?"
+      ],
+      "note": "미국은 연방정부(.gov)와 주 정부가 각각 운영합니다. 이 표에는 연방 혜택만 담았고, SNAP·LIHEAP 등은 실제 신청을 주(州) 또는 카운티 복지기관에서 받습니다.",
+      "programs": [
+        {
+          "id": "us-eitc",
+          "title": "근로소득세액공제 (EITC) / Earned Income Tax Credit",
+          "titleLocal": "Earned Income Tax Credit (EITC)",
+          "org": "Internal Revenue Service (IRS)",
+          "category": "tax",
+          "audience": ["worker", "low-income", "parent"],
+          "benefitShort": "2026년 최대 $8,231 (자녀 3명 이상) · 자녀 없음 $664",
+          "benefitDetail": "2026년 세법연도 기준 최대 크레딧: 자녀 없음 $664, 1명 $4,427, 2명 $7,316, 3명 이상 $8,231. 환급형 크레딧이라 세금이 0원이어도 신고하면 차액을 돌려받습니다. (2025년 신고분: $649 / $4,328 / $7,152 / $8,046)",
+          "summary": "일하고 소득이 적은 사람에게 신고하면 현금으로 환급해 주는 연방 세액공제입니다. 세금을 낼 만큼 벌지 않았어도 세금 신고를 해야 받을 수 있습니다.",
+          "eligibility": [
+            "2026년 근로소득이 있고 미국 시민·거주 외국인 등 자격 요건 충족",
+            "조정총소득(AGI) 상한(2026년): 자녀 없음 $19,540(부부공동 $26,820) / 1명 $51,593($58,863) / 2명 $58,629($65,899) / 3명 이상 $62,974($70,244)",
+            "투자소득 $12,200 이하",
+            "자녀가 없으면 25세 이상 65세 미만 등 추가 요건",
+            "유효한 사회보장번호(SSN) 보유 및 미국에 반년 초과 거주"
+          ],
+          "howToApply": [
+            "세금 신고서(Form 1040)와 Schedule EIC를 작성해 IRS에 제출 (전자신고 권장)",
+            "IRS Free File(AGI $89,000 이하) 또는 무료 세무 도움 프로그램(VITA·TCE) 이용 가능",
+            "환급은 신고 후 보통 2~3주, EITC·ACTC 포함 신고는 법적으로 2월 중순 이전 지급 불가"
+          ],
+          "applyPeriod": "매년 세금 신고 기간 (2026년 소득분은 2027년 1월~4월 15일 신고)",
+          "status": "seasonal",
+          "statusNote": "",
+          "officialUrl": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables",
+          "applyUrl": "https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["EITC", "Earned Income Tax Credit", "working tax credit", "tax refund", "IRS", "세금 환급", "근로장려세액공제", "USA", "미국"]
+        },
+        {
+          "id": "us-ctc",
+          "title": "자녀세액공제 (Child Tax Credit) / Child Tax Credit",
+          "titleLocal": "Child Tax Credit (CTC) & Additional Child Tax Credit (ACTC)",
+          "org": "Internal Revenue Service (IRS)",
+          "category": "family",
+          "audience": ["parent", "worker", "low-income"],
+          "benefitShort": "자녀 1명당 최대 $2,200 · 환급 가능액 최대 $1,700",
+          "benefitDetail": "2026년 귀속 자녀세액공제(CTC)는 적격 자녀 1명당 최대 $2,200이고, 세금이 적으면 환급으로 받는 추가 자녀세액공제(ACTC)는 자녀 1명당 최대 $1,700입니다.",
+          "summary": "17세 미만 자녀를 부양하는 가구의 연방 세금을 줄여 주고, 세금이 적으면 일부를 환급해 주는 제도입니다.",
+          "eligibility": [
+            "2026년 말 기준 17세 미만 적격 자녀를 부양하고 신고서에 피부양자로 올림",
+            "자녀와 신청인 모두 미국 내 고용 가능한 유효 SSN 보유",
+            "자녀가 반년 초과 함께 거주하고 생활비의 절반 이상을 부담하지 않을 것",
+            "소득 감액 기준: 부부공동 $400,000, 그 외 $200,000 초과 시 단계적 감액",
+            "ACTC를 받으려면 근로소득 최소 $2,500(자녀 3명 이상은 예외 가능)"
+          ],
+          "howToApply": [
+            "Form 1040에 자녀 정보를 적고 Schedule 8812 제출",
+            "온라인 무료 신고(IRS Free File 등) 또는 세무사 이용",
+            "환급형 세액공제를 포함한 신고는 2월 중순부터 환급"
+          ],
+          "applyPeriod": "매년 세금 신고 기간 (2026년 소득분은 2027년 1월~4월 15일)",
+          "status": "seasonal",
+          "statusNote": "",
+          "officialUrl": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit-and-credit-for-other-dependents",
+          "applyUrl": "https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Child Tax Credit", "CTC", "ACTC", "children", "family tax", "자녀 세액공제", "USA", "미국"]
+        },
+        {
+          "id": "us-free-file",
+          "title": "IRS Free File 무료 세금 신고",
+          "titleLocal": "IRS Free File",
+          "org": "Internal Revenue Service (IRS)",
+          "category": "tax",
+          "audience": ["worker", "low-income", "parent"],
+          "benefitShort": "AGI $89,000 이하 무료 세금 신고 · 재능 있는 무료 양식은 소득 무관",
+          "benefitDetail": "2026년 신고 시즌에는 8개 민간 세무 소프트웨어 파트너가 2025년 AGI $89,000 이하 납세자에게 무료 가이드 신고를 제공합니다. 소득과 무관하게 Free File Fillable Forms로 직접 전자 신고도 할 수 있습니다. (Direct File는 2025년 10월 서비스 중단)",
+          "summary": "세금 신고를 무료로 할 수 있는 IRS 공식 프로그램입니다. EITC·자녀세액공제 같은 환급형 공제를 무료로 청구할 수 있습니다.",
+          "eligibility": [
+            "2025년 조정총소득(AGI) $89,000 이하 (파트너별 나이·소득·거주지 요건 추가 가능)",
+            "AGI가 그보다 높으면 Free File Fillable Forms 이용 (소득 제한 없음)",
+            "군인·재향군인은 MilTax 무료 이용 가능",
+            "저소득·장애·60세 이상은 VITA·TCE 무료 세무 도움 이용 가능"
+          ],
+          "howToApply": [
+            "IRS.gov/freefile 에서 조건에 맞는 파트너 선택 후 이동",
+            "온라인으로 신고서 작성·전자 제출",
+            "Free File는 1월 초부터 접수, 정식 신고 시즌은 1월 말 시작"
+          ],
+          "applyPeriod": "매년 1월~4월 15일",
+          "status": "seasonal",
+          "statusNote": "",
+          "officialUrl": "https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free",
+          "applyUrl": "https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Free File", "free tax filing", "tax return", "IRS", "무료 세금 신고", "tax refund", "USA", "미국"]
+        },
+        {
+          "id": "us-snap",
+          "title": "SNAP 식료품 지원 (Supplemental Nutrition Assistance Program)",
+          "titleLocal": "SNAP (Supplemental Nutrition Assistance Program)",
+          "org": "USDA Food and Nutrition Administration (FNA)",
+          "category": "income",
+          "audience": ["low-income", "parent", "worker", "disabled"],
+          "benefitShort": "2027 회계연도 기준 1인 월 최대 $306 · 4인 $1,023",
+          "benefitDetail": "FY2027(2026.10.1~2027.9.30) 최대 월 지급액(48개 주·DC): 1인 $306, 2인 $562, 3인 $808, 4인 $1,023. 총소득 기준은 빈곤선의 130%(1인 월 $1,729, 4인 $3,575)입니다.",
+          "summary": "저소득 가구가 식료품을 살 수 있도록 EBT 카드로 매달 충전해 주는 연방 영양 지원입니다. 신청은 주·카운티 복지기관에서 받습니다.",
+          "eligibility": [
+            "가구 소득·자산 기준 충족: 총소득 빈곤선 130% 이하(48개 주·DC 기준 1인 월 $1,729, 4인 $3,575), 순소득 빈곤선 100% 이하",
+            "자산 한도: 60세 이상 또는 장애인 포함 가구 $4,750, 그 외 $3,000",
+            "미국 시민 또는 적법 체류자 등 이민 자격 요건",
+            "일부 성인은 근로 요건 적용"
+          ],
+          "howToApply": [
+            "거주하는 주(州)의 SNAP 신청 사이트 또는 카운티 복지 사무소에서 신청",
+            "신분증, 소득·주거비 증빙 제출, 전화·대면 인터뷰",
+            "승인되면 EBT 카드로 매달 혜택 충전"
+          ],
+          "applyPeriod": "상시 신청 (주별 접수)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.fna.usda.gov/snap/allotment/cola",
+          "applyUrl": "https://www.fna.usda.gov/snap",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "301→200",
+          "keywords": ["SNAP", "food stamps", "food assistance", "EBT", "식료품", "푸드 스탬프", "USA", "미국"]
+        },
+        {
+          "id": "us-liheap",
+          "title": "LIHEAP 에너지 요금 지원",
+          "titleLocal": "Low Income Home Energy Assistance Program (LIHEAP)",
+          "org": "U.S. Department of Health and Human Services (ACF/OCS)",
+          "category": "housing",
+          "audience": ["low-income", "senior", "disabled", "parent"],
+          "benefitShort": "난방·냉방·에너지 위기 비용 — 주별 기준으로 지원",
+          "benefitDetail": "연방 정부가 주(州)에 예산을 배분하고, 주가 난방비·냉방비·에너지 위기 지원·단전 예방 등을 지급합니다. 소득 기준은 주에 따라 '연방 빈곤선의 150%' 또는 '주 중위소득의 60%' 중 큰 금액을 넘지 않게 정하며, 최소 110% 이하 가구는 제외할 수 없습니다.",
+          "summary": "에너지 요금 부담이 큰 저소득 가구에 난방·냉방비를 지원하는 연방 프로그램입니다. 금액과 신청 시기는 주마다 다릅니다.",
+          "eligibility": [
+            "가구 소득이 주가 정한 기준 이하 (최대 연방 빈곤선 150% 또는 주 중위소득 60%)",
+            "미국 시민 또는 적법 체류자 등 주별 자격 요건",
+            "주에 따라 노인·장애인·영유아 가구 우선 지원",
+            "에너지 위기(고지서 연체·단전 통지 등) 시 별도 긴급 지원 가능"
+          ],
+          "howToApply": [
+            "거주 주의 LIHEAP 신청 사이트 또는 지역 사회복지 기관에서 신청",
+            "소득 증빙, 신분증, 최근 에너지 고지서 제출",
+            "주별로 신청 기간과 접수 방식이 다르므로 주 사무소 확인"
+          ],
+          "applyPeriod": "주별 상이 (보통 가을~봄, 위기 지원은 연중)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.acf.hhs.gov/ocs/programs/liheap",
+          "applyUrl": "https://www.acf.hhs.gov/ocs/programs/liheap",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["LIHEAP", "energy assistance", "heating bill", "electric bill", "에너지 지원", "난방비", "USA", "미국"]
+        },
+        {
+          "id": "us-ssi",
+          "title": "추가 보장소득 (SSI) / Supplemental Security Income",
+          "titleLocal": "Supplemental Security Income (SSI)",
+          "org": "Social Security Administration (SSA)",
+          "category": "senior",
+          "audience": ["senior", "disabled", "low-income"],
+          "benefitShort": "2026년 월 최대 $994(개인) · $1,491(부부)",
+          "benefitDetail": "2026년 연방 SSI 최대 월 지급액은 개인 $994, 부부 $1,491입니다. 소득·거주 형태·주 추가 급여에 따라 실제 지급액이 줄거나 늘어납니다.",
+          "summary": "65세 이상이거나 장애·실명이 있고 소득과 재산이 적은 사람에게 매달 생활비를 주는 연방 소득 보장 프로그램입니다.",
+          "eligibility": [
+            "65세 이상이거나 장애·실명 상태",
+            "소득이 적을 것 (2026년 근로소득 기준 월약 $2,073 이하 등)",
+            "재산 한도: 개인 $2,000, 부부 $3,000 이하 (자동차·주거 등 일부 제외)",
+            "미국 시민 또는 적법 체류자 등 자격 요건"
+          ],
+          "howToApply": [
+            "전화(1-800-772-1213) 또는 SSA 지사 방문, 온라인으로 신청 시작",
+            "신분증, 소득·재산·주거비 증빙 제출",
+            "장애 신청은 의료 기록 등 추가 서류 필요"
+          ],
+          "applyPeriod": "상시 신청",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.ssa.gov/ssi/amount",
+          "applyUrl": "https://www.ssa.gov/ssi/eligibility",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "403(봇 차단·검색 스니펫 확인)",
+          "keywords": ["SSI", "Supplemental Security Income", "disability", "social security", "장애", "노인", "USA", "미국"]
+        },
+        {
+          "id": "us-pell-grant",
+          "title": "연방 펠 그랜트 (Federal Pell Grant)",
+          "titleLocal": "Federal Pell Grant",
+          "org": "U.S. Department of Education (Federal Student Aid)",
+          "category": "family",
+          "audience": ["student", "parent", "low-income"],
+          "benefitShort": "2026-27 학년도 최대 $7,395 (갚지 않는 장학금)",
+          "benefitDetail": "2026-27 학년도 최대 펠 그랜트는 $7,395입니다. 학비·생활비에 쓰고, 중도 탈락 등 특별한 경우가 아니면 갚지 않아도 됩니다. 학년도에 최대 150%까지 받을 수 있는 연중 펠(year-round Pell)도 있습니다.",
+          "summary": "학비가 부족한 학부생에게 주는 연방 보조금입니다. FAFSA(무료 연방 학자금 신청서)를 내면 학교와 연방정부가 소득·가족 수를 보고 결정합니다.",
+          "eligibility": [
+            "학사·석사 등 학위를 받지 않은 학부생",
+            "재정적 필요가 있으며 FAFSA 제출",
+            "미국 시민·적법 체류자 등 연방 학자금 자격 요건",
+            "적격 학교(2년제·직업학교·4년제 등)에 등록하고 최소 이수 기준 충족",
+            "통상 최대 6년간 수령 가능"
+          ],
+          "howToApply": [
+            "StudentAid.gov에서 FAFSA 작성·제출 (매년)",
+            "학교와 주(州) 마감일 확인 — 가능하면 빨리 제출",
+            "FAFSA 결과로 예상 펠 그랜트를 확인하고 학교가 최종 결정"
+          ],
+          "applyPeriod": "매년 FAFSA 신청 (2027-28 학년도 FAFSA는 2026년 가을부터 접수)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://studentaid.gov/articles/dont-miss-out-on-pell-grants/",
+          "applyUrl": "https://studentaid.gov/h/apply-for-aid/fafsa",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Pell Grant", "FAFSA", "financial aid", "college", "student aid", "대학", "학비", "USA", "미국"]
+        },
+        {
+          "id": "us-premium-tax-credit",
+          "title": "건강보험료 세액공제 (Premium Tax Credit)",
+          "titleLocal": "Premium Tax Credit (PTC)",
+          "org": "HealthCare.gov · Internal Revenue Service",
+          "category": "tax",
+          "audience": ["worker", "low-income", "parent", "small-business"],
+          "benefitShort": "마켓플레이스 보험료를 낮춰 주는 세액공제 (2026년 소득 100~400% FPL)",
+          "benefitDetail": "2026년에는 강화된 보조금이 종료되어, 가구 소득이 연방 빈곤선(FPL)의 100% 이상~400% 이하일 때 프리미엄 세액공제를 받습니다. 본인 부담 비율은 소득에 따라 2.1%~9.96% 범위이며, 400% FPL을 넘으면 공제가 없습니다(2025년까지는 8.5% 상한이 있었음).",
+          "summary": "회사 보험이 없어 HealthCare.gov 마켓플레이스에서 보험을 사는 가구의 월 보험료를 세액공제로 낮춰 주는 제도입니다. 연말 세금 신고 때 Form 8962로 정산해야 합니다.",
+          "eligibility": [
+            "HealthCare.gov 마켓플레이스에서 적격 건강보험에 가입",
+            "가구 소득이 연방 빈곤선의 100% 이상(메디케이드 확대 주는 138% 초과)~400% 이하",
+            " affordable employer coverage·Medicare·Medicaid 자격이 없을 것",
+            "미국 시민 또는 적법 체류자, 세금 신고 의무(신고 의무자는 가구주의 100% 이상)"
+          ],
+          "howToApply": [
+            "HealthCare.gov에서 신청하고 2026년 예상 소득을 입력",
+            "자격이 되면 세액공제를 매달 보험료에 미리 적용(advance payment) 받을 수 있음",
+            "연말 세금 신고 시 Form 8962로 미리 받은 금액을 정산"
+          ],
+          "applyPeriod": "연간 오픈 등록(보통 11월 1일~1월 15일) · 특별 등록 기간 상시",
+          "status": "seasonal",
+          "statusNote": "2027년 보험 오픈 등록은 2026년 11월 1일에 시작해 2027년 1월 15일 종료 예정입니다.",
+          "officialUrl": "https://www.healthcare.gov/help/premium-tax-credit/",
+          "applyUrl": "https://www.healthcare.gov/lower-costs/",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["premium tax credit", "health insurance", "Obamacare", "ACA", "healthcare.gov", "건강보험", "보험료", "USA", "미국"]
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "slug": "jp",
+      "flag": "🇯🇵",
+      "nameKo": "일본",
+      "nameEn": "Japan",
+      "nameLocal": "日本",
+      "language": "ja",
+      "currency": "JPY",
+      "officialDomainSuffixes": [".go.jp"],
+      "portals": [
+        { "name": "こども家庭庁", "url": "https://www.cfa.go.jp", "desc": "児童手当·児童扶養手当" },
+        { "name": "文部科学省", "url": "https://www.mext.go.jp", "desc": "高等学校等就学支援金·奨学給付金" },
+        { "name": "厚生労働省", "url": "https://www.mhlw.go.jp", "desc": "年金生活者支援給付金" },
+        { "name": "国税庁", "url": "https://www.nta.go.jp", "desc": "確定申告·医療費控除·ふるさと納税" },
+        { "name": "JASSO", "url": "https://www.jasso.go.jp", "desc": "高等教育の修学支援新制度" },
+        { "name": "中小企業庁 ミラサポplus", "url": "https://mirasapo-plus.go.jp", "desc": "小規模事業者持続化補助金" }
+      ],
+      "chips": [
+        "児童手当はいくらもらえますか？",
+        "高校の授業料は無償化された？",
+        "年金生活者支援給付金の条件は？"
+      ],
+      "note": "일본은 중앙부처(.go.jp)가 제도를 정하고, 실제 신청은 시·구·정촌(市区町村)이나 다니는 학교에서 받습니다. 2026년 4월부터 고등학교 무상화(소득 제한 폐지)가 시행됐습니다.",
+      "programs": [
+        {
+          "id": "jp-child-allowance",
+          "title": "아동수당 (児童手当)",
+          "titleLocal": "児童手当",
+          "org": "こども家庭庁",
+          "category": "family",
+          "audience": ["parent"],
+          "benefitShort": "자녀 1명당 월 1만~1만5천 엔 · 셋째 이상 월 3만 엔",
+          "benefitDetail": "3세 미만 1인 월 15,000엔(셋째 이상 30,000엔), 3세~고등학생 연령 1인 월 10,000엔(셋째 이상 30,000엔). 소득 제한 없이 지급하며, 짝수 달(2·4·6·8·10·12월)에 2개월분씩 연 6회 지급합니다.",
+          "summary": "18세 연도 말까지 자녀를 키우는 가구에 매달 지급하는 아동수당입니다. 2024년 10월부터 소득 제한이 없어지고 고등학생 연령까지 확대됐습니다.",
+          "eligibility": [
+            "0세~18세에 달한 날 이후 첫 3월 31일까지의 자녀를 양육하는 분",
+            "소득 제한 없음",
+            "새로 대상이 된 경우 시·구·정촌에 신청 필요(고등학생 연령 자녀만 있는 경우 등)",
+            "원칙적으로 신청한 달의 다음 달분부터 지급"
+          ],
+          "howToApply": [
+            "주소지 시·구·정촌 창구 또는 온라인으로 신청",
+            "짝수 달(2·4·6·8·10·12월) 10일 전후에 2개월분 지급",
+            "자녀가 태어나거나 전출입 시 15일 이내 신고"
+          ],
+          "applyPeriod": "상시 신청 (신청 다음 달부터 지급)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.cfa.go.jp/policies/kokoseido/jidouteate/mottoouen",
+          "applyUrl": "https://www.cfa.go.jp/policies/kokoseido/jidouteate/",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["児童手当", "児童手当", "子育て", "child allowance", "아동수당", "육아", "Japan", "일본"]
+        },
+        {
+          "id": "jp-high-school-support",
+          "title": "고등학교 등 취학지원금 (高等学校等就学支援金)",
+          "titleLocal": "高等学校等就学支援金",
+          "org": "文部科学省",
+          "category": "family",
+          "audience": ["student", "parent"],
+          "benefitShort": "2026년 4월부터 소득 제한 없음 · 공립 연 11.88만 엔 · 사립 최대 연 45.72만 엔",
+          "benefitDetail": "2026년 4월 입학생부터 소득 제한이 폐지되어 세대 연수입과 상관없이 수업료를 지원합니다. 지급 상한(연액): 국립 11만 5,200엔, 공립 11만 8,800엔, 사립(전일제) 45만 7,200엔, 사립(통신제) 33만 7,200엔(모두 수업료 범위 내).",
+          "summary": "고등학생 자녀의 수업료를 정부가 대신 내 주는 제도입니다. 2026년 4월부터 '고교 무상화'로 소득 제한이 없어지고 사립 지원 상한이 올랐습니다.",
+          "eligibility": [
+            "일본 국내에 주소가 있고, 일본 국적·특별영주자·영주자 등 요건에 해당하는 학생",
+            "고등학교(전일제·정시제·통신제), 고등전문학교 1~3학년, 특수지원학교 고등부, 전수학교 고등과정 등 재학",
+            "표준 수업 연한(3년, 정시제·통신제 4년) 이내",
+            "지원금은 학교가 학생을 대신 받아 수업료와 상계(학생이 직접 받지 않음)"
+          ],
+          "howToApply": [
+            "입학 후 학교에서 배포하는 신청서 제출(학교·도도부현마다 방법이 다름)",
+            "온라인 신청 가능(일본 국적 등)",
+            "원칙적으로 신청한 달부터 지급"
+          ],
+          "applyPeriod": "입학 후 학교 안내에 따라 신청 (매년 초)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.mext.go.jp/a_menu/shotou/mushouka/1342600.htm",
+          "applyUrl": "https://www.mext.go.jp/a_menu/shotou/mushouka/1342600.htm",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["高等学校等就学支援金", "高校無償化", "授業料", "高校", "high school tuition", "고등학교 학비", "Japan", "일본"]
+        },
+        {
+          "id": "jp-higher-ed-support",
+          "title": "고등교육 수학지원 신제도 (給付型奨学金·授業料減免)",
+          "titleLocal": "高等教育の修学支援新制度",
+          "org": "文部科学省·日本学生支援機構 (JASSO)",
+          "category": "family",
+          "audience": ["student", "parent", "low-income"],
+          "benefitShort": "갚지 않는 장학금 + 수업료·입학금 감면 (연수입 약 270만~600만 엔 기준)",
+          "benefitDetail": "세대 연수입 목표: 제Ⅰ구분 약 270만 엔 이하(주민세 비과세), 제Ⅱ구분 약 300만 엔 이하(2/3), 제Ⅲ구분 약 380만 엔 이하(1/3), 제Ⅳ구분 약 600만 엔 이하(다자녀 세대·사립 이공계 일부). 수업료 감면 상한 예: 국공립 대학 입학금 35만 엔·수업료 80만 엔, 사립 대학 입학금 26만 엔·수업료 70만 엔. 다자녀 세대는 연수입 제한 없음.",
+          "summary": "저소득·중간소득 가정 학생에게 갚지 않아도 되는 장학금을 주고 수업료·입학금을 줄여 주는 제도입니다. 예약 신청(개발 전)과 재학 신청이 있으며 성적·학습 의욕 요건이 있습니다.",
+          "eligibility": [
+            "대학·단기대학·전문학교·고등전문학교 4~5학년 등에 재학(또는 합격 예정)",
+            "생계유지자와 학생 본인의 주민세 정보로 '지원 구분' 판정",
+            "학업 성적 요건(어느 정도의 성적·학습 의욕)",
+            "자산 요건(일정 금액 미만) 등 충족 필요"
+          ],
+          "howToApply": [
+            "고등학교 3년 차에 '예약 신청', 입학 후에는 '재학 신청'을 온라인 또는 학교로 제출",
+            "FAST(학생지원 제도) 온라인 신청 사이트에서 마이넘버 연동",
+            "수업료 감면은 학교에 별도 신청"
+          ],
+          "applyPeriod": "예약 신청(고3 여름~가을), 재학 신청(매년 봄·가을)",
+          "status": "seasonal",
+          "statusNote": "마감은 학교마다 다릅니다. 먼저 학교에 확인하세요.",
+          "officialUrl": "https://www.jasso.go.jp/shogakukin/about/kyufu/kakei/daiyonkubun.html",
+          "applyUrl": "https://www.jasso.go.jp/shogakukin/about/kyufu/index.html",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["給付型奨学金", "修学支援新制度", "授業料減免", "JASSO", "scholarship", "장학금", "등록금", "Japan", "일본"]
+        },
+        {
+          "id": "jp-pension-support",
+          "title": "연금생활자지원급부금 (年金生活者支援給付金)",
+          "titleLocal": "年金生活者支援給付金",
+          "org": "厚生労働省·日本年金機構",
+          "category": "senior",
+          "audience": ["senior", "low-income"],
+          "benefitShort": "2026년(令和8) 월 5,620엔 기준 · 가입 기간에 따라 산정",
+          "benefitDetail": "令和8년도(2026년) 노령연금생활자지원급부금은 월 5,620엔을 기준으로 연금 보험료 납부 월수에 비례해 계산합니다(전액 납부 480개월이면 월 5,620엔). 장애연금 생활자 1급 7,025엔·2급 5,620엔, 유족연금 생활자 5,620엔(기준액).",
+          "summary": "연금이 적은 저소득 노인 등에게 연금에 더해 매달 주는 급부금입니다. 세대 전원이 주민세 비과세이고 전년 소득이 기준액 이하일 때 대상입니다.",
+          "eligibility": [
+            "65세 이상 노령기초연금 수급자",
+            "같은 세대 전원이 주민세 비과세",
+            "전년도 공적연금 등 수입과 기타 소득 합계가 926,500엔 이하(1956년 4월 2일 이후 출생 기준, 그 이전 출생은 924,100엔)",
+            "장애기초연금·유족기초연금 수급자는 별도 소득 기준"
+          ],
+          "howToApply": [
+            "원칙적으로 시·구·정촌이 대상자에게 신청 안내서를 발송",
+            "신청서에 가구 구성·소득 등 기재 후 시·구·정촌에 제출 (마이넘버 카드로 온라인 신청 가능)",
+            "연금에 더해 지급(비과세)"
+          ],
+          "applyPeriod": "상시 신청 (대상자 안내서 발송)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.mhlw.go.jp/nenkinkyuufukin/system.html",
+          "applyUrl": "https://www.mhlw.go.jp/nenkinkyuufukin/nenkinsupport.html",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["年金生活者支援給付金", "老齢年金", "給付金", "年金", "pension supplement", "연금", "노인", "Japan", "일본"]
+        },
+        {
+          "id": "jp-single-parent-allowance",
+          "title": "아동부양수당 (児童扶養手当)",
+          "titleLocal": "児童扶養手当",
+          "org": "こども家庭庁·市区町村",
+          "category": "family",
+          "audience": ["single-parent", "parent", "low-income"],
+          "benefitShort": "2026년(令和8) 전액 월 48,050엔 · 일부 월 48,040~11,340엔",
+          "benefitDetail": "令和8년도(2026년 4월~) 월액: 전액 지급 48,050엔, 일부 지급 48,040~11,340엔. 둘째 이후 자녀 1인당 가산: 전액 11,350엔, 일부 11,340~5,680엔. 연 6회(1·3·5·7·9·11월) 지급합니다.",
+          "summary": "한부모 가구 등에 자녀를 키울 수 있도록 매달 지급하는 수당입니다. 소득 한도가 올라 전액 지급 대상이 늘었습니다.",
+          "eligibility": [
+            "이혼·사망·장애 등으로 부 또는 모와 생계를 같이하지 않는 18세 연도 말까지의 자녀(장애아는 20세 미만)를 감호",
+            "전년 소득이 소득제한 한도 이하: 2인 가구 기준 전액 지급 연수입 190만 엔, 일부 지급 385만 엔",
+            "신청자·자녀의 국내 거주 요건 등"
+          ],
+          "howToApply": [
+            "주소지 시·구·정촌 창구에서 신청 (신분증, 계좌번호, 가족관계 증명 등)",
+            "고용·수입에 따라 소득 제한 판정",
+            "인정되면 1·3·5·7·9·11월에 지급"
+          ],
+          "applyPeriod": "상시 신청 (신청월부터 지급, 소급 제한 있음)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.cfa.go.jp/policies/hitori-oya/fuyou-teate",
+          "applyUrl": "https://www.cfa.go.jp/policies/hitori-oya/fuyou-teate",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["児童扶養手当", "ひとり親", "母子家庭", "父子家庭", "single parent", "한부모", "아동부양수당", "Japan", "일본"]
+        },
+        {
+          "id": "jp-medical-expense-deduction",
+          "title": "의료비 공제 (医療費控除)",
+          "titleLocal": "医療費控除",
+          "org": "国税庁",
+          "category": "tax",
+          "audience": ["worker", "parent", "senior", "low-income"],
+          "benefitShort": "연간 의료비 10만 엔 초과분 소득공제 (최고 200만 엔)",
+          "benefitDetail": "1년간 본인·생계를 같이하는 가족을 위해 낸 의료비가 보험금 등으로 보전된 금액을 빼고 10만 엔(총소득 200만 엔 미만은 총소득의 5%)을 넘으면, 그 초과분을 소득에서 공제합니다(최고 200만 엔). 확정신고로 세금 환급을 받을 수 있습니다.",
+          "summary": "병원비·약값이 많았던 해에 확정신고 때 의료비 공제를 받으면 세금을 돌려받을 수 있는 제도입니다. 영수증은 5년 보관해야 합니다.",
+          "eligibility": [
+            "본인 또는 생계를 같이하는 배우자·친족을 위해 1월 1일~12월 31일 사이에 의료비 지급",
+            "보험금·고액요양비 등으로 보전받은 금액을 제외",
+            "10만 엔(또는 총소득 200만 엔 미만은 5%)을 초과하는 금액",
+            "세액공제가 아니라 소득공제(세율을 곱한 만큼 세금 감소)"
+          ],
+          "howToApply": [
+            "의료비 명세서와 영수증을 정리(마이넘버 포털 연동 가능)",
+            "확정신고서·의료비 공제 명세서를 제출 (e-Tax 또는 세무서)",
+            "令和8년분(2026년) 확정신고 기간: 2027년 2월 16일~3월 15일, 환급 신고는 2월 15일 이전에도 가능"
+          ],
+          "applyPeriod": "2026년분 확정신고 2027.2.16~3.15 (환급분은 2.15 이전 가능)",
+          "status": "seasonal",
+          "statusNote": "",
+          "officialUrl": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm",
+          "applyUrl": "https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/keisubetsu/iryou-koujo.htm",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["医療費控除", "確定申告", "還付", "医療費", "tax refund", "의료비 공제", "Japan", "일본"]
+        },
+        {
+          "id": "jp-jizoboho",
+          "title": "소규모사업자 지속화 보조금 (小規模事業者持続化補助金)",
+          "titleLocal": "小規模事業者持続化補助金",
+          "org": "中小企業庁·商工会·商工会議所",
+          "category": "business",
+          "audience": ["small-business"],
+          "benefitShort": "일반형 상한 50만 엔·보조율 2/3 (특례 시 최대 250만 엔) / 창업형 상한 200만 엔",
+          "benefitDetail": "일반형(통상枠)은 보조 상한 50만 엔·보조율 2/3 이내(인보이스 특례 +50만 엔, 임금 인상 특례 +150만 엔 → 최대 250만 엔). 창업형(창업 1년 이내)은 상한 200만 엔·보조율 2/3(인보이스 특례 +50만 엔). 홈페이지 관련 비용·광고비는 각 30만 엔 상한.",
+          "summary": "소규모 사업자가 경영계획을 세워 판로 개척·홈페이지 제작 등에 쓰는 비용을 지원하는 보조금입니다. 상공회의소·상공회의 사업지원계획서가 필수입니다.",
+          "eligibility": [
+            "상시 사용하는 종업원이 상업·서비스업(숙박·오락업 제외) 5명 이하, 그 외 업종 20명 이하인 소규모 사업자",
+            "일반형: 소규모 사업자 / 창업형: 개업·설립 후 1년 이내",
+            "상공회·상공회의소의 '사업지원계획서' 발행을 받은 뒤 전자신청",
+            "보조사업 완료 시점까지 소규모 사업자 유지 등 요건"
+          ],
+          "howToApply": [
+            "지역 상공회·상공회의소에 경영계획 상담 후 사업지원계획서 발행 의뢰(신청 마감 약 11일 전까지)",
+            "보조금 신청 시스템에서 전자신청 (우편 불가)",
+            "채택 후 납품·견적 제출 → 사업 실시 → 실적 보고"
+          ],
+          "applyPeriod": "제20회 공모 신청 2026.11.5~12.15 17:00 마감(종료) · 다음 공모 미정",
+          "status": "closed",
+          "statusNote": "제20회 공모는 2026년 12월 15일 마감했습니다. 다음 공모 일정은 미라사포 플러스 공지를 확인하세요.",
+          "officialUrl": "https://mirasapo-plus.go.jp/hint/33462/",
+          "applyUrl": "https://mirasapo-plus.go.jp/hint/33462/",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["持続化補助金", "小規模事業者", "補助金", "事業者", "subsidy", "소상공인", "보조금", "Japan", "일본"]
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "slug": "de",
+      "flag": "🇩🇪",
+      "nameKo": "독일",
+      "nameEn": "Germany",
+      "nameLocal": "Deutschland",
+      "language": "de",
+      "currency": "EUR",
+      "officialDomainSuffixes": [".de", ".bund.de"],
+      "portals": [
+        { "name": "Bundesagentur für Arbeit", "url": "https://www.arbeitsagentur.de", "desc": "Kindergeld·Bürgergeld·Gründungszuschuss" },
+        { "name": "BMWSB Wohngeld", "url": "https://www.bmwsb.bund.de/DE/wohnen/wohngeld/wohngeld_node.html", "desc": "주거수당(Wohngeld) 계산·안내" },
+        { "name": "BAföG", "url": "https://www.xn--bafg-7qa.de", "desc": "학자금 지원 안내" },
+        { "name": "ELSTER", "url": "https://www.elster.de", "desc": "전자 세금신고 포털" },
+        { "name": "Bundesgesundheitsministerium", "url": "https://www.bundesgesundheitsministerium.de", "desc": "장기요양보험(Pflegeversicherung) 급여" }
+      ],
+      "chips": [
+        "Wie viel Kindergeld bekomme ich 2026?",
+        "Habe ich Anspruch auf Wohngeld?",
+        "Was steht mir beim Bürgergeld zu?"
+      ],
+      "note": "독일은 연방기관(.bund.de, .de)이 제도를 정하고, 신청은 Familienkasse·Jobcenter·지역 Wohngeldbehörde에서 받습니다. 모든 금액은 2026년 기준입니다.",
+      "programs": [
+        {
+          "id": "de-kindergeld",
+          "title": "아동수당 (Kindergeld)",
+          "titleLocal": "Kindergeld",
+          "org": "Bundesagentur für Arbeit – Familienkasse",
+          "category": "family",
+          "audience": ["parent"],
+          "benefitShort": "자녀 1명당 월 259유로 (2026년 1월부터)",
+          "benefitDetail": "2026년 1월부터 자녀 1명당 월 259유로로 4유로 인상되었습니다. 소득과 무관하게 지급하며, 이미 받고 있으면 별도 신청 없이 자동 인상됩니다. 최대 자녀 25세까지(학업·직업훈련 등 조건부) 지급됩니다.",
+          "summary": "독일에서 자녀를 키우는 모든 가구에 매달 주는 연방 아동수당입니다. 신청은 Familienkasse에서 하고, 과거 6개월분까지 소급 지급됩니다.",
+          "eligibility": [
+            "독일(또는 EU·노르웨이·리히텐슈타인·아이슬란드·스위스)에 거주",
+            "18세 미만 자녀(조건을 갖추면 18~25세 자녀도 가능: 학업·직업훈련·구직 등)",
+            "자녀를 자기 가구에서 양육",
+            "소득 제한 없음"
+          ],
+          "howToApply": [
+            "Familienkasse에 온라인 신청 (Bund-ID가 있으면 서명 없이 온라인 제출)",
+            "출생 후 가능한 빨리 신청 (최대 6개월 소급)",
+            "자녀가 18세가 되면 학업·훈련 증빙 등으로 계속 수급 신청"
+          ],
+          "applyPeriod": "상시 신청",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.arbeitsagentur.de/familie-und-kinder/infos-rund-um-kindergeld/kindergeld-anspruch-hoehe-dauer",
+          "applyUrl": "https://www.arbeitsagentur.de/familie-und-kinder/infos-rund-um-kindergeld/kindergeld-anspruch-hoehe-dauer",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Kindergeld", "Familienkasse", "child benefit", "아동수당", "자녀수당", "Germany", "독일"]
+        },
+        {
+          "id": "de-kinderzuschlag",
+          "title": "아동보충수당 (Kinderzuschlag)",
+          "titleLocal": "Kinderzuschlag (KiZ)",
+          "org": "Bundesagentur für Arbeit – Familienkasse",
+          "category": "family",
+          "audience": ["parent", "worker", "low-income"],
+          "benefitShort": "자녀 1명당 월 최대 297유로 (Sofortzuschlag 25유로 포함)",
+          "benefitDetail": "2026년 기준 자녀 1명당 월 최대 297유로(아동 즉시보충수당 25유로 포함). 6개월 단위로 승인되며, 소득·재산에 따라 금액이 줄어듭니다. 부모 소득이 최소 요건(커플 월 총 900유로, 한부모 600유로)을 넘고 가족 생활비가 부족할 때 받습니다.",
+          "summary": "일은 하지만 소득이 적어 자녀 부양이 빠듯한 가구에 Kindergeld에 더해 주는 보충수당입니다. 받으면 Bildungs­und Teilhabe(급식·체육 등) 혜택도 함께 생깁니다.",
+          "eligibility": [
+            "25세 미만 미혼 자녀를 가구에서 양육하고 Kindergeld를 받을 것",
+            "부모 월 총소득 최소 900유로(한부모 600유로) 이상",
+            "Kindergeld·Wohngeld·Kinderzuschlag을 합쳐 SGB II 기준 생활비를 충당할 수 있을 것",
+            "소득이 너무 높아 Kinderzuschlag이 0이 되지 않을 것"
+          ],
+          "howToApply": [
+            "Familienkasse에 별도 신청 (KiZ-Lotse로 사전 확인 가능)",
+            "최근 6개월 소득·주거비 증빙 제출",
+            "6개월마다 재신청 · 소급 지급 없음"
+          ],
+          "applyPeriod": "상시 신청 (6개월 승인, 소급 없음)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.arbeitsagentur.de/familie-und-kinder/kinderzuschlag-verstehen/kinderzuschlag-anspruch-hoehe-dauer",
+          "applyUrl": "https://www.arbeitsagentur.de/familie-und-kinder/kinderzuschlag-verstehen/kinderzuschlag-anspruch-hoehe-dauer",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Kinderzuschlag", "KiZ", "Familienkasse", "child supplement", "아동보충수당", "Germany", "독일"]
+        },
+        {
+          "id": "de-wohngeld",
+          "title": "주거수당 (Wohngeld-Plus)",
+          "titleLocal": "Wohngeld",
+          "org": "Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen (BMWSB)",
+          "category": "housing",
+          "audience": ["renter", "low-income", "senior", "worker", "homeowner"],
+          "benefitShort": "임대료·주택부담 보조금 — 가구원 수·소득·임대료에 따라 산정",
+          "benefitDetail": "Wohngeld-Plus는 임차인·자가 소유자 모두에게 월 주거비를 보조합니다. 가구원 수, 과세 대상 총소득, 인정 임대료(또는 부담) 세 가지로 결정되며, 명목 임대료에 난방비·CO2 성분을 가산해 계산합니다. 신청한 달부터 지급(소급 원칙 없음)합니다.",
+          "summary": "소득이 적어 월세가 부담되는 가구에 연방정부가 주거비를 보탬해 주는 수당입니다. BMWSB 공식 계산기로 예상액을 미리 확인할 수 있습니다.",
+          "eligibility": [
+            "임차인 또는 자가 거주자 (가구원 수·소득·임대료에 따라 지급 여부 결정)",
+            "소득이 주거수당 수급 가능 범위 이하 (2023년 개혁으로 대상 확대)",
+            "Kindergeld·Kinderzuschlag은 소득 계산에서 제외",
+            "2027년 1월 1일 Wohngeld 개정 시행 예정 — 수급액이 줄어들 수 있음"
+          ],
+          "howToApply": [
+            "BMWSB Wohngeld-Plus 계산기로 예상액 확인",
+            "주소지 지자체 Wohngeldbehörde에 신청 (verwaltung.bund.de에서 관청 검색)",
+            "신청한 달부터 지급, 소득·임대료 증빙 제출"
+          ],
+          "applyPeriod": "상시 신청 (신청월부터 지급)",
+          "status": "always",
+          "statusNote": "2027년 1월 1일부터 Wohngeld 개정으로 계산 방식·난방비 성분이 바뀔 예정입니다.",
+          "officialUrl": "https://www.bmwsb.bund.de/DE/wohnen/wohngeld/wohngeld_node.html",
+          "applyUrl": "https://www.bmwsb.bund.de/DE/wohnen/wohngeld/wohngeldrechner/wohngeldrechner-2025_artikel.html",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Wohngeld", "Wohngeld-Plus", "Mietzuschuss", "housing benefit", "주거수당", "월세", "Germany", "독일"]
+        },
+        {
+          "id": "de-buergergeld",
+          "title": "시민수당 (Bürgergeld / Grundsicherung für Arbeitsuchende)",
+          "titleLocal": "Bürgergeld",
+          "org": "Jobcenter · Bundesagentur für Arbeit",
+          "category": "income",
+          "audience": ["low-income", "unemployed", "renter", "parent"],
+          "benefitShort": "2026년 1인 월 563유로 + 실제 주거·난방비",
+          "benefitDetail": "2026년 기준요율(Regelbedarf): 1인 563유로, 부부 각 506유로, 청소년(15~18세) 471유로, 아동(7~14세) 390유로, 유아(6세 미만) 357유로. 여기에 적정한 실제 주거비·난방비를 별도로 지원합니다. 2026년 기본액은 2025년과 동일합니다.",
+          "summary": "일할 수 있는 연령의 저소득·실직 가구에 생활비와 주거비를 지원하는 기본소득 보장입니다. Jobcenter에서 신청합니다.",
+          "eligibility": [
+            "15세 이상 65세 미만으로 일할 수 있는 사람(장애인 등은 다른 기준)",
+            "근로 의사가 있고, 스스로·가족 소득·재산으로 생활비를 충당할 수 없을 것",
+            "독일 거주 정도 및 체류 자격 요건",
+            "재산 한도 등 요건 충족"
+          ],
+          "howToApply": [
+            "거주지 Jobcenter에 온라인·서면·현장 신청",
+            "소득·재산·주거비 증빙 제출",
+            "승인 전에도 선지급(Buergergeld-Vorauszahlung) 가능"
+          ],
+          "applyPeriod": "상시 신청",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/buergergeld/buergergeld-beantragen",
+          "applyUrl": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/buergergeld/buergergeld-beantragen",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Bürgergeld", "Grundsicherung", "Jobcenter", "social benefit", "시민수당", "실업", "Germany", "독일"]
+        },
+        {
+          "id": "de-bafoeg",
+          "title": "학자금 지원 (BAföG)",
+          "titleLocal": "BAföG",
+          "org": "BMBF · Amt für Ausbildungsförderung",
+          "category": "family",
+          "audience": ["student", "parent", "low-income"],
+          "benefitShort": "2026년 대학생 월 최대 992유로 (절반은 장학금·절반은 무이자 대출)",
+          "benefitDetail": "2026년 12월 기준 대학·전문대·고등전문학교 학생 최대 월 지원액은 992유로(주거비 포함, 건강·요양보험 부가금 137유로 포함). 부모와 함께 사는 경우 534유로+137유로=671유로, 따로 사는 경우 855유로+137유로=992유로입니다. 통상 절반은 상환 의무 없는 보조금, 절반은 무이자 대출입니다.",
+          "summary": "직업교육·대학생에게 학업에 집중할 수 있도록 국가가 지원하는 학자금입니다. 부모 소득이 있다고 해도 해결해야 하는 최소 생활비에 맞춰 부족분을 지급합니다.",
+          "eligibility": [
+            "재학(또는 입학 예정) 교육기관·과정이 BAföG 대상일 것",
+            "독일 국적 또는 일정 체류 자격·거주 요건",
+            "나이 제한(원칙: 첫 학위 시작 시 45세 미만 등)",
+            "본인·배우자·부모 소득·재산이 일정 기준 이하일 것"
+          ],
+          "howToApply": [
+            "거주지 Amt für Ausbildungsförderung에 신청 (온라인 'Bafög Digital' 가능)",
+            "신청서·소득 증빙 등 제출 후 심사",
+            "최대 1개 학년도 앞서 신청 가능"
+          ],
+          "applyPeriod": "상시 신청 (교육 기간 시작 전부터)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.xn--bafg-7qa.de/bafoeg/de/bafoeg-verstehen/art-und-hoehe-der-foerderung/bedarfssaetze-und-hoehe-der-foerderung/bedarfssaetze-und-hoehe-der-foerderung_node.html",
+          "applyUrl": "https://www.xn--bafg-7qa.de",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["BAföG", "Bafög", "student aid", "Studium", "학자금", "장학금", "Germany", "독일"]
+        },
+        {
+          "id": "de-tax-return",
+          "title": "소득세 신고·근로비용 공제 (Einkommensteuererklärung & Werbungskosten)",
+          "titleLocal": "Steuererklärung / ELSTER",
+          "org": "Finanzamt · ELSTER (Bundesfinanzministerium)",
+          "category": "tax",
+          "audience": ["worker", "low-income"],
+          "benefitShort": "근로비용 일괄공제 1,230유로 · 재택근무 1일 6유로(최대 1,260유로) · 교통비 km당 0.38유로",
+          "benefitDetail": "2026년 기준: 기본공제(Grundfreibetrag) 12,348유로, 근로비용 일괄공제(Arbeitnehmer-Pauschbetrag) 1,230유로, 재택근무 일일 6유로·연 최대 1,260유로(210일), 통근비(Entfernungspauschale) 2026년부터 1km당 0.38유로·최대 4,500유로(자동차 제외), 소득세 외 자녀 돌봄 비용 80% 공제 최대 4,800유로(자녀당).",
+          "summary": "근로자가 세금 신고 때 교통비·재택근무·업무 장비·자녀 돌봄 등 실제 비용을 신고하면 세금을 돌려받을 수 있습니다. ELSTER에서 온라인 신고가 가능합니다.",
+          "eligibility": [
+            "독일 납세 의무자(근로소득 등이 있는 거주자)",
+            "근로비용이 일괄공제 1,230유로를 넘을 때 특히 유리",
+            "자녀가 있으면 Kinderbetreuungskosten(보육비)의 80% 공제 등 별도 공제 가능",
+            "신고 의무가 없는 사람도 자발적 신고(4년 한도 소급) 가능"
+          ],
+          "howToApply": [
+            "ELSTER 포털 또는 세무사(Steuerberater/Lohnsteuerhilfeverein)를 통해 신고",
+            "Anlage N 등 양식으로 교통비·재택근무·업무장비 기재",
+            "신고 후 Finanzamt가 세금 환급(Steuerbescheid) 통지"
+          ],
+          "applyPeriod": "다음 해 상반기 신고 권장 (자발적 신고 4년 소급)",
+          "status": "seasonal",
+          "statusNote": "",
+          "officialUrl": "https://www.elster.de/eportal/start",
+          "applyUrl": "https://www.elster.de/eportal/start",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Steuererklärung", "ELSTER", "Werbungskosten", "Homeoffice-Pauschale", "tax refund", "세금 환급", "연말정산", "Germany", "독일"]
+        },
+        {
+          "id": "de-pflegegeld",
+          "title": "장기요양 수당 (Pflegegeld)",
+          "titleLocal": "Pflegegeld (Pflegeversicherung)",
+          "org": "Bundesgesundheitsministerium · Pflegeversicherung",
+          "category": "senior",
+          "audience": ["senior", "disabled", "carer"],
+          "benefitShort": "요양등급 2~5: 월 347·599·800·990유로 (2026년)",
+          "benefitDetail": "가정에서 가족·지인이 돌보는 경우(재가 돌봄): 요양등급 1은 수당 없음, 2등급 347유로, 3등급 599유로, 4등급 800유로, 5등급 990유로. 요양서비스 급여(최대 796~2,299유로)와 병행 가능하며, 월 131유로의 Entlastungsbetrag와 단기돌봄·대체요양 등 추가 급여가 있습니다.",
+          "summary": "장기요양보험 가입자가 집에서 가족의 돌봄을 받을 때 매달 지급하는 현금 급여입니다. 요양금고(Pflegekasse)가 요양등급을 판정합니다.",
+          "eligibility": [
+            "장기요양보험(Pflegeversicherung) 가입자",
+            "일상생활에서 최소 6개월 이상 지속적인 도움이 필요한 상태(Pflegegrad 판정)",
+            "요양등급 2~5(가정 돌봄 수당 대상), 등급 1은 Entlastungsbetrag 등 일부 급여만",
+            "돌봄을 제공하는 가족·지인을 'Pflegeperson'으로 등록하고 상담·교육 이수"
+          ],
+          "howToApply": [
+            "요양금고(Pflegekasse)에 Pflegegrad 신청 (전화·온라인·우편)",
+            "MD(MDN) 전문가의 방문 평가 후 등급 결정",
+            "요양등급이 나오면 가정 돌봄 수당(Pflegegeld) 신청"
+          ],
+          "applyPeriod": "상시 신청",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/P/Pflegeversicherung_Leistungsbeitraege/Uebersicht_Leistungsbetraege_2026_VA.pdf",
+          "applyUrl": "https://www.bundesgesundheitsministerium.de/themen/pflege",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Pflegegeld", "Pflegegrad", "Pflegeversicherung", "care allowance", "요양", "간병", "Germany", "독일"]
+        },
+        {
+          "id": "de-gruendungszuschuss",
+          "title": "창업지원금 (Gründungszuschuss)",
+          "titleLocal": "Gründungszuschuss",
+          "org": "Bundesagentur für Arbeit",
+          "category": "business",
+          "audience": ["unemployed", "small-business"],
+          "benefitShort": "1단계 6개월: 실업급여 + 월 300유로 · 2단계 9개월: 월 300유로",
+          "benefitDetail": "1단계(6개월): 마지막으로 받은 실업급여(Arbeitslosengeld) 수준 + 사회보험용 월 300유로. 2단계(9개월): 주업으로 자영업을 한다는 증빙 시 월 300유로를 추가 지급합니다. 창업지원금은 소득세 비과세입니다.",
+          "summary": "실업급여를 받는 사람이 실업 상태를 벗어나 창업할 때 생활비와 사회보험을 지원하는 제도입니다. 재량 급여로, 사업계획의 지속 가능성 심사를 통과해야 합니다.",
+          "eligibility": [
+            "창업 시작 시점에 실업급여 수급 잔여일이 150일 이상 (장애인은 예외)",
+            "주업(주 15시간 이상)으로 자영업을 영위",
+            "전문가 기관(상공회의소·세무사 등)의 사업 타당성 확인서",
+            "창업자금 대출이 아니라 무상 지원금"
+          ],
+          "howToApply": [
+            "고용청(Agentur für Arbeit) 담당자와 상담 후 온라인 신청",
+            "사업계획서와 전문가 의견서(Fachkundige Stelle) 제출",
+            "1단계 승인 후 2단계는 별도 신청"
+          ],
+          "applyPeriod": "상시 신청 (실업급여 수급 중 창업 전후)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/gruendungszuschuss-beantragen",
+          "applyUrl": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/gruendungszuschuss-beantragen",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Gründungszuschuss", "Existenzgründung", "startup grant", "창업지원금", "자영업", "Germany", "독일"]
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "slug": "gb",
+      "flag": "🇬🇧",
+      "nameKo": "영국",
+      "nameEn": "United Kingdom",
+      "nameLocal": "United Kingdom",
+      "language": "en",
+      "currency": "GBP",
+      "officialDomainSuffixes": [".gov.uk", ".gov"],
+      "portals": [
+        { "name": "GOV.UK Benefits", "url": "https://www.gov.uk/browse/benefits", "desc": "영국 정부 복지·세금·육아 혜택 통합 안내" },
+        { "name": "HMRC", "url": "https://www.gov.uk/government/organisations/hm-revenue-customs", "desc": "세금·Child Benefit·고용주 혜택" },
+        { "name": "DWP", "url": "https://www.gov.uk/government/organisations/department-for-work-pensions", "desc": "Universal Credit·Pension Credit 등" }
+      ],
+      "chips": [
+        "How much Child Benefit will I get?",
+        "Am I eligible for Pension Credit?",
+        "Can I get 30 hours free childcare?"
+      ],
+      "note": "영국은 GOV.UK 한 곳에서 대부분의 제도를 안내합니다. 스코틀랜드·북아일랜드는 일부 별도 제도(예: Scottish Child Payment, NI Affordable Warmth)가 있습니다. 수치는 2026/27 회계연도(2026년 4월~2027년 4월) 기준입니다.",
+      "programs": [
+        {
+          "id": "gb-universal-credit",
+          "title": "유니버설 크레딧 (Universal Credit)",
+          "titleLocal": "Universal Credit",
+          "org": "Department for Work and Pensions (DWP)",
+          "category": "income",
+          "audience": ["low-income", "unemployed", "renter", "parent", "worker"],
+          "benefitShort": "2026/27 기본수당: 25세 이상 단독 월 £424.90 · 커플 £666.97",
+          "benefitDetail": "2026년 4월 6일부터 월 기본수당(standard allowance): 25세 미만 단독 £338.58, 25세 이상 단독 £424.90, 커플 모두 25세 미만 £528.34, 한 명 이상 25세 이상 커플 £666.97. 주거비·자녀·장애에 따라 추가 금액이 붙고, 저축·자산 한도는 £16,000입니다.",
+          "summary": "저소득·실직 가구의 소득을 보전하는 영국 핵심 복지 급여입니다. 온라인으로 신청하고, 소득이 생기면 비율에 따라 급여가 줄어듭니다.",
+          "eligibility": [
+            "18세 이상(일부 예외)이며 잉글랜드·스코틀랜드·웨일스 거주",
+            "소득·저축·자산이 기준 이하 (자산 상한 £16,000, £6,000 초과분은 소득으로 환산)",
+            "일할 능력이 있거나 일할 수 없는 상태(건강 조건)",
+            "파트너가 있으면 함께 신청(가구 단위)"
+          ],
+          "howToApply": [
+            "GOV.UK Universal Credit 페이지에서 온라인 신청서 작성",
+            "신분증·소득·주거비·자녀 증빙 제출",
+            "인터뷰 후 승인되면 매달 지급 (초기 5주 정도는 선지급 신청 가능)"
+          ],
+          "applyPeriod": "상시 신청",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.gov.uk/universal-credit/what-youll-get",
+          "applyUrl": "https://www.gov.uk/universal-credit/how-to-claim",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Universal Credit", "UC", "benefits", "low income", "유니버설 크레딧", "복지", "UK", "영국"]
+        },
+        {
+          "id": "gb-child-benefit",
+          "title": "아동수당 (Child Benefit)",
+          "titleLocal": "Child Benefit",
+          "org": "HM Revenue & Customs (HMRC)",
+          "category": "family",
+          "audience": ["parent"],
+          "benefitShort": "2026/27 첫째 주 £27.05 · 추가 자녀 주 £17.90",
+          "benefitDetail": "2026년 4월 6일부터 첫째(또는 외동) 자녀 주 £27.05(연 £1,406.60), 추가 자녀 1명당 주 £17.90(연 £930.80). 자녀 수 제한은 없습니다. 4주마다 지급되며, 한 사람의 조정 순소득이 £60,000을 넘으면 고소득 아동수당 부과금(HICBC)이 부과됩니다(£200당 1%, £80,000 이상은 전액 환수).",
+          "summary": "영국에서 자녀를 키우는 가구에 지급하는 주간 아동수당입니다. 4주마다 지급되고, 양육 중이면 국민보험(NI) 크레딧도 함께 쌓입니다.",
+          "eligibility": [
+            "자녀가 16세 미만(또는 16~20세로 승인된 교육·훈련 과정에 재학)",
+            "책임을 지고 자녀와 함께 거주(또는 자녀 생활비를 부담)",
+            "영국에 거주하거나 일정 체류 자격을 보유",
+            "소득 제한은 없지만 조정 순소득 £60,000 초과 시 HICBC 부과 가능"
+          ],
+          "howToApply": [
+            "GOV.UK 또는 HMRC 앱에서 온라인 신청",
+            "출생 후 가능한 빨리 신청 · 최대 3개월 소급",
+            "소득이 £60,000 이상이면 지급을 받지 않고 등록만 해 NI 크레딧 받는 선택 가능"
+          ],
+          "applyPeriod": "상시 신청",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.gov.uk/child-benefit/what-youll-get",
+          "applyUrl": "https://www.gov.uk/child-benefit/how-to-claim",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Child Benefit", "HMRC", "child allowance", "아동수당", "육아", "UK", "영국"]
+        },
+        {
+          "id": "gb-pension-credit",
+          "title": "연금 크레딧 (Pension Credit)",
+          "titleLocal": "Pension Credit",
+          "org": "Department for Work and Pensions (DWP)",
+          "category": "senior",
+          "audience": ["senior", "low-income"],
+          "benefitShort": "2026/27 단독 주 £238.00 · 커플 주 £363.25까지 보전",
+          "benefitDetail": "Guarantee Credit는 주간 소득이 단독 £238.00, 커플 £363.25에 못 미치면 그 차액을 보전합니다. 장애·돌봄·주거비·자녀 부양에 따라 가산금이 붙고, 2016년 4월 이전 연금연령 도달자는 Savings Credit(단독 최대 주 £17.96)를 받을 수 있습니다.",
+          "summary": "국가연금 연령 이상 저소득자에게 매주 소득을 보충해 주는 급여입니다. Pension Credit을 받으면 Winter Fuel Payment, 무료 TV 라이선스(75세 이상), NHS 비용 지원 등 부수 혜택도 자동으로 따라옵니다.",
+          "eligibility": [
+            "잉글랜드·스코틀랜드·웨일스에 거주하고 국가연금 연령 도달",
+            "주간 소득이 기준액(단독 £238.00, 커플 £363.25) 이하",
+            "파트너가 있으면 함께 신청",
+            "소득이 조금 높아도 장애·돌봄·주거비가 있으면 대상이 될 수 있음"
+          ],
+          "howToApply": [
+            "전화·우편 또는 GOV.UK 온라인으로 신청 (DWP Pension Service)",
+            "국가연금·소득·저축·주거비 정보 제공",
+            "최대 3개월 소급 가능"
+          ],
+          "applyPeriod": "상시 신청 (최대 3개월 소급)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.gov.uk/pension-credit/what-youll-get",
+          "applyUrl": "https://www.gov.uk/pension-credit/how-to-claim",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Pension Credit", "Guarantee Credit", "state pension", "연금 크레딧", "노인", "UK", "영국"]
+        },
+        {
+          "id": "gb-winter-fuel-payment",
+          "title": "겨울 난방비 지원 (Winter Fuel Payment)",
+          "titleLocal": "Winter Fuel Payment",
+          "org": "Department for Work and Pensions (DWP)",
+          "category": "housing",
+          "audience": ["senior", "low-income"],
+          "benefitShort": "2026/27 £100~£300 (1960년 6월 27일 이전 출생)",
+          "benefitDetail": "2026년 9월 21~27일 기준 주(週)에 잉글랜드·웨일스·북아일랜드에 거주하고 1960년 6월 27일 이전에 태어난 사람에게 £100~£300을 지급합니다. 총소득이 £35,000을 넘으면 HMRC가 전액을 환수합니다. 대부분 별도 신청 없이 자동 지급됩니다.",
+          "summary": "고령 가구의 겨울 난방비를 돕는 일시 지원금입니다. 자격이 되면 10~11월에 안내 편지가 오고 11~12월에 지급됩니다.",
+          "eligibility": [
+            "1960년 6월 27일 이전 출생",
+            "2026년 9월 21~27일 기준 잉글랜드·웨일스·북아일랜드에 보통 거주",
+            "개인 총소득 £35,000 이하 (초과 시 환수)",
+            "요양원 거주자 등 일부 예외 있음"
+          ],
+          "howToApply": [
+            "대부분 자동 지급 (신청 불필요) — 10~11월 편지 발송",
+            "자동 지급 대상이 아니면 DWP에 전화·우편으로 신청",
+            "스코틀랜드는 별도 'Pension Age Winter Heating Payment' 운영"
+          ],
+          "applyPeriod": "2026/27 지급분 자동 지급 (올해 지급 시기 지남)",
+          "status": "closed",
+          "statusNote": "2026/27 지급 대상자 안내·지급이 2026년 10~12월에 진행됐습니다. 다음 겨울 일정은 GOV.UK 공지 확인.",
+          "officialUrl": "https://www.gov.uk/winter-fuel-payment",
+          "applyUrl": "https://www.gov.uk/winter-fuel-payment/how-to-claim",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Winter Fuel Payment", "heating allowance", "winter", "난방비", "노인", "UK", "영국"]
+        },
+        {
+          "id": "gb-warm-home-discount",
+          "title": "웜 홈 디스카운트 (Warm Home Discount) — 전기요금 £150 할인",
+          "titleLocal": "Warm Home Discount",
+          "org": "Department for Energy Security and Net Zero · 에너지 공급사",
+          "category": "housing",
+          "audience": ["low-income", "senior", "disabled", "parent"],
+          "benefitShort": "전기요금 £150 할인 (2026/27)",
+          "benefitDetail": "자격을 갖춘 가구의 전기요금에서 £150을 한 번에 할인해 줍니다. 잉글랜드·웨일스는 2026년 8월 23일 기준 공급사가 참여하고, Universal Credit·Housing Benefit·소득기반 ESA·Pension Credit 중 하나를 받고 전기요금 고지서에 이름이 있으면 'core group'입니다. 대부분 자동 적용되며, 추가 정보가 필요하면 2027년 2월 26일까지 헬프라인에 연락해야 합니다.",
+          "summary": "저소득 가구의 겨울 전기요금을 £150 깎아 주는 제도입니다. 복지급여를 받으면 편지가 오고, 대부분 따로 신청하지 않아도 공급사가 자동으로 할인합니다.",
+          "eligibility": [
+            "2026년 8월 23일 기준 참여 에너지 공급사 고객",
+            "본인 또는 파트너가 Universal Credit, Housing Benefit, 소득기반 ESA, Pension Credit 중 하나 수급",
+            "본인(또는 파트너) 이름이 전기요금 고지서에 있을 것",
+            "잉글랜드·웨일스(스코틀랜드는 별도 규정, 북아일랜드는 Affordable Warmth)"
+          ],
+          "howToApply": [
+            "대부분 자동 적용 — 2026년 10월 말~2027년 1월 초 편지 확인",
+            "정보가 부족하면 2027.2.26까지 Warm Home Discount 헬프라인에 전화",
+            "공급사가 2027.3.31까지 전기요금에 할인 적용"
+          ],
+          "applyPeriod": "2026/27 제도 진행 중 (추가 정보 마감 2027.2.26)",
+          "status": "open",
+          "statusNote": "",
+          "officialUrl": "https://www.gov.uk/the-warm-home-discount-scheme",
+          "applyUrl": "https://www.gov.uk/the-warm-home-discount-scheme/if-you-live-in-england-and-wales",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Warm Home Discount", "energy bill", "electricity discount", "전기요금", "난방", "UK", "영국"]
+        },
+        {
+          "id": "gb-carers-allowance",
+          "title": "돌봄수당 (Carer's Allowance)",
+          "titleLocal": "Carer's Allowance",
+          "org": "Department for Work and Pensions (DWP)",
+          "category": "senior",
+          "audience": ["carer", "low-income"],
+          "benefitShort": "2026/27 주 £86.45 · 주 35시간 이상 돌봄 시",
+          "benefitDetail": "2026/27 주간 £86.45(2025/26 £83.30에서 인상). 돌봄을 받는 사람이 특정 장애·건강 급여를 받고, 본인이 주 35시간 이상 돌보며, 세후 주 수입이 £204 이하여야 합니다. Carer's Allowance를 받으면 자동으로 국민보험 크레딧과 Pension Credit 가산(주 £48.15) 등이 따라올 수 있습니다.",
+          "summary": "아픈 가족·지인을 정기적으로 돌보는 사람에게 주는 주간 수당입니다. 별도 신청이 필요하고, 다른 급여와 겹치면 조정됩니다.",
+          "eligibility": [
+            "16세 이상이며 영국 거주",
+            "주 35시간 이상 돌봄 제공",
+            "돌봄 대상자가 Personal Independence Payment(Daily Living), Disability Living Allowance(중·고등급) 등 특정 급여 수급",
+            "세후 주 수입 £204 이하(2026/27)"
+          ],
+          "howToApply": [
+            "GOV.UK에서 온라인 신청 또는 Carer's Allowance Unit에 우편 신청",
+            "돌봄 대상자·본인 소득 정보 제공",
+            "다른 급여를 함께 받으면 중복 지급 여부 DWP가 조정"
+          ],
+          "applyPeriod": "상시 신청",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.gov.uk/carers-allowance",
+          "applyUrl": "https://www.gov.uk/carers-allowance/how-to-claim",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Carer's Allowance", "carer", "caregiver", "돌봄수당", "간병", "UK", "영국"]
+        },
+        {
+          "id": "gb-attendance-allowance",
+          "title": "요양수당 (Attendance Allowance)",
+          "titleLocal": "Attendance Allowance",
+          "org": "Department for Work and Pensions (DWP)",
+          "category": "senior",
+          "audience": ["senior", "disabled", "carer"],
+          "benefitShort": "2026/27 주 £76.70(기본) · £114.60(상위)",
+          "benefitDetail": "주간 지급액: 기본급 £76.70, 상위급 £114.60(2026/27). 비소득심사(non-means-tested) 급여로 소득·저축과 무관하게 받습니다. 받으면 Pension Credit·Housing Benefit·Council Tax Reduction이 추가로 늘 수 있습니다.",
+          "summary": "국가연금 연령 이상으로 신체적·정신적 도움이 필요한 사람에게 주는 비과세 수당입니다. 돌봄 비용을 충당하도록 매주 지급합니다.",
+          "eligibility": [
+            "국가연금 연령 이상",
+            "신체적 또는 정신적 장애·질병으로 감독·도움이 필요(최소 6개월 지속)",
+            "기본급: 낮에 자주 도움이 필요하거나 밤에 감독 필요 / 상위급: 낮과 밤 모두 도움이 필요",
+            "소득·저축 심사 없음"
+          ],
+          "howToApply": [
+            "GOV.UK에서 신청서(AA1) 다운로드 후 우편 또는 전화 신청",
+            "질환·도움 필요 정도를 상세히 기재",
+            "결정 전에 의료평가(전화·방문)가 있을 수 있음"
+          ],
+          "applyPeriod": "상시 신청",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.gov.uk/attendance-allowance/what-youll-get",
+          "applyUrl": "https://www.gov.uk/attendance-allowance/how-to-claim",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Attendance Allowance", "disability benefit", "pensioners", "요양수당", "장애", "노인", "UK", "영국"]
+        },
+        {
+          "id": "gb-free-childcare",
+          "title": "맞벌이 무료 보육 (30시간) · 세금 면제 보육 (Tax-Free Childcare)",
+          "titleLocal": "Free Childcare for Working Parents / Tax-Free Childcare",
+          "org": "HM Revenue & Customs (HMRC) · Department for Education",
+          "category": "family",
+          "audience": ["parent", "worker"],
+          "benefitShort": "주 30시간 무료 보육(9개월~4세) · 보육비 20% 정부 지원",
+          "benefitDetail": "맞벌이 부모는 자녀가 9개월~4세일 때 연 38주 동안 주 30시간 무료 보육(잉글랜드)을 받습니다. Tax-Free Childcare는 보육비를 넣으면 정부가 20%를 보태 주며 자녀당 연 최대 £2,000(장애아 £4,000)입니다. 부모 각각 조정 순소득 £100,000 이하여야 합니다.",
+          "summary": "영국에서 일하는 부모의 보육비 부담을 덜어 주는 두 가지 제도입니다. 30시간 무료 보육과 Tax-Free Childcare를 함께 쓸 수 있습니다.",
+          "eligibility": [
+            "자녀 연령: 30시간 무료 보육은 9개월~4세(잉글랜드) / Tax-Free Childcare는 11세(장애아 16세)까지",
+            "부모 모두 일하거나 일할 예정(자영업 포함)",
+            "3개월간 예상 소득이 21세 이상 주 약 £203.36(3개월 £2,643.68) 이상",
+            "부모 각각 조정 순소득 £100,000 이하"
+          ],
+          "howToApply": [
+            "GOV.UK 또는 HMRC 앱에서 계정을 만들고 자녀 등록",
+            "3개월마다 자격 재확인(소득 정보 갱신)",
+            "보육기관에 보육 코드 제시 · Tax-Free Childcare 계정에 보육비 입금"
+          ],
+          "applyPeriod": "상시 신청 (3개월마다 재확인)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.gov.uk/free-childcare-if-working/check-youre-eligible",
+          "applyUrl": "https://www.gov.uk/tax-free-childcare",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["free childcare", "30 hours", "Tax-Free Childcare", "childcare", "무료 보육", "보육비", "UK", "영국"]
+        },
+        {
+          "id": "gb-employment-allowance",
+          "title": "고용주 보험료 공제 (Employment Allowance)",
+          "titleLocal": "Employment Allowance",
+          "org": "HM Revenue & Customs (HMRC)",
+          "category": "business",
+          "audience": ["small-business"],
+          "benefitShort": "2026/27 연 £10,500 고용주 국민보험료 공제",
+          "benefitDetail": "자격을 갖춘 고용주는 연간 고용주 국민보험료(Employer National Insurance) 납부액에서 최대 £10,500을 공제받을 수 있습니다(2026/27). 단독 이사(sole director)이자 유일한 직원인 회사는 대상이 아닙니다.",
+          "summary": "직원을 고용한 작은 사업체의 고용주 보험료 부담을 줄여 주는 공제입니다. 급여 프로그램에서 한 번만 청구하면 매년 자동 적용됩니다.",
+          "eligibility": [
+            "고용주 국민보험료를 납부하는 자격 있는 사업체",
+            "급여 지급 명세(Payroll)에서 고용주 NI를 신고",
+            "단독 이사 1명만 있는 회사 등 일부 제외",
+            "2026/27 공제 한도 £10,500을 넘는 국민보험료가 있어야 실제 절감"
+          ],
+          "howToApply": [
+            "급여 소프트웨어에서 'Employment Allowance' 항목을 체크",
+            "HMRC에 EPS(Employer Payment Summary)로 청구",
+            "한 번 청구하면 다음 해에도 계속 적용(변동 시 재신고)"
+          ],
+          "applyPeriod": "상시 (매 회계연도 4월 6일~다음 4월 5일)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.gov.uk/employment-allowance",
+          "applyUrl": "https://www.gov.uk/employment-allowance",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Employment Allowance", "employer NI", "small business", "고용주", "사업자", "UK", "영국"]
+        },
+        {
+          "id": "gb-marriage-allowance",
+          "title": "혼인 공제 (Marriage Allowance) · Rent a Room",
+          "titleLocal": "Marriage Allowance / Rent a Room Scheme",
+          "org": "HM Revenue & Customs (HMRC)",
+          "category": "tax",
+          "audience": ["worker", "homeowner", "renter"],
+          "benefitShort": "£1,260 인적공제 양도로 최대 £252 세금 절감 · Rent a Room 연 £7,500 비과세",
+          "benefitDetail": "Marriage Allowance는 배우자·시민동반자 중 한 명이 소득이 적어 쓰지 않은 인적공제 £1,260을 다른 한 명에게 양도하는 제도로, 최대 £252의 세금을 줄여 줍니다. Rent a Room은 집에 세입자를 들여 받는 임대료 중 연 £7,500(공동 임대는 £3,750)까지 비과세입니다.",
+          "summary": "결혼한 부부와 집 한 칸을 빌려주는 사람이 활용할 수 있는 비과세·세액 절감 제도입니다. 두 제도 모두 소급 신청이 가능한 부분이 있으니 HMRC 안내를 확인하세요.",
+          "eligibility": [
+            "Marriage Allowance: 결혼 또는 시민동반자 관계, 한쪽의 소득이 인적공제 이하이고 받는 쪽이 고세율·추가세율 대상이 아닐 것",
+            "Rent a Room: 자기 집의 가구·방을 임대해 연 £7,500 이하의 임대료를 받을 것(공동 소유는 £3,750)",
+            "영국 납세자(스코틀랜드 세율 차이 있음)"
+          ],
+          "howToApply": [
+            "Marriage Allowance: GOV.UK에서 온라인 신청 (HMRC 계정 또는 양식)",
+            "Rent a Room: 별도 신청 없이 세금 신고 때 £7,500 비과세(Rent a Room) 또는 간편 경비공제 중 선택",
+            "최대 4개 과세연도 소급 청구 가능(조건 충족 시)"
+          ],
+          "applyPeriod": "상시 신청",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.gov.uk/marriage-allowance",
+          "applyUrl": "https://www.gov.uk/rent-room-in-your-home",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "200",
+          "keywords": ["Marriage Allowance", "Rent a Room", "tax allowance", "세금", "혼인공제", "UK", "영국"]
+        }
+      ]
+    },
+    {
+      "code": "AU",
+      "slug": "au",
+      "flag": "🇦🇺",
+      "nameKo": "호주",
+      "nameEn": "Australia",
+      "nameLocal": "Australia",
+      "language": "en",
+      "currency": "AUD",
+      "officialDomainSuffixes": [".gov.au"],
+      "portals": [
+        { "name": "Services Australia", "url": "https://www.servicesaustralia.gov.au", "desc": "Centrelink 급여·연금·가족지원" },
+        { "name": "myGov", "url": "https://my.gov.au", "desc": "ATO·Centrelink 연결 통합 계정" },
+        { "name": "Australian Taxation Office (ATO)", "url": "https://www.ato.gov.au", "desc": "myTax 세금 신고·세액상계" },
+        { "name": "energy.gov.au", "url": "https://www.energy.gov.au", "desc": "에너지 지원·배터리 프로그램" }
+      ],
+      "chips": [
+        "How much Age Pension can I get?",
+        "What is the JobSeeker rate in 2026?",
+        "Is my family eligible for Child Care Subsidy?"
+      ],
+      "note": "호주는 연방정부(Services Australia·ATO) 급여와 주(州)·테리토리 정부 혜택이 나뉩니다. 여기에는 연방 혜택만 담았고, 전기·교통·주거 보조금 등은 주 정부 사이트를 확인하세요. 연방 Energy Bill Relief Fund는 2025년 12월 31일 종료되었습니다.",
+      "programs": [
+        {
+          "id": "au-age-pension",
+          "title": "노령연금 (Age Pension)",
+          "titleLocal": "Age Pension",
+          "org": "Services Australia (Centrelink)",
+          "category": "senior",
+          "audience": ["senior", "low-income"],
+          "benefitShort": "2026.9.20 기준 최대 격주 $1,237.70(단독) · 커플 각 $933.00",
+          "benefitDetail": "2026년 9월 20일 인상 기준 격주 최대액(연금보충·에너지보충 포함): 단독 $1,237.70, 커플 각 $933.00(합계 $1,866.00). 소득·자산 심사(income and assets tests) 결과에 따라 금액이 줄어듭니다.",
+          "summary": "67세 이상 호주 거주자에게 주는 기본 노후 소득 보장 연금입니다. 10년 이상 호주 거주 요건과 소득·자산 기준을 충족해야 합니다.",
+          "eligibility": [
+            "67세 이상 (Age Pension age)",
+            "소득·자산 기준 이하 (소득·자산 심사 동시 적용, 더 불리한 쪽으로 감액)",
+            "호주 거주자로 통상 10년 이상 거주(그중 5년은 연속)",
+            "신청 당일 호주에 거주"
+          ],
+          "howToApply": [
+            "myGov 계정에 연결된 Centrelink 온라인 또는 Services Australia 전화·지사에서 신청",
+            "신분증·소득·자산·은행 계좌 정보 제출",
+            "승인 시 격주 지급 (에너지보충금 등 자동 포함)"
+          ],
+          "applyPeriod": "상시 신청 (만 67세가 되기 전에 미리 신청 가능)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.servicesaustralia.gov.au/age-pension",
+          "applyUrl": "https://www.servicesaustralia.gov.au/how-to-claim-age-pension?context=22526",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "검색·웹열람 확인(직접 curl 타임아웃)",
+          "keywords": ["Age Pension", "pension", "retirement", "노령연금", "연금", "호주", "Australia"]
+        },
+        {
+          "id": "au-jobseeker",
+          "title": "구직수당 (JobSeeker Payment)",
+          "titleLocal": "JobSeeker Payment",
+          "org": "Services Australia (Centrelink)",
+          "category": "income",
+          "audience": ["unemployed", "worker", "low-income"],
+          "benefitShort": "2026.9.20 기준 격주 최대 $824.90(단독·자녀 없음)",
+          "benefitDetail": "2026년 9월 20일 기준 격주 최대액: 단독·자녀 없음 $824.90, 단독·부양자녀 있음 $883.30, 55세 이상 9개월 연속 수급 $883.30, 커플 각 $755.10. 에너지보충금 등이 추가될 수 있고, 소득에 따라 감액됩니다.",
+          "summary": "22세~노령연금 연령 사이로 일을 찾고 있거나 일할 능력이 제한된 사람에게 주는 격주 급여입니다. 상호의무(구직 활동) 요건을 지켜야 합니다.",
+          "eligibility": [
+            "22세 이상~Age Pension age 미만 (또는 일부 예외)",
+            "호주 거주자·체류 자격 요건",
+            "실직 상태이거나 일할 능력이 제한(partial capacity)·돌봄 책임으로 일할 수 없을 것",
+            "소득·자산 기준 충족, 상호의무(구직 활동·인터뷰) 이행"
+          ],
+          "howToApply": [
+            "myGov/Centrelink 온라인 또는 전화·지사에서 신청",
+            "신분증·소득·자산 증빙 제출, 고용 서비스 기관(Workforce Australia)에 연결",
+            "승인 후 격주 보고(reporting)와 구직 활동 제출"
+          ],
+          "applyPeriod": "상시 신청",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.servicesaustralia.gov.au/how-much-jobseeker-payment-you-can-get?context=51411",
+          "applyUrl": "https://www.servicesaustralia.gov.au/jobseeker-payment",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "검색 스니펫 확인(직접 curl 타임아웃)",
+          "keywords": ["JobSeeker", "unemployment", "Newstart", "Centrelink", "구직수당", "실업", "Australia", "호주"]
+        },
+        {
+          "id": "au-ftb-part-a",
+          "title": "가족세액혜택 Part A (Family Tax Benefit Part A)",
+          "titleLocal": "Family Tax Benefit (FTB) Part A",
+          "org": "Services Australia (Centrelink)",
+          "category": "family",
+          "audience": ["parent", "low-income"],
+          "benefitShort": "2026-27 자녀 1명당 격주 최대 $235.48(0~12세) · 연말 보충 최대 $970.90",
+          "benefitDetail": "2026-27 소득연도 기준 자녀 1명당 격주 최대액: 0~12세 $235.48, 13~15세(및 16~19세 학교 재학) $306.46. 기본액은 격주 $75.60. 연말 정산 시 자녀 1명당 최대 $970.90의 보충금(Supplement)이 추가됩니다.",
+          "summary": "자녀를 키우는 중·저소득 가구의 양육비를 돕는 격주 급여입니다. 소득과 자녀 나이에 따라 금액이 정해지고 연말 정산으로 보충금이 붙습니다.",
+          "eligibility": [
+            "자녀를 돌보고 있으며 호주 거주·체류 자격 요건 충족",
+            "자녀 예방접종·Healthy Start for School 요건 충족",
+            "가족 소득 추정치(adjusted taxable income) 기준 충족",
+            "한부모·재혼 등으로 자녀 양육비(Child Support)를 받으면 Maintenance Action Test 충족 필요"
+          ],
+          "howToApply": [
+            "myGov/Centrelink 온라인 또는 지사에서 신청",
+            "가족 소득 추정치 입력(매년 갱신)",
+            "연말 세금 신고 후 소득 정산으로 최종 금액·보충금 지급"
+          ],
+          "applyPeriod": "상시 신청",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.servicesaustralia.gov.au/family-tax-benefit-part-payment-rates?context=22151",
+          "applyUrl": "https://www.servicesaustralia.gov.au/family-tax-benefit",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "검색 스니펫 확인(직접 curl 타임아웃)",
+          "keywords": ["Family Tax Benefit", "FTB", "Part A", "children", "가족수당", "양육비", "Australia", "호주"]
+        },
+        {
+          "id": "au-rent-assistance",
+          "title": "임대료 보조 (Commonwealth Rent Assistance)",
+          "titleLocal": "Rent Assistance",
+          "org": "Services Australia (Centrelink)",
+          "category": "housing",
+          "audience": ["renter", "low-income", "senior", "parent"],
+          "benefitShort": "2026.9.20 기준 격주 최대 $223.80(단독) · FTB 수급 가구 최대 $263.06",
+          "benefitDetail": "2026년 9월 20일 기준 격주 최대 지급액: 단독 $223.80, 단독·셰어 $149.20, 커플 합산 $211.00. Family Tax Benefit Part A와 함께 받는 경우 자녀 1~2명 $263.06, 3명 이상 $297.36입니다. 임대료가 기준액을 넘는 부분의 75%를 지원합니다.",
+          "summary": "복지급여를 받으면서 민간 임대료를 내는 가구에 추가로 주는 격주 주거비 보조입니다. 별도 신청 없이 자격 급여 신청 때 함께 확인합니다.",
+          "eligibility": [
+            "Age Pension, JobSeeker, FTB Part A 등 적격 급여 수급자",
+            "민간 임대차 계약으로 임대료 지급 (공공주택·가족 거주는 제외)",
+            "격주 임대료가 최소 기준액 초과 (단독 $157.80 등)",
+            "자격 급여 신청·변경 시 임대료 정보 제출"
+          ],
+          "howToApply": [
+            "적격 급여를 신청할 때 임대차 계약·임대료 정보 제출",
+            "이미 급여를 받으면 Centrelink에 임대료 정보 업데이트",
+            "자격 급여에 자동으로 합산 지급"
+          ],
+          "applyPeriod": "상시 (자격 급여와 함께 신청)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.servicesaustralia.gov.au/how-much-rent-assistance-you-can-get",
+          "applyUrl": "https://www.servicesaustralia.gov.au/rent-assistance",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "검색 스니펫 확인(직접 curl 타임아웃)",
+          "keywords": ["Rent Assistance", "rent", "housing", "임대료 보조", "월세", "Australia", "호주"]
+        },
+        {
+          "id": "au-child-care-subsidy",
+          "title": "보육비 보조 (Child Care Subsidy)",
+          "titleLocal": "Child Care Subsidy (CCS)",
+          "org": "Services Australia · Department of Education",
+          "category": "family",
+          "audience": ["parent", "worker", "student"],
+          "benefitShort": "소득 $88,520 이하 보육비 90% 지원 · 2026년부터 최소 격주 72시간 보장",
+          "benefitDetail": "2026-27 소득연도 기준 가구 소득 $88,520 이하 90% 지원, $88,520 초과~$538,520 미만은 $5,000마다 1%씩 감소, $538,520 이상 0%. 2026년 1월 5일부터 '3 Day Guarantee'로 모든 CCS 대상 가구가 격주 최소 72시간(주 3일) 보조를 받고, 참여 요건을 충족하면 격주 100시간까지 받습니다. 지원율은 시간당 요금 상한(장기돌봄 $15.19 등)과 실제 요금 중 낮은 금액에 적용됩니다.",
+          "summary": "공인 어린이집·가정 보육 등을 이용하는 부모의 보육비를 정부가 직접 보육기관에 지급해 요금을 낮춰 주는 제도입니다.",
+          "eligibility": [
+            "자녀가 13세 이하(예외 있음), 승인된 보육기관 이용",
+            "자녀 예방접종 요건 등 충족",
+            "호주 거주·체류 자격 요건",
+            "가족 소득에 따라 보조율 결정 · 소득 추정치 매년 갱신"
+          ],
+          "howToApply": [
+            "myGov/Centrelink 온라인으로 CCS 신청, 자녀·소득 정보 입력",
+            "승인 후 보육기관에 CCS 면제 코드(Customer Reference Number) 제공",
+            "보육기관이 보조금을 차감하고 차액(gap fee)만 부모가 부담"
+          ],
+          "applyPeriod": "상시 신청 (자녀 등록 전 신청 권장)",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.servicesaustralia.gov.au/child-care-subsidy",
+          "applyUrl": "https://www.servicesaustralia.gov.au/child-care-subsidy",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "웹열람 확인(직접 curl 타임아웃)",
+          "keywords": ["Child Care Subsidy", "CCS", "childcare", "보육비", "어린이집", "Australia", "호주"]
+        },
+        {
+          "id": "au-lito",
+          "title": "저소득 세액상계 (Low Income Tax Offset, LITO) · 세금 환급",
+          "titleLocal": "Low Income Tax Offset (LITO)",
+          "org": "Australian Taxation Office (ATO)",
+          "category": "tax",
+          "audience": ["worker", "low-income", "student"],
+          "benefitShort": "과세소득 $66,667 이하 최대 $700 세액상계 · 신고만 하면 자동 적용",
+          "benefitDetail": "LITO는 과세소득 $37,500 이하일 때 최대 $700이고, $37,501~$45,000은 $1당 5센트, $45,001~$66,667은 $1당 1.5센트씩 줄어 $66,667 초과 시 0이 됩니다. 세금 신고(myTax)를 하면 ATO가 자동으로 적용하며, 환급 시 환급금과 함께 지급됩니다. 개인 소득세 신고 기한은 10월 31일(세무사 이용 시 연장 가능)입니다.",
+          "summary": "호주 거주 납세자가 세금 신고를 하면 자동으로 받는 저소득 세액상계입니다. $700는 환급형이 아니라 납부세액을 0원까지만 줄이고, 초과분은 환급되지 않습니다.",
+          "eligibility": [
+            "호주 세금 거주자",
+            "과세소득 $66,667 이하",
+            "세금 신고(개인 소득세 신고) 제출 — 별도 신청 불필요",
+            "원천징수된 세금이 있으면 환급으로 돌려받음"
+          ],
+          "howToApply": [
+            "myGov에 연결된 ATO에서 myTax로 세금 신고 제출 (7월 1일~10월 31일)",
+            "고용주·은행·정부 자료가 자동 입력(pre-fill)됨",
+            "신고 평가 후 2주 내 환급금 지급"
+          ],
+          "applyPeriod": "매년 7월 1일~10월 31일 (2026-27 소득연도 신고는 2027년 중)",
+          "status": "seasonal",
+          "statusNote": "",
+          "officialUrl": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/tax-offsets/low-income-tax-offset",
+          "applyUrl": "https://www.ato.gov.au/api/public/content/0-598a4f5d-b983-4576-8dc4-b99ab7833643",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "웹열람 확인(직접 curl 403)",
+          "keywords": ["LITO", "Low Income Tax Offset", "tax refund", "myTax", "환급", "세금", "Australia", "호주"]
+        },
+        {
+          "id": "au-sapto",
+          "title": "노인·연금수급자 세액상계 (SAPTO)",
+          "titleLocal": "Seniors and Pensioners Tax Offset (SAPTO)",
+          "org": "Australian Taxation Office (ATO)",
+          "category": "tax",
+          "audience": ["senior", "low-income"],
+          "benefitShort": "단독 최대 $2,230 · 커플 각 최대 $1,602 (2025-26 기준)",
+          "benefitDetail": "SAPTO 최대액(2025-26): 단독 $2,230, 커플 각 $1,602, 별거 커플 각 $2,040. 감액 시작 소득(shading-out)을 넘으면 $1당 12.5센트씩 줄어듭니다(2026-27부터 감액 시작 소득이 단독 $36,034, 커플 각 $31,847로 상향). SAPTO를 받으면 메디케어 부담금 저소득 기준도 완화됩니다.",
+          "summary": "노령연금 등 호주 정부 연금을 받거나 받을 수 있었던 고령 납세자의 세금을 줄여 주는 비환급 세액상계입니다. 배우자에게 쓰지 않은 금액을 양도할 수도 있습니다.",
+          "eligibility": [
+            "Age Pension, Carer Payment, Disability Support Pension 등 호주 정부 연금·수당 수급(또는 연금 연령으로 소득·자산 기준 때문에 못 받은 경우)",
+            "과세소득이 감액 시작 소득 이하(2025-26: 단독 $34,919, 커플 각 $30,994 등)",
+            "호주 세금 거주자",
+            "세금 신고 시 ATO가 자동 적용"
+          ],
+          "howToApply": [
+            "세금 신고(myTax) 제출 시 자동 계산",
+            "배우자와 모두 자격이 되면 세금 신고에서 미사용 금액 양도 가능",
+            "ATO 계산기로 사전 확인 가능"
+          ],
+          "applyPeriod": "매년 세금 신고 기간 (7월 1일~10월 31일)",
+          "status": "seasonal",
+          "statusNote": "",
+          "officialUrl": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/tax-offsets/seniors-and-pensioners-tax-offset",
+          "applyUrl": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/tax-offsets/seniors-and-pensioners-tax-offset",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "검색 스니펫 확인(직접 curl 403)",
+          "keywords": ["SAPTO", "Seniors and Pensioners Tax Offset", "senior tax offset", "노인", "세액상계", "Australia", "호주"]
+        },
+        {
+          "id": "au-help-repayment",
+          "title": "학자금 대출 상환 (HELP) — 2026-27 최소 상환 기준",
+          "titleLocal": "HELP / Study and training loan repayment",
+          "org": "Australian Taxation Office (ATO)",
+          "category": "work",
+          "audience": ["student", "worker"],
+          "benefitShort": "2026-27 상환 면제 소득 $69,528 이하 · 초과분 $1당 15센트",
+          "benefitDetail": "2026-27 소득연도 기준 HELP 등 학자금 대출 강제 상환은 상환소득 $69,528 이하면 0원입니다. $69,529~$129,717 구간은 초과분 $1당 15센트, $129,718~$186,050 구간은 $9,028 + 초과분 $1당 17센트, $186,051 이상은 상환소득의 10%입니다. 세금 신고 때 ATO가 자동 계산합니다.",
+          "summary": "HECS-HELP 등 호주 학자금 대출의 의무 상환 기준입니다. 세금 신고를 하면 ATO가 상환액을 계산해 세금에 합산하므로, 기준을 아는 것이 곧 현금 흐름 관리입니다.",
+          "eligibility": [
+            "HELP, VET Student Loan 등 호주 학자금 대출 보유",
+            "상환소득이 2026-27 최소 기준 $69,528 초과",
+            "세금 신고 제출 시 의무 상환액 자동 산정",
+            "자발적 상환은 언제든 가능(비환급), 6월 1일 전 상환 시 indexation 절감"
+          ],
+          "howToApply": [
+            "세금 신고(myTax) 제출 — ATO가 상환액을 자동 계산",
+            "고용주에게 HELP 부채 보유를 알려 PAYG 원천징수에 반영",
+            "indexation 전 자발적 상환으로 이자성 부담을 줄일 수 있음"
+          ],
+          "applyPeriod": "매년 세금 신고와 함께 정산",
+          "status": "always",
+          "statusNote": "",
+          "officialUrl": "https://www.ato.gov.au/tax-rates-and-codes/study-and-training-loan-minimum-repayment-income-and-rates",
+          "applyUrl": "https://www.ato.gov.au/tax-rates-and-codes/study-and-training-loan-minimum-repayment-income-and-rates",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "웹열람 확인(직접 curl 403)",
+          "keywords": ["HELP", "HECS", "student loan", "study loan repayment", "학자금", "대출 상환", "Australia", "호주"]
+        },
+        {
+          "id": "au-cheaper-home-batteries",
+          "title": "가정용 배터리 할인 (Cheaper Home Batteries Program)",
+          "titleLocal": "Cheaper Home Batteries Program",
+          "org": "Australian Government · Department of Climate Change, Energy, the Environment and Water",
+          "category": "housing",
+          "audience": ["homeowner", "small-business"],
+          "benefitShort": "태양광 연결 소형 배터리 설치비 약 30% 할인 (5~100kWh)",
+          "benefitDetail": "2025년 7월 1일부터 태양광(신규 또는 기존)이 있는 가정·소규모 사업장·지역단체가 5~100kWh 소형 배터리를 설치하면 설치비의 약 30%를 할인합니다. 할인은 소규모재생에너지제도(SRES)의 STC로 제공되고, 보통 설치업체가 선할인하거나 사후 리베이트로 지급합니다. STC는 사용 가능 용량 50kWh까지만 청구됩니다.",
+          "summary": "태양광 발전을 쓰는 집에 배터리를 달면 설치비 약 30%를 정부가 깎아 주는 제도입니다. 소비자가 직접 신청하지 않고, 인증 설치업체가 할인을 적용합니다.",
+          "eligibility": [
+            "신규 또는 기존 태양광시스템(100kW 미만 등 SRES 요건)과 연결된 배터리",
+            "배터리 명목용량 5kWh~100kWh",
+            "Clean Energy Council(CEC) 승인 배터리·인버터, SAA 인증 설치업체 시공",
+            "가상발전소(VPP) 참여 가능한 기술 요건 충족 등"
+          ],
+          "howToApply": [
+            "SAA 인증 설치업체·태양광 배터리 소매상에게 견적 요청",
+            "업체가 STC를 활용해 선할인 또는 설치 후 리베이트 지급",
+            "직접 청구하려면 REC Registry에서 STC 생성·거래"
+          ],
+          "applyPeriod": "2025.7.1~ 진행 중 (2027.3.1부터 제도 조정 예정)",
+          "status": "open",
+          "statusNote": "2026년 12월 11일 정부가 2027년 3월 1일부터 큰 용량 배터리 지원 축소를 발표했습니다.",
+          "officialUrl": "https://www.energy.gov.au/rebates/cheaper-home-batteries-program",
+          "applyUrl": "https://www.dcceew.gov.au/energy/programs/cheaper-home-batteries/eligibility-information",
+          "asOf": "2026-12-20",
+          "verifiedAt": "2026-12-20",
+          "httpCheck": "웹열람 확인(직접 curl 타임아웃)",
+          "keywords": ["battery rebate", "solar battery", "Cheaper Home Batteries", "배터리", "태양광", "에너지", "Australia", "호주"]
+        }
+      ]
+    }
+  ]
+}
