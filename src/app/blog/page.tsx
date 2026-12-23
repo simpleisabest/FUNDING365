@@ -18,6 +18,7 @@ export const metadata: Metadata = {
     description: "지원사업·세금·4대보험·연금을 디렉토리별로 정리한 실무 가이드",
     url: `${siteConfig.url}/blog`,
     locale: "ko_KR",
+    images: [{ url: "/icon-512.png", width: 512, height: 512, alt: "지원금365 블로그" }],
   },
 };
 
