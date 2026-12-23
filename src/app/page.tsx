@@ -31,6 +31,8 @@ import { GovNewsTeaser } from "@/components/gov-news-teaser";
 import { AiDiagnosisDialog } from "@/components/ai-diagnosis-dialog";
 import { SponsorBanner } from "@/components/sponsor/sponsor-banner";
 import { getDeadlineInfo } from "@/lib/dates";
+import { isOpen } from "@/lib/dates";
+import { CATEGORIES } from "@/lib/types";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -42,6 +44,80 @@ export const metadata: Metadata = {
 interface HomePageProps {
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }
+
+/** 홈 화면 자주 묻는 질문 — 아래 화면(FAQ 섹션)과 FAQPage 구조화 데이터가 같은 문장을 쓴다. */
+const HOME_FAQ: { q: string; a: string }[] = [
+  {
+    q: "지원금365는 무료인가요?",
+    a: "네. 회원가입도 결제도 없이 무료로 지원사업 공고를 찾아볼 수 있습니다. 이용료나 수수료를 받지 않고, 실제 지원 금액은 공고와 자격에 따라 달라집니다.",
+  },
+  {
+    q: "정부나 공공기관 공식 사이트인가요?",
+    a: "아닙니다. 지원금365는 흩어진 지원사업 공고를 한 곳에서 찾아볼 수 있게 정리해 보여 주는 민간 서비스입니다. 신청과 선정은 각 기관의 공고와 심사 기준을 따르며, 신청 전에 해당 기관 공고문을 확인해야 합니다.",
+  },
+  {
+    q: "회원가입해야 쓸 수 있나요?",
+    a: "아니요. 주소를 열면 회원가입 없이 바로 검색할 수 있습니다. 간편 알림만 성명과 휴대폰 번호 두 칸으로 신청하고, 입력한 조건은 이 브라우저에만 저장됩니다.",
+  },
+  {
+    q: "새 공고가 뜨면 어떻게 알려 주나요?",
+    a: "간편 알림을 등록하면 조건에 맞는 새 공고가 올라오거나 마감이 임박할 때 웹 푸시로 알려 드립니다. 브라우저 알림을 허용하면 별도 앱을 설치하지 않아도 받을 수 있습니다.",
+  },
+  {
+    q: "내가 받을 수 있는 지원금은 얼마인가요?",
+    a: "금액은 공고·자격·예산에 따라 달라서 미리 정할 수 없습니다. 지원금365는 지금 열린 실제 공고를 기준으로 내 조건에 맞는 지원사업을 찾아 주고, 금액은 각 공고문에서 확인하도록 안내합니다.",
+  },
+  {
+    q: "해외 지원금도 찾을 수 있나요?",
+    a: "네. 해외 지원금 찾기 메뉴에서 나라별 혜택과 지원제도를 따로 검색할 수 있습니다. 국내 지원사업은 홈 검색과 분야·지역 필터로 찾습니다.",
+  },
+];
+
+const HOME_HOWTO = {
+  name: "지원금365에서 내 조건에 맞는 지원금을 찾는 방법",
+  description: "지원사업을 검색하고, 간편 알림을 등록하고, 공고 원문에서 자격과 신청 방법을 확인하는 3단계입니다.",
+  steps: [
+    {
+      name: "지원사업 검색",
+      text: "홈 검색창에 키워드를 넣거나 지역·대상·분야 필터로 지금 열린 지원사업 공고를 찾습니다.",
+    },
+    {
+      name: "간편 알림 신청",
+      text: "성명과 휴대폰 번호 두 칸만 남기면 새 공고가 뜨거나 마감이 임박할 때 웹 푸시로 알려 드립니다.",
+    },
+    {
+      name: "공고 원문 확인 · 신청",
+      text: "마감일과 지원 내용을 확인한 뒤, 신청 전에 해당 기관의 공식 공고문에서 자격과 신청 방법을 확인합니다.",
+    },
+  ],
+} as const;
+
+const HOME_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "@id": `${siteConfig.url}/#faq`,
+      mainEntity: HOME_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.q,
+        acceptedAnswer: { "@type": "Answer", text: item.a },
+      })),
+    },
+    {
+      "@type": "HowTo",
+      "@id": `${siteConfig.url}/#howto`,
+      name: HOME_HOWTO.name,
+      description: HOME_HOWTO.description,
+      step: HOME_HOWTO.steps.map((step, index) => ({
+        "@type": "HowToStep",
+        position: index + 1,
+        name: step.name,
+        text: step.text,
+      })),
+    },
+  ],
+};
 
 const BLOG_CARDS = [
   {
@@ -90,9 +166,17 @@ export default async function HomePage({ searchParams }: HomePageProps) {
   }).length;
 
   const visibleItems = items.slice(0, 8);
+  const categoryRows = CATEGORIES.map((category) => ({
+    category,
+    count: collection.programs.filter((program) => program.category === category && isOpen(program, now)).length,
+  }));
 
   return (
     <div className="pb-[84px] md:pb-4">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(HOME_JSON_LD).replaceAll("<", "\\u003c") }}
+      />
       <div className="container-page pt-3 md:pt-6">
         {/* ── 히어로: 검색이 주인공 ───────────────────────────── */}
         <section
@@ -395,10 +479,73 @@ export default async function HomePage({ searchParams }: HomePageProps) {
         </div>
 
         <ConsultCta variant="banner" />
+
+        {/* ── 분야별 지원사업 비교표 + 자주 묻는 질문 (AEO·GEO 인용용, 2026-12-24 보강) ── */}
+        <section
+          id="home-faq"
+          aria-labelledby="home-faq-title"
+          className="card-toss mt-3 scroll-mt-20 p-5 md:p-6"
+        >
+          <p className="text-[11.5px] font-extrabold tracking-[0.12em] text-brand-strong">GUIDE</p>
+          <h2 id="home-faq-title" className="mt-2 text-[20px] leading-[1.35] font-extrabold text-fg md:text-[22px]">
+            분야별 지원사업 현황과 자주 묻는 질문
+          </h2>
+          <p className="mt-1 text-[13px] leading-relaxed text-muted">
+            지금 열려 있는 공고를 분야별로 센 실제 숫자입니다. 현재 전체 {total.toLocaleString("ko-KR")}건이 열려 있습니다.
+          </p>
+          <div className="mt-4 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full min-w-[560px] border-collapse text-left text-[12.5px]">
+              <caption className="sr-only">지원금365 분야별 열린 지원사업 수와 간단 설명</caption>
+              <thead>
+                <tr className="bg-surface-2 text-muted">
+                  <th scope="col" className="px-3.5 py-2.5 font-bold">분야</th>
+                  <th scope="col" className="px-3.5 py-2.5 font-bold">열린 공고</th>
+                  <th scope="col" className="px-3.5 py-2.5 font-bold">이런 지원사업입니다</th>
+                </tr>
+              </thead>
+              <tbody>
+                {categoryRows.map((row) => (
+                  <tr key={row.category} className="border-t border-line align-top">
+                    <th scope="row" className="whitespace-nowrap px-3.5 py-2.5 font-bold text-fg">
+                      {row.category}
+                    </th>
+                    <td className="whitespace-nowrap px-3.5 py-2.5 font-extrabold text-brand-strong tabular-nums">
+                      {row.count.toLocaleString("ko-KR")}건
+                    </td>
+                    <td className="px-3.5 py-2.5 text-muted [word-break:keep-all]">
+                      {CATEGORY_DESC[row.category]}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <h3 className="mt-7 text-[18px] font-extrabold text-fg">자주 묻는 질문</h3>
+          <div className="mt-3 grid gap-2.5 md:grid-cols-2">
+            {HOME_FAQ.map((item) => (
+              <div key={item.q} className="rounded-2xl bg-surface-2 p-4">
+                <h3 className="text-[15px] font-extrabold leading-snug text-fg [word-break:keep-all]">{item.q}</h3>
+                <p className="mt-1.5 text-[13px] leading-relaxed text-muted [word-break:keep-all]">{item.a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
       </div>
     </div>
   );
 }
+
+const CATEGORY_DESC: Record<(typeof CATEGORIES)[number], string> = {
+  "자금·융자": "정책자금, 융자, 보증, 이자 지원",
+  "사업화·창업": "창업 초기 사업화, 시제품, 판로 개척",
+  "R&D·기술": "기술 개발, 연구개발, 인증·특허",
+  "수출·판로": "수출 지원, 전시회, 판로·마케팅",
+  "인력·교육": "고용 지원금, 훈련, 인재 채용",
+  "컨설팅·멘토링": "경영·세무·회계 자문, 멘토링",
+  "시설·공간": "사업장 시설 개선, 공간·설비 지원",
+  "세무·회계": "세제 혜택, 회계·정산 지원",
+};
 
 function describeQuery(query: {
   region?: string;

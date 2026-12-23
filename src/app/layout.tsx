@@ -113,6 +113,16 @@ const structuredData = {
       url: siteConfig.url,
       email: siteConfig.company.email,
     },
+    {
+      "@type": "Service",
+      "@id": `${siteConfig.url}/#service`,
+      name: "지원금365 — 정부 지원금·지원사업 통합 검색",
+      serviceType: "정부·지자체·공공기관 지원사업 공고 통합 검색과 간편 알림",
+      description: siteConfig.description,
+      url: siteConfig.url,
+      provider: { "@id": `${siteConfig.url}/#organization` },
+      areaServed: { "@type": "Country", name: "대한민국" },
+    },
   ],
 };
 
