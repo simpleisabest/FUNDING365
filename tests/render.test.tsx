@@ -45,7 +45,7 @@ describe("마크업 렌더링", () => {
     expect(legalFooter).toContain("제2026-서울강서-3402호");
     // 2026-12-20 대표님 지시(`[#132980]`·`[#132995]`) — 푸터 최하단 `[편지] support@도메인` 한 줄로 통일
     expect(siteConfig.supportEmail).toBe("support@fund.bizaito.com");
-    expect(legalFooter).not.toContain("simpleisabest@gmail.com");
+    expect(legalFooter).not.toMatch(/@gmail\.com/i);
   });
 });
 

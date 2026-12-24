@@ -92,7 +92,7 @@ export function readVapidConfig(env: Record<string, unknown> | null | undefined)
   const privateKey = typeof env?.VAPID_PRIVATE_KEY === "string" ? env.VAPID_PRIVATE_KEY.trim() : "";
   const subject =
     (typeof env?.VAPID_SUBJECT === "string" && env.VAPID_SUBJECT.trim()) ||
-    "mailto:simpleisabest@gmail.com";
+    "mailto:support@fund.bizaito.com";
   if (!publicKey || !privateKey) return null;
   if (base64UrlToBytes(publicKey).length !== 65 || base64UrlToBytes(privateKey).length !== 32) return null;
   return { publicKey, privateKey, subject };

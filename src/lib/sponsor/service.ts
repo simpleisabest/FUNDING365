@@ -136,7 +136,7 @@ export async function placeBid(input: {
       ok: false,
       status: 503,
       code: "STORAGE_NOT_CONFIGURED",
-      message: "입찰 저장소가 아직 연결되지 않았습니다. 광고 문의는 simpleisabest@gmail.com 으로 보내 주세요.",
+      message: "입찰 저장소가 아직 연결되지 않았습니다. 광고 문의는 support@fund.bizaito.com 으로 보내 주세요.",
     };
   }
 
@@ -153,7 +153,7 @@ export async function placeBid(input: {
       ok: false,
       status: 503,
       code: "STORAGE_NOT_CONFIGURED",
-      message: "입찰 저장소가 아직 연결되지 않았습니다. 광고 문의는 simpleisabest@gmail.com 으로 보내 주세요.",
+      message: "입찰 저장소가 아직 연결되지 않았습니다. 광고 문의는 support@fund.bizaito.com 으로 보내 주세요.",
     };
   }
   const ranked = rankBids(bids, context.slot.reservePriceKrw);
@@ -192,7 +192,7 @@ export async function placeBid(input: {
       ok: false,
       status: 503,
       code: "STORAGE_ERROR",
-      message: "입찰을 저장하지 못했습니다. 잠시 후 다시 시도하시고, 계속되면 simpleisabest@gmail.com 으로 알려 주세요.",
+      message: "입찰을 저장하지 못했습니다. 잠시 후 다시 시도하시고, 계속되면 support@fund.bizaito.com 으로 알려 주세요.",
     };
   }
 

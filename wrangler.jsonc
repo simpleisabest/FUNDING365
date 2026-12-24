@@ -22,7 +22,7 @@
   // 웹 푸시 VAPID 공개값 (비밀값 VAPID_PRIVATE_KEY·PUSH_BROADCAST_SECRET·ALERT_HASH_SALT 는 wrangler secret)
   "vars": {
     "VAPID_PUBLIC_KEY": "BBTDnJmwzqKMReyzW6vg_6tDx7eHzTDS-Sd0tF0Ux6-__8KYI1fcqFmyL1MemkNMERMWipKPEVkqNE940F86RCc",
-    "VAPID_SUBJECT": "mailto:simpleisabest@gmail.com"
+    "VAPID_SUBJECT": "mailto:support@fund.bizaito.com"
   },
   "routes": [
     {

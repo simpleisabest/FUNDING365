@@ -37,7 +37,7 @@ export const OUTPUT_PATH = path.join(ROOT, "src", "data", "gov-radar.json");
 export const PUBLIC_PATH = path.join(ROOT, "public", "gov-radar.json");
 export const FUNDING_RADAR_PATH = path.join(ROOT, "src", "data", "funding-radar.json");
 
-const USER_AGENT = "Funding365-GovRadar/1.0 (+https://fund.bizaito.com; contact simpleisabest@gmail.com)";
+const USER_AGENT = "Funding365-GovRadar/1.0 (+https://fund.bizaito.com; contact support@fund.bizaito.com)";
 const CTA = {
   url: "https://autoaction.site",
   label: "내 사업 홍보·자동화 상담 보기",

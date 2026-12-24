@@ -17,7 +17,7 @@ export const siteConfig = {
     ceo: "유광호",
     businessNumber: "496-11-03655",
     mailOrderNumber: "제2026-서울강서-3402호",
-    email: "simpleisabest@gmail.com",
+    email: "support@fund.bizaito.com",
     phone: "0507-0179-3889",
     phoneHref: "tel:050701793889",
   },

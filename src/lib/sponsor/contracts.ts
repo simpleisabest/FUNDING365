@@ -12,7 +12,7 @@
 export const SITE_NAME = "지원금365";
 
 /** 스폰서 문의·이의 접수 메일. */
-export const SITE_CONTACT_EMAIL = "simpleisabest@gmail.com";
+export const SITE_CONTACT_EMAIL = "support@fund.bizaito.com";
 
 /** 계약 기간. 이번 단계는 1개월 단위만 다룬다. */
 export const SPONSOR_TERM_MONTHS = 1;

@@ -241,7 +241,7 @@ export function SponsorLive({ slot, initialBoard, initialMy, initialServerNow, d
         {!durable ? (
           <p className="mt-4 rounded-2xl bg-warning/14 p-3 text-[12.5px] leading-relaxed text-warning">
             지금은 미리보기 모드입니다. 입찰 저장소(Postgres)가 연결되면 이 화면에서 바로 접수됩니다. 그 전에는
-            simpleisabest@gmail.com 으로 문의해 주세요.
+            support@fund.bizaito.com 으로 문의해 주세요.
           </p>
         ) : null}
 

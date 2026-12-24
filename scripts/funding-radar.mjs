@@ -32,7 +32,7 @@ const BASE = "https://www.bizinfo.go.kr";
 const LIST_PATH = "/sii/siia/selectSIIA200View.do";
 const DETAIL_PATH = "/sii/siia/selectSIIA200Detail.do";
 const USER_AGENT =
-  "FUNDING365-Radar/1.0 (+https://fund.bizaito.com; contact simpleisabest@gmail.com)";
+  "FUNDING365-Radar/1.0 (+https://fund.bizaito.com; contact support@fund.bizaito.com)";
 
 export const CATEGORIES = [
   "자금·융자",

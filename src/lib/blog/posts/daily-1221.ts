@@ -171,7 +171,7 @@ export const DAILY_1221_POSTS: BlogPost[] = [
           "무료 홈페이지·검색 100점 진단 — https://seo100point.com",
           "매일 검색 유입 글을 자동으로 발행하는 오토액션 — https://autoaction.site",
           "매일 AI 이야기를 나누는 당근 모임 ‘AI·ChatGPT·Codex·Claude’ — https://www.daangn.com/kr/group/791226/",
-          "지원금365 문의 — asizio@naver.com"
+          "지원금365 문의 — support@fund.bizaito.com"
         ]
       }
     ],

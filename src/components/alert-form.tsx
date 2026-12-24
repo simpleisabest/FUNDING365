@@ -167,8 +167,8 @@ export function AlertForm({ formId, source, onSuccess }: AlertFormProps) {
         <p className="text-xs leading-relaxed text-muted">
           카카오 알림톡 발송은 채널 연동 준비 중입니다. 연동이 끝나면 새 공고를 순차적으로
           보내드립니다. 수신을 원치 않으시면 {""}
-          <a className="underline underline-offset-2" href="mailto:simpleisabest@gmail.com">
-            simpleisabest@gmail.com
+          <a className="underline underline-offset-2" href="mailto:support@fund.bizaito.com">
+            support@fund.bizaito.com
           </a>
           으로 알려 주세요.
         </p>

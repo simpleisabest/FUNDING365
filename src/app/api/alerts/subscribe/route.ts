@@ -93,7 +93,7 @@ export async function POST(request: Request) {
         error: {
           code: "storage_unavailable",
           message:
-            "지금은 알림 신청을 저장할 수 없어요. 잠시 후 다시 시도하시거나 이메일(simpleisabest@gmail.com)로 문의해 주세요.",
+            "지금은 알림 신청을 저장할 수 없어요. 잠시 후 다시 시도하시거나 이메일(support@fund.bizaito.com)로 문의해 주세요.",
         },
       },
       { status: 503 },

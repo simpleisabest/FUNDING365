@@ -298,8 +298,8 @@ export function QuickAlertForm({ formId, source, onSuccess }: QuickAlertFormProp
 
         <p className="text-[12.5px] leading-relaxed text-muted">
           수신을 원치 않으시면 언제든{" "}
-          <a className="underline underline-offset-2" href="mailto:simpleisabest@gmail.com">
-            simpleisabest@gmail.com
+          <a className="underline underline-offset-2" href="mailto:support@fund.bizaito.com">
+            support@fund.bizaito.com
           </a>
           으로 알려 주세요. 번호는 알림 발송 목적으로만 보관합니다.
         </p>
