@@ -494,13 +494,13 @@ export default async function HomePage({ searchParams }: HomePageProps) {
             지금 열려 있는 공고를 분야별로 센 실제 숫자입니다. 현재 전체 {total.toLocaleString("ko-KR")}건이 열려 있습니다.
           </p>
           <div className="mt-4 overflow-x-auto rounded-2xl border border-line">
-            <table className="w-full min-w-[560px] border-collapse text-left text-[12.5px]">
+            <table className="w-full border-collapse text-left text-[12.5px]">
               <caption className="sr-only">지원금365 분야별 열린 지원사업 수와 간단 설명</caption>
               <thead>
-                <tr className="bg-surface-2 text-muted">
+                <tr className="bg-surface-2 text-body">
                   <th scope="col" className="px-3.5 py-2.5 font-bold">분야</th>
-                  <th scope="col" className="px-3.5 py-2.5 font-bold">열린 공고</th>
-                  <th scope="col" className="px-3.5 py-2.5 font-bold">이런 지원사업입니다</th>
+                  <th scope="col" className="whitespace-nowrap px-3.5 py-2.5 font-bold">열린 공고</th>
+                  <th scope="col" className="hidden px-3.5 py-2.5 font-bold sm:table-cell">이런 지원사업입니다</th>
                 </tr>
               </thead>
               <tbody>
@@ -512,7 +512,7 @@ export default async function HomePage({ searchParams }: HomePageProps) {
                     <td className="whitespace-nowrap px-3.5 py-2.5 font-extrabold text-brand-strong tabular-nums">
                       {row.count.toLocaleString("ko-KR")}건
                     </td>
-                    <td className="px-3.5 py-2.5 text-muted [word-break:keep-all]">
+                    <td className="hidden px-3.5 py-2.5 text-muted [word-break:keep-all] sm:table-cell">
                       {CATEGORY_DESC[row.category]}
                     </td>
                   </tr>
