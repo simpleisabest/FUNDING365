@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { CategoryTabs } from "@/components/blog/category-tabs";
+import { CategoryGuide } from "@/components/blog/category-guide";
 import { PostCard } from "@/components/blog/post-card";
 import { SiteNetwork } from "@/components/blog/site-network";
 import { BLOG_CATEGORIES, categoriesInGroup, type BlogCategory } from "@/lib/blog/categories";
@@ -22,11 +23,13 @@ export function categoryMetadata(category: BlogCategory): Metadata {
       description: category.description,
       url,
       locale: "ko_KR",
+      images: [{ url: "/icon-512.png", width: 512, height: 512, alt: siteConfig.name }],
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title,
       description: category.description,
+      images: ["/icon-512.png"],
     },
   };
 }
@@ -185,6 +188,8 @@ export function CategoryHub({ category }: { category: BlogCategory }) {
         <div className="mt-3">
           <SiteNetwork tone="category" />
         </div>
+
+        <CategoryGuide category={category} posts={posts} />
 
         <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
           <Link
