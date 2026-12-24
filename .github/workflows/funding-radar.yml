@@ -1,0 +1,49 @@
+name: funding-radar
+
+# 0원 지원금·정부소식 레이더 — 기업마당 공개 공고와 정부·국세청·공공기관 소식을
+# 하루 한 번 수집해 스냅샷을 갱신한다. 인증키·유료 API·DB가 필요 없다.
+# 스크립트가 만든 JSON을 커밋하면 Workers Builds(funding365)가 무료로 빌드·배포한다.
+on:
+  schedule:
+    # 06:10 KST (21:10 UTC)
+    - cron: "10 21 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: funding-radar
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: 저장소 가져오기
+        uses: actions/checkout@v4
+
+      - name: Node 설정
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: 공개 공고 수집 (기업마당)
+        run: node scripts/funding-radar.mjs --pages=5 --details=75
+
+      - name: 정부·국세청·공공기관 소식 수집
+        # funding-radar.json의 기업마당 공고를 재사용하므로 반드시 그 다음에 실행한다.
+        run: node scripts/gov-radar.mjs
+
+      - name: 스냅샷 커밋
+        run: |
+          if git diff --quiet -- src/data/funding-radar.json src/data/gov-radar.json public/gov-radar.json; then
+            echo "변경된 공고·소식이 없습니다."
+            exit 0
+          fi
+          git config user.name "funding365-radar"
+          git config user.email "actions@users.noreply.github.com"
+          git add src/data/funding-radar.json src/data/gov-radar.json public/gov-radar.json
+          git commit -m "chore(radar): 공개 공고·정부 소식 스냅샷 자동 갱신"
+          git push
