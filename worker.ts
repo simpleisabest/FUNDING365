@@ -52,7 +52,7 @@ export default {
       // 공고 마감·상태가 자주 바뀌므로 신선도는 30분.
       freshSeconds: 1800,
       staleSeconds: 86400,
-      cacheHost: 'https://funding365.edge-cache.invalid/v2-20261224f',
+      cacheHost: 'https://funding365.edge-cache.invalid/v2-20261226a',
     }),
   ),
 };
