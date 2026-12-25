@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Newspaper } from "lucide-react";
+import { AeoGuide } from "@/components/aeo-guide";
 import { CategoryTabs } from "@/components/blog/category-tabs";
 import { PostCard } from "@/components/blog/post-card";
 import { SiteNetwork } from "@/components/blog/site-network";
@@ -25,6 +26,11 @@ export const metadata: Metadata = {
 export default function BlogIndexPage() {
   const posts = getAllPosts();
   const base = siteConfig.url.replace(/\/$/, "");
+  const groupRows = BLOG_CATEGORY_GROUPS.map((group) => {
+    const categories = BLOG_CATEGORIES.filter((category) => category.group === group);
+    const count = categories.reduce((sum, category) => sum + postsByCategory(category.slug).length, 0);
+    return [group, `${categories.length}개`, `${count}편`];
+  });
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -148,6 +154,62 @@ export default function BlogIndexPage() {
         <div className="mt-3">
           <SiteNetwork />
         </div>
+
+        <AeoGuide
+          id="blog-faq"
+          title="지원금365 블로그 자주 묻는 질문"
+          lead="디렉토리별 가이드를 어떤 순서로 읽으면 좋은지 자주 묻는 질문으로 정리했습니다."
+          faqs={[
+            {
+              q: "지원금365 블로그에서는 어떤 내용을 다루나요?",
+              a: "소상공인·개인사업자를 위한 지원사업 공고 읽는 법부터 세금·환급, 정책자금·대출, 4대보험·고용, 연금·복지, 주거·청년·시니어·육아까지 20개 디렉토리로 나눠 실무 가이드를 올립니다.",
+            },
+            {
+              q: "글은 얼마나 자주 올라오나요?",
+              a: `새 공고와 제도가 바뀔 때마다 디렉토리별로 추가하며, 지금까지 ${posts.length}편이 올라와 있습니다. 각 글에는 기준일과 출처를 적어 언제 기준인지 확인할 수 있습니다.`,
+            },
+            {
+              q: "처음 방문했다면 어떤 글부터 읽으면 좋나요?",
+              a: "내 상황(지역·대상·분야)을 먼저 정하고, 자격·서류 확인과 마감·일정 관리 디렉토리부터 읽는 순서를 권합니다. 글을 다 읽은 뒤에는 매칭 페이지에서 내 조건에 맞는 지원사업을 확인해 보세요.",
+            },
+            {
+              q: "글에 적힌 금액과 마감일은 그대로 믿어도 되나요?",
+              a: "아니요. 금액과 마감일은 공고 시점 기준이라 개정이나 예산 소진으로 달라질 수 있습니다. 신청 전에는 반드시 주관기관의 공식 공고문과 안내를 확인하세요.",
+            },
+          ]}
+          table={{
+            caption: `지원금365 블로그 디렉토리 ${BLOG_CATEGORIES.length}곳 — 그룹별 디렉토리와 글 수`,
+            head: ["그룹", "디렉토리", "글"],
+            rows: groupRows,
+          }}
+          links={[
+            { href: "/match", label: "내 조건 맞는 지원사업 찾기" },
+            { href: "/blog/startup", label: "창업·소상공인 가이드" },
+            { href: "/blog/subsidy", label: "정부지원금 가이드" },
+            { href: "/news", label: "정부·국세청 실시간 소식" },
+            { href: "/about", label: "지원금365 서비스 안내" },
+          ]}
+          howto={{
+            name: "지원금365 블로그에서 내 지원사업 찾는 3단계",
+            description:
+              "내 상황을 정리하고, 디렉토리별 가이드를 읽은 뒤, 매칭 페이지에서 지원사업을 확인하는 순서입니다.",
+            steps: [
+              {
+                name: "내 조건 정리하기",
+                text: "지역, 대상(개인·소상공인·예비창업자), 관심 분야(지원금·세금·보험·연금)를 한 줄씩 적습니다.",
+              },
+              {
+                name: "디렉토리에서 가이드 읽기",
+                text: "자격·서류 확인, 마감·일정 관리처럼 내게 필요한 디렉토리의 글을 읽고 준비물을 메모합니다.",
+              },
+              {
+                name: "매칭 페이지에서 확인하기",
+                text: "내 조건에 맞는 지원사업을 확인하고, 갚지 않아도 되는 지원금과 갚아야 하는 융자를 구분해 봅니다.",
+              },
+            ],
+          }}
+          pageUrl={`${base}/blog`}
+        />
 
         <section className="card-toss mt-3 flex flex-wrap items-center justify-between gap-3 p-5">
           <p className="text-[13px] text-muted">

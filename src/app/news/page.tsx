@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight, CalendarDays, Landmark, Megaphone, Newspaper, Sparkles } from "lucide-react";
+import { AeoGuide } from "@/components/aeo-guide";
 import { filterGovItems, formatGovDate, getGovRadar, isGovRadarStale } from "@/lib/gov-radar";
 import { siteConfig } from "@/lib/site";
 
@@ -264,6 +265,68 @@ export default async function NewsPage({ searchParams }: NewsPageProps) {
             누리집에서 확인하세요.
           </p>
         </section>
+
+        <AeoGuide
+          id="news-faq"
+          title="정부·국세청 소식 자주 묻는 질문"
+          lead="이 페이지에 실린 소식을 어떻게 읽고 지원사업으로 이어 가는지 정리했습니다."
+          faqs={[
+            {
+              q: "정부·국세청 소식은 얼마나 자주 바뀌나요?",
+              a: `하루 한 번 정해진 시각에 국세청·대통령실·중소벤처기업부·대한민국 정책브리핑·서울특별시·기업마당의 공개 소식을 새로 모아 갱신합니다. 마지막 수집일(${formatGovDate(snapshot.fetchedAt)}) 기준 ${snapshot.stats.total.toLocaleString("ko-KR")}건을 ${okSources.length}곳 출처에서 정리했습니다.`,
+            },
+            {
+              q: "이 소식만 보고 지원금을 신청해도 되나요?",
+              a: "아니요. 이 페이지는 공개된 기관 소식을 제목과 원문 링크로 정리한 것이라 신청 자격·마감일·제출 서류는 원문 공고에서 확인해야 합니다. 지원금365는 정부나 공공기관의 공식 사이트가 아닙니다.",
+            },
+            {
+              q: "내가 받을 수 있는 지원사업은 어디서 찾나요?",
+              a: "지역·대상·분야를 고르면 내 조건에 맞는 지원사업을 확인할 수 있습니다. 자격 확인 페이지에서 갚지 않아도 되는 지원금과 갚아야 하는 융자를 구분해 보여 드립니다.",
+            },
+            {
+              q: "원문이 열리지 않거나 내용이 다르면 어떻게 하나요?",
+              a: "기관 사정으로 주소가 바뀌거나 글이 내려가면 원문 링크가 열리지 않을 수 있습니다. 그럴 때는 같은 기관 누리집에서 제목을 검색하거나 support@fund.bizaito.com 으로 알려 주시면 확인해 드립니다.",
+            },
+          ]}
+          table={{
+            caption: `오늘 수집한 출처별 소식 수 (${formatGovDate(snapshot.fetchedAt)} 기준)`,
+            head: ["출처", "수집 결과", "오늘 소식"],
+            rows: snapshot.sources
+              .filter((source) => source.itemCount > 0 || !source.ok)
+              .map((source) => [
+                source.label,
+                source.ok ? "정상" : "수집 실패",
+                source.ok ? `${source.itemCount}건` : "—",
+              ]),
+          }}
+          links={[
+            { href: "/match", label: "내 조건 맞는 지원사업 찾기" },
+            { href: "/blog", label: "지원사업 가이드 블로그" },
+            { href: "/about", label: "지원금365 서비스 안내" },
+            { href: "/", label: "지원금365 홈" },
+          ]}
+          howto={{
+            name: "정부 소식에서 내 지원사업 찾는 3단계",
+            description:
+              "오늘 올라온 정부·국세청 소식을 읽고, 원문 공고문에서 조건을 확인한 뒤, 내 조건으로 지원사업을 확인하는 순서입니다.",
+            steps: [
+              {
+                name: "오늘 소식 훑기",
+                text: "분류를 골라 오늘 올라온 소식 가운데 내 업종·관심 분야와 맞는 제목을 먼저 봅니다.",
+              },
+              {
+                name: "원문 공고문 확인",
+                text: "원문 보기로 기관 누리집을 열어 신청 자격, 접수 기간, 제출 서류를 확인합니다.",
+              },
+              {
+                name: "내 조건으로 확인하기",
+                text: "지역·대상·분야를 넣어 신청할 수 있는 지원사업과 갚아야 하는 융자를 구분해 확인합니다.",
+              },
+            ],
+          }}
+          pageUrl={`${siteConfig.url.replace(/\/$/, "")}/news`}
+          className="card-toss mt-3 p-5 md:p-6"
+        />
       </div>
     </div>
   );

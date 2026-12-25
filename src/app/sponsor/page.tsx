@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
+import { AeoGuide } from "@/components/aeo-guide";
 import { formatKstDateTime, formatKrw, monthLabel, phaseLabel } from "@/lib/sponsor/engine";
 import { getSponsorOverview } from "@/lib/sponsor/service";
 import { SITE_CONTACT_EMAIL } from "@/lib/sponsor/contracts";
@@ -15,7 +16,57 @@ export const metadata: Metadata = {
   title: "월간 스폰서 입찰",
   description: pageDescription,
   alternates: { canonical: "/sponsor" },
-  openGraph: { title: "월간 스폰서 입찰", description: pageDescription },
+  openGraph: {
+    title: "월간 스폰서 입찰 · 지원금365",
+    description: pageDescription,
+    url: `${siteConfig.url.replace(/\/$/, "")}/sponsor`,
+    images: [{ url: "/icon-512.png", width: 512, height: 512, alt: siteConfig.name }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "월간 스폰서 입찰 · 지원금365",
+    description: pageDescription,
+    images: ["/icon-512.png"],
+  },
+};
+
+const SPONSOR_FAQS = [
+  {
+    q: "스폰서 입찰은 어떻게 진행되나요?",
+    a: "매달 20일 23:59에 입찰이 마감되고, 가장 높은 금액을 낸 광고주가 1위가 됩니다. 1위 광고주는 25일 23:59까지 결제하고 운영자 검수를 거쳐 다음 달 1일부터 1개월간 해당 자리에 노출됩니다.",
+  },
+  {
+    q: "입찰 금액이 같으면 누가 앞서나요?",
+    a: "같은 금액이면 먼저 접수된 입찰이 앞섭니다. 순위는 금액이 높은 순서로 정하고, 다른 광고주의 상호와 연락처는 공개하지 않으며 현재 1위 금액과 참여 광고주 수, 내 순위만 보여 드립니다.",
+  },
+  {
+    q: "어떤 업종은 광고할 수 없나요?",
+    a: "사행성·도박, 불법 리딩·유사투자자문, 성인·유흥, 마약·총기 등 불법 상품, 다단계·피라미드, 원금·수익 보장 문구는 게재할 수 없습니다. 지원금 신청 대행이나 선정을 약속하는 광고도 게재할 수 없습니다.",
+  },
+  {
+    q: "1위 광고주가 결제하지 않으면 어떻게 되나요?",
+    a: "25일 23:59까지 결제가 확인되지 않거나 검수에서 게재가 거절되면 다음 순위 광고주에게 같은 조건으로 자리가 넘어갑니다. 자리별 금액과 순위는 입찰 현황 화면에서 확인할 수 있습니다.",
+  },
+  {
+    q: "게재가 중단되면 결제 금액은 어떻게 되나요?",
+    a: "운영 사정으로 지면이 바뀌면 같은 슬롯의 동등 이상 위치로 대체하고, 게재가 불가능해진 경우에는 결제한 금액을 전액 환불합니다. 게재 기간은 다음 달 1일부터 1개월이며 광고임을 화면에 표시합니다.",
+  },
+  {
+    q: "광고 문의는 어디로 하나요?",
+    a: "지원금365를 운영하는 비자이토(BIZAITO)의 support@fund.bizaito.com 으로 문의하시면 확인해 드립니다. 입찰에 입력한 사업자명과 연락처는 입찰 관리와 결제 목적으로만 사용합니다.",
+  },
+];
+
+const SPONSOR_TABLE = {
+  caption: "월간 스폰서 입찰 일정과 규칙 한눈에 보기",
+  head: ["단계", "날짜와 시각", "내용"],
+  rows: [
+    ["입찰", "매달 20일 23:59 마감", "자리별 월 최저 입찰가 이상으로 금액을 제시합니다"],
+    ["결제", "25일 23:59까지", "1위 광고주가 결제하고, 기한 안에 결제가 없으면 다음 순위로 넘어갑니다"],
+    ["검수", "결제 확인 뒤", "운영자가 업종과 광고 문구를 확인합니다"],
+    ["게재", "다음 달 1일부터 1개월", "해당 자리에 노출하고 광고임을 화면에 표시합니다"],
+    ["배정", "슬롯별 1곳", "가장 높은 금액의 광고주 1곳에 1개월간 배정합니다"],
+  ],
 };
 
 const flow = [
@@ -24,6 +75,13 @@ const flow = [
   { step: "03", title: "검수·결제", body: "1위 광고주는 25일까지 결제하고, 운영자가 업종·광고 문구를 검수합니다. 미결제 시 다음 순위로 넘어갑니다." },
   { step: "04", title: "게재", body: "다음 달 1일부터 1개월간 해당 자리에 노출됩니다. 광고임을 화면에 표시합니다." },
 ] as const;
+
+const SPONSOR_HOWTO = {
+  name: "월간 스폰서 자리 입찰 4단계",
+  description:
+    "지원금365 월간 스폰서 자리에 광고를 싣는 순서입니다. 자리별 월 최저 입찰가 이상으로 금액을 제시하고, 마감 뒤 1위 광고주가 결제하고 검수를 거쳐 다음 달 1일부터 게재됩니다.",
+  steps: flow.map((item) => ({ name: item.title, text: item.body })),
+};
 
 const terms = [
   "이 절차는 경매가 아닙니다. 지원금365를 운영하는 비자이토가 제공하는 B2B 광고 지면의 1개월 배정 절차이며, 입찰은 게재를 희망하는 의사 표시입니다. 계약은 운영자가 업종·광고 문구를 검수하고 결제를 확인한 때 성립합니다.",
@@ -133,6 +191,24 @@ export default async function SponsorPage() {
           </ol>
         </div>
       </section>
+      <div className="container-page mt-10 md:mt-12">
+        <AeoGuide
+          id="sponsor-faq"
+          title="월간 스폰서 입찰 자주 묻는 질문"
+          lead="입찰 일정과 결제·검수·게재 규칙을 자주 묻는 질문으로 정리했습니다."
+          faqs={SPONSOR_FAQS}
+          table={SPONSOR_TABLE}
+          links={[
+            { href: "/match", label: "내 조건 맞는 지원사업 찾기" },
+            { href: "/news", label: "정부·국세청 실시간 소식" },
+            { href: "/about", label: "지원금365 서비스 안내" },
+            { href: "/blog", label: "지원사업 가이드 블로그" },
+          ]}
+          howto={SPONSOR_HOWTO}
+          pageUrl={`${siteConfig.url.replace(/\/$/, "")}/sponsor`}
+          className="card-toss p-6 shadow-card"
+        />
+      </div>
     </main>
   );
 }

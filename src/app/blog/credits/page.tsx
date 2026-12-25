@@ -57,6 +57,14 @@ const CREDITS: Credit[] = [
     source: "https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg",
   },
   {
+    file: "/blog/2026-12-26/founder-equity-20-cover.jpg",
+    author: "Shixart1985",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    source:
+      "https://commons.wikimedia.org/wiki/File:Business_professional_engages_in_note-taking_during_a_meeting_at_a_modern_office_desk.jpg",
+  },
+  {
     file: "/blog/photos/handshake.jpg",
     author: "EU2016 SK",
     license: "CC0 1.0",

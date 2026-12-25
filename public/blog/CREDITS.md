@@ -11,6 +11,7 @@
 | `photos/street.jpg` | lumoplank | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Hongdae,_Seoul-_Part_II_-_Hongdae2237.jpg |
 | `photos/gov.jpg` | Seoul Institute | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg |
 | `photos/handshake.jpg` | EU2016 SK | CC0 1.0 | https://commons.wikimedia.org/wiki/File:HANDSHAKE_2016-07-18_(28351919246).jpg |
+| `2026-12-26/founder-equity-20-cover.jpg` (포스터 동일 원본) | Shixart1985 | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Business_professional_engages_in_note-taking_during_a_meeting_at_a_modern_office_desk.jpg |
 
 ## 직접 만든 자료
 
