@@ -23,6 +23,7 @@ import { DAILY_1218_POSTS } from "./daily-1218";
 import { DAILY_1219_POSTS } from "./daily-1219";
 import { DAILY_1220_POSTS } from "./daily-1220";
 import { DAILY_1221_POSTS } from "./daily-1221";
+import { DAILY_1226_POSTS } from "./daily-1226";
 import { UPGRADE_SECTIONS } from "./upgrade-2026-12";
 import { DAILY_1215_POSTS } from "./daily-1215";
 import { DAILY_1216_POSTS } from "./daily-1216";
@@ -71,6 +72,7 @@ const BASE_POSTS: BlogPost[] = [
   ...DAILY_1219_POSTS,
   ...DAILY_1220_POSTS,
   ...DAILY_1221_POSTS,
+  ...DAILY_1226_POSTS,
   ...DAILY_1215_POSTS,
   ...DAILY_1216_POSTS,
   ...DAILY_1217_POSTS,
