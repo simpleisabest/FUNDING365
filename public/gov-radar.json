@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T22:11:14.171Z",
+  "fetchedAt": "2026-12-25T21:06:34.010Z",
   "generator": "scripts/gov-radar.mjs",
   "title": "정부·국세청·공공기관 실시간 소식 레이더",
   "note": "각 기관의 공개 목록·RSS·공개 브리핑만 하루 한 번 읽어 제목·출처·날짜·원문 링크와 짧은 요약으로 정리합니다. 내용은 원문 기관에서 확인하세요.",
@@ -23,7 +23,7 @@
       "url": "https://www.nts.go.kr",
       "ok": true,
       "itemCount": 16,
-      "fetchedAt": "2026-12-24T22:11:14.183Z"
+      "fetchedAt": "2026-12-25T21:06:34.024Z"
     },
     {
       "id": "president",
@@ -31,7 +31,7 @@
       "url": "https://www.president.go.kr/briefings",
       "ok": true,
       "itemCount": 16,
-      "fetchedAt": "2026-12-24T22:11:34.746Z"
+      "fetchedAt": "2026-12-25T21:06:37.414Z"
     },
     {
       "id": "mss",
@@ -39,7 +39,7 @@
       "url": "https://www.mss.go.kr/site/smba",
       "ok": true,
       "itemCount": 20,
-      "fetchedAt": "2026-12-24T22:11:35.153Z"
+      "fetchedAt": "2026-12-25T21:06:37.996Z"
     },
     {
       "id": "korea",
@@ -47,7 +47,7 @@
       "url": "https://www.korea.kr/briefing/pressReleaseList.do",
       "ok": true,
       "itemCount": 36,
-      "fetchedAt": "2026-12-24T22:12:10.991Z"
+      "fetchedAt": "2026-12-25T21:06:42.643Z"
     },
     {
       "id": "seoul",
@@ -55,7 +55,7 @@
       "url": "https://news.seoul.go.kr/gov/feed",
       "ok": true,
       "itemCount": 10,
-      "fetchedAt": "2026-12-24T22:12:16.719Z"
+      "fetchedAt": "2026-12-25T21:06:48.599Z"
     },
     {
       "id": "bizinfo",
@@ -63,7 +63,7 @@
       "url": "https://www.bizinfo.go.kr",
       "ok": true,
       "itemCount": 22,
-      "fetchedAt": "2026-12-24T22:12:18.144Z"
+      "fetchedAt": "2026-12-25T21:06:50.541Z"
     },
     {
       "id": "sbiz",
@@ -71,7 +71,7 @@
       "url": "https://www.bizinfo.go.kr",
       "ok": true,
       "itemCount": 0,
-      "fetchedAt": "2026-12-24T22:11:14.171Z",
+      "fetchedAt": "2026-12-25T21:06:34.010Z",
       "note": "소상공인시장진흥공단 공고는 기업마당 공개 공고 중 기관명으로 분류합니다."
     }
   ],
@@ -79,15 +79,80 @@
     "total": 120,
     "collected": 159,
     "byCategory": {
-      "세금·연말정산": 19,
-      "지원금·공고": 28,
-      "소상공인·중기부": 20,
-      "정부정책": 23,
+      "세금·연말정산": 18,
+      "지원금·공고": 27,
+      "소상공인·중기부": 18,
+      "정부정책": 27,
       "대통령실": 16,
       "지자체": 14
     }
   },
   "items": [
+    {
+      "id": "president-95a225d60955",
+      "sourceId": "president",
+      "sourceLabel": "대통령실",
+      "channel": "브리핑",
+      "title": "이재명 대통령 부부, 명동대성당 성탄 미사 및 새문안교회 성탄 예배 관련 김성완 대변인 서면브리핑",
+      "summary": "이재명 대통령 부부는 오늘(25일) 오후 성탄절을 맞아 서울대교구 주교좌성당인 명동대성당을 방문해 성탄의 기쁨 속에서 사랑과 나눔, 평화의 의미를 되새기고 국민의 평안과 화합을 기원했습니다. 지난해에 이어 올해도 이재명 대통령 부부는 명동대성당을 방문해 미사를 드렸습니다.",
+      "organization": "대통령실",
+      "publishedAt": "2026-12-25T18:14:00+09:00",
+      "url": "https://www.president.go.kr/briefings/XNmktZbh",
+      "dataOrigin": "live",
+      "category": "대통령실"
+    },
+    {
+      "id": "korea-e785ba9b8ac1",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "성탄절 연휴 강추위 대비, 한파 재난 위기경보 '주의' 단계 격상",
+      "summary": "응급잠자리 운영 강화 행정안전부(장관 한준호)는 오늘(25일) 전국적으로 한파 특보가 발표됨에 따라 김용균 자연재난실장 주재로 상황판단회의를 개최하고, 13시부로 한파 재난 위기경보 수준을 '관심'에서 '주의' 단계로 격상한다고 밝혔다.",
+      "organization": "행정안전부",
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795402",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
+    {
+      "id": "korea-85baed45d215",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "한일 외교장관 통화(12.25) 결과",
+      "summary": "임웅순 외교부 장관은 12.25.(금) 11:30-11:50 간 모테기 도시미쓰(茂木 敏充) 일본 외무대신과 취임 인사를 겸한 첫 전화 통화를 하고, 한일관계 및 지역·글로벌 정세 등에 대한 의견을 교환하였다.",
+      "organization": "외교부",
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795399",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
+    {
+      "id": "korea-e06dc01c600d",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "(보도설명)이제 혁신도시 기업의 입주와 성장 공공기관 협업 등 전 과정을 지원합니다.",
+      "summary": "2026.12.24. 매일경제 「지방 살린다면서 기업유치 예산은 40% 삭감」 보도 관련입니다자세한 내용은 첨부파일을 참고하여 주시기 바랍니다.",
+      "organization": "기획예산처",
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795398",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
+    {
+      "id": "korea-283d7a4af77e",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "행정안전부 장관, 전남광주시 진도군 선박(석유제품운반선) 충돌, 해양오염 사고 관련 긴급지시",
+      "summary": "- 모든 방제장비, 인력 등 자원을 즉시 투입해, 초기 해양오염 방지 및 피해 최소화 당부한준호 행정안전부장관은 오늘(25일) 전남광주시 진도 인근 해상에서 발생한 선박(석유제품운반선) 충돌 및 해양오염 사고와 관련하여, 해양수산부, 해양경찰청, 전남광주통합특별시, 진도군 등…",
+      "organization": "행정안전부",
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795397",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
     {
       "id": "president-30459c322210",
       "sourceId": "president",
@@ -128,17 +193,30 @@
       "category": "지자체"
     },
     {
+      "id": "president-c1eaecf19c77",
+      "sourceId": "president",
+      "sourceLabel": "대통령실",
+      "channel": "브리핑",
+      "title": "김혜경 여사, 성탄절 맞이 아이들과 함께하는 희망 나눔 일정 관련 안귀령 부대변인 서면브리핑",
+      "summary": "김혜경 여사는 오늘(24일) 오후 성탄절을 앞두고 서울대학교어린이병원에서 열린 희망 나눔 행사 '우리들의 메리 크리스마스'에 참석해 환아와 가족, 의료진을 격려하고 함께 성탄의 기쁨을 나눴습니다.",
+      "organization": "대통령실",
+      "publishedAt": "2026-12-24T13:23:00+09:00",
+      "url": "https://www.president.go.kr/briefings/7lPSFMZH",
+      "dataOrigin": "live",
+      "category": "대통령실"
+    },
+    {
       "id": "nts-ecb655348320",
       "sourceId": "nts",
       "sourceLabel": "국세청",
       "channel": "보도자료",
       "title": "호우･우박･강풍 피해 특별재난지역 납세자에 대한 적극적인 세정지원 실시",
-      "summary": "국세청(청장 안덕수)은 지난 5~6일 호우･우박･강풍 등의 피해지역인 제주특별자치도 서귀포시 3개 읍·면*이 2026년 12월 23일 특별재난지역으로 지정됨에 따라, 피해를 입은 납세자에 대하여 신고 및 납부 기한연장, 압류·매각 유예, 세무조사 유예 등의 세정지원을 적극 실시하기로…",
       "organization": "징세과",
       "publishedAt": "2026-12-24T00:00:00+09:00",
       "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356901",
       "dataOrigin": "live",
-      "category": "세금·연말정산"
+      "category": "세금·연말정산",
+      "summary": "호우･우박･강풍 피해 특별재난지역 납세자에 대한 적극적인 세정지원 실시 관련 보도자료 내용입니다."
     },
     {
       "id": "nts-a96bde792b1a",
@@ -146,12 +224,12 @@
       "sourceLabel": "국세청",
       "channel": "보도자료",
       "title": "“오늘의 성과를 내일의 혁신으로” 국세청, 특별성과포상금 및 적극행정 우수공무원 시상",
-      "summary": "“오늘의 성과를 내일의 혁신으로” 국세청, 특별성과포상금 및 적극행정 우수공무원 시상 - 특별성과포상금 선정사례부터 적극행정 우수사례까지 혁신성과를 한자리에 - 체납자 해외 파산절차에 직접 참가해 조세채권 380억 원을 확보한 직원, 특별성과포상금 대상과 적극행정 최우수를 동시…",
       "organization": "혁신정책담당관",
       "publishedAt": "2026-12-24T00:00:00+09:00",
       "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356897",
       "dataOrigin": "live",
-      "category": "세금·연말정산"
+      "category": "세금·연말정산",
+      "summary": "\"오늘의 성과를 내일의 혁신으로\" 국세청, 특별성과포상금 및 적극행정 우수공무원 시상 관련 보도자료 내용입니다."
     },
     {
       "id": "mss-87a996658f63",
@@ -159,12 +237,12 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "보도자료",
       "title": "｢제31회 중소벤처기업 금융지원상｣ 시상식 개최",
-      "summary": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 24일(목) 서울 중소기업DMC타워에서 2026년 ｢제31회 중소벤처기업 금융지원상｣ 시상식을 개최했다고 밝혔다.",
       "organization": "기업금융과",
       "publishedAt": "2026-12-24T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073576&parentSeq=1073576",
       "dataOrigin": "live",
-      "category": "소상공인·중기부"
+      "category": "정부정책",
+      "summary": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 24일(목) 서울 중소기업DMC타워에서 2026년 ｢제31회 중소벤처기업 금융지원상｣ 시상식을 개최했다고 밝혔다."
     },
     {
       "id": "mss-ec56797c6c9a",
@@ -172,12 +250,12 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "보도자료",
       "title": "온누리상품권 역대 최대 6.1조원 판매...2027년 전통시장 소비혜택 최대 15%로 확대",
-      "summary": "중소벤처기업부(장관 이소영, 이하 중기부)는 올해 온누리상품권 판매액이 6.1조원(12월 14일 기준)으로 역대 최대 실적을 기록한 가운데, 2027년에는 국민의 장보기 부담을 완화하고 전통시장과 취약 소상공인에게 보다 많은 혜택이 돌아갈 수 있도록 온누리상품권…",
       "organization": "전통시장과",
       "publishedAt": "2026-12-24T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073562&parentSeq=1073562",
       "dataOrigin": "live",
-      "category": "소상공인·중기부"
+      "category": "소상공인·중기부",
+      "summary": "중소벤처기업부(장관 이소영, 이하 중기부)는 올해 온누리상품권 판매액이 6.1조원(12월 14일 기준)으로 역대 최대 실적을 기록한 가운데, 2027년에는 국민의 장보기 부담을 완화하고 전통시장과 취약 소상공인에게 보다 많은 혜택이 돌아갈 수 있도록 온누리상품권 제도를 개편한다고…"
     },
     {
       "id": "mss-4a4fa8fd5267",
@@ -185,12 +263,12 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "보도자료",
       "title": "중기부, 소상공인 정책의 새로운 소통 창구‘소소정책협의회’ 출범",
-      "summary": "단체, 생업 현장 소상공인, 분야별 전문가 등이 참석한 가운데 소상공인 정책의 새로운 소통 창구인 「소정책협의회」 출범을 알리는 출범 행사를 개최했다고 밝혔다.",
       "organization": "소상공인정책과",
       "publishedAt": "2026-12-24T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073561&parentSeq=1073561",
       "dataOrigin": "live",
-      "category": "소상공인·중기부"
+      "category": "소상공인·중기부",
+      "summary": "단체, 생업 현장 소상공인, 분야별 전문가 등이 참석한 가운데 소상공인 정책의 새로운 소통 창구인 「소정책협의회」 출범을 알리는 출범 행사를 개최했다고 밝혔다. * '소소정책' : 소 상공..."
     },
     {
       "id": "mss-bca8b302649d",
@@ -198,8 +276,7 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "사업공고",
       "title": "2027년 모두의 창업 프로젝트 멘토기관 모집 수정공고",
-      "summary": "2027년 모두의 창업 프로젝트 멘토기관 모집을 붙임과 같이 수정공고합니다.",
-      "organization": "중소벤처기업부",
+      "organization": "청년정책과",
       "publishedAt": "2026-12-24T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073588&parentSeq=1073588",
       "dataOrigin": "live",
@@ -211,12 +288,12 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "사업공고",
       "title": "2027년 스마트공장 구축지원사업 모집 수정 공고",
-      "summary": "2027년 스마트공장 구축지원사업 모집공고를 수정 게시합니다. - (3p) 정부일반형 지원한도 합산기준 명확화 - (9P) K-푸드,뷰티 얼라이언스 공급기업 Pool 등록기준 명확화 - (24p) 전문기업 가점 대상 명확화 * 수정공고에서 추가된 내용은 빨간색 글씨로…",
-      "organization": "중소벤처기업부",
+      "organization": "제조혁신과",
       "publishedAt": "2026-12-24T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073564&parentSeq=1073564",
       "dataOrigin": "live",
-      "category": "지원금·공고"
+      "category": "지원금·공고",
+      "summary": "디지털ㆍ인공지능 전환을 통한 중소ㆍ중견기업의 경쟁력 제고를 위한「2027년 스마트공장 구축지원 사업」참여를 희망하는 기업은 다음 안내에 따라 신청하여 주시기 바랍니다."
     },
     {
       "id": "korea-fae78b113173",
@@ -410,58 +487,6 @@
       "organization": "해양수산부",
       "publishedAt": "2026-12-24T00:00:00+09:00",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795360",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-7f4c34fac6be",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "법무부 기술직 공무원 인사",
-      "summary": "법무부는 기술직 공무원 인사를 아래와 같이 시행함. - 서기관 전보 : 2명 - 인사 일정 : 2027. 1. 1.(금) ※ 상세내용 첨부파일 참조",
-      "organization": "법무부",
-      "publishedAt": "2026-12-24T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795361",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-588a7361fb2e",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "12.5.~6. 호우·우박 피해 복구에 총 133억 원 투입",
-      "summary": "- 농작물 등 사유시설 피해에 재난지원금 133억원 지원 결정- 세금 납부 유예 등 간접 지원 병행...피해 주민 일상 회복 지원 중앙재난안전대책본부(본부장: 한준호 행정안전부 장관)는 12월 24일(목) 중앙재난안전대책본부회의 심의를 거쳐 지난 12월 5일~6일 호우·우박·강풍…",
-      "organization": "행정안전부",
-      "publishedAt": "2026-12-24T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795356",
-      "dataOrigin": "live",
-      "category": "세금·연말정산"
-    },
-    {
-      "id": "korea-e08aa93fa8e8",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "국민과 함께 만드는 미래 의료, 「의료혁신 2045 녹서」 발표",
-      "summary": "국민과 함께 만드는 미래 의료, 「의료혁신 2045 녹서」 발표- 제13차 의료혁신위원회(12.24.) 논의 거쳐 3대 분야 10대 의제 제시 - - 2027년 연중 사회적 대화 추진, 결과 바탕으로 「의료혁신 2045 백서」 마련 -- 국민 중 '현재 의료에 만족' 75.8%,…",
-      "organization": "보건복지부",
-      "publishedAt": "2026-12-24T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795352",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-345b9a2c935f",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "농식품부, 한파 및 강설 대비 상황 점검 회의 개최",
-      "summary": "농림축산식품부(장관 송미령, 이하 '농식품부')는 12월 24일(목) 오후, 농업재해대책상황실에서 김영수 농촌소득에너지정책관 주재로 농촌진흥청과 9개 시도가 참석한 가운데 한파 및 강설에 따른 재해대비 상황점검 회의를 개최하였다.",
-      "organization": "농림축산식품부",
-      "publishedAt": "2026-12-24T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795351",
       "dataOrigin": "live",
       "category": "정부정책"
     },
@@ -721,12 +746,12 @@
       "sourceLabel": "국세청",
       "channel": "보도자료",
       "title": "청년의 지갑을 지켜주는 알짜 세금 혜택, 놓치지 마세요!",
-      "summary": "주거·혼인 연말정산 세금 혜택 안내 -청년들이 많이 받는 혜택을 쉽게 푼 ｢사회 초년생 청년을 위한 연말정산 가이드｣ 발간 □국세청(청장 안덕수)은 사회 초년생의 경제적 부담을 덜어주기 위해 청년 근로자가 꼭 알아야 할 취업･주거･혼인 관련 연말정산 공제･감면을 안내한다.",
       "organization": "원천세과",
       "publishedAt": "2026-12-23T00:00:00+09:00",
       "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356871",
       "dataOrigin": "live",
-      "category": "세금·연말정산"
+      "category": "세금·연말정산",
+      "summary": "청년의 지갑을 지켜주는 알짜 세금 혜택, 놓치지 마세요! 관련 보도자료 내용입니다."
     },
     {
       "id": "nts-a77b2022192b",
@@ -734,12 +759,12 @@
       "sourceLabel": "국세청",
       "channel": "보도자료",
       "title": "국세청 체납관리단 실태확인원 1만 명, 올해 활동 마무리",
-      "summary": "국세청 체납관리단 실태확인원 1만 명, 올해 활동 마무리 - 국세청, 12월 22일(화) 국세 및 국세외수입 모범 실태확인원 150명 초청 기념행사…12월 23일(수) 전국 133개 세무서별 해단식 개최 1 기념행사 배경 □국세청(청장 안덕수)은 12.22.(화) 서울지방국세청에서…",
       "organization": "체납분석과",
       "publishedAt": "2026-12-23T00:00:00+09:00",
       "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356869",
       "dataOrigin": "live",
-      "category": "세금·연말정산"
+      "category": "세금·연말정산",
+      "summary": "국세청 체납관리단 실태확인원 1만 명, 올해 활동 마무리 관련 보도자료 내용입니다."
     },
     {
       "id": "nts-57ac7b031e4c",
@@ -759,12 +784,12 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "보도자료",
       "title": "2027년 창업지원 4조 6,943억 원, 역대 최대 규모",
-      "summary": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 24일 「2027년 중앙부처 및 지방정부의 창업지원사업 통합공고」를 실시한다고 밝혔다. 전체 창업지원 예산은 총 4조 6,943억 원이며, 이 중 통합공고 예산은 3조 7,544억 원*이다.",
       "organization": "창업정책과",
       "publishedAt": "2026-12-23T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073559&parentSeq=1073559",
       "dataOrigin": "live",
-      "category": "소상공인·중기부"
+      "category": "소상공인·중기부",
+      "summary": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 24일 「2027년 중앙부처 및 지방정부의 창업지원사업 통합공고」를 실시한다고 밝혔다. 전체 창업지원 예산은 총 4조 6,943억 원이며, 이 중 통합공고 예산은 3조 7,544억 원*이다."
     },
     {
       "id": "mss-110122e1fdf7",
@@ -772,12 +797,12 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "보도자료",
       "title": "중기부, ‘특별성과·적극행정 통합 경진대회’ 개최… 우수사례 25건 선정으로 성과중심 조직운영 이어가",
-      "summary": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 22일(화) 중기부에서 ‘2026년 하반기 공무원 특별성과 및 적극행정 우수사례 통합 경진대회’를 개최하고, 중소기업·소상공인 정책의 국민 영향력, 공무원의 적극성 등을 고려하여 우수한 성과를 낸 25건을 선정하고,…",
       "organization": "중소벤처기업부",
       "publishedAt": "2026-12-23T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073540&parentSeq=1073540",
       "dataOrigin": "live",
-      "category": "소상공인·중기부"
+      "category": "소상공인·중기부",
+      "summary": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 22일(화) 중기부에서 '2026년 하반기 공무원 특별성과 및 적극행정 우수사례 통합 경진대회'를 개최하고, 중소기업·소상공인 정책의 국민 영향력, 공무원의 적극성 등을 고려하여 우수한 성과를 낸 25건을 선정하고, 포상금 총…"
     },
     {
       "id": "mss-90bb0eb65755",
@@ -785,8 +810,7 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "사업공고",
       "title": "2027년 중소벤처기업부 및 산업통상부 기술개발 지원사업 통합공고",
-      "summary": "중소벤처기업부 공고 제2026-681호 2027년 중소기업 기술개발 지원사업 통합공고 중소기업의 신기술․신제품 개발 및 공정혁신 등 기술경쟁력 향상을 위해 중소벤처기업부에서 추진하고 있는 『2027년 중소기업 기술개발 지원사업』 시행계획을 다음과 같이 공고합니다.",
-      "organization": "중소벤처기업부",
+      "organization": "기술개발과",
       "publishedAt": "2026-12-23T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073557&parentSeq=1073557",
       "dataOrigin": "live",
@@ -798,12 +822,12 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "사업공고",
       "title": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고",
-      "summary": "2027년도 중앙부처 및 지방정부 창업지원사업 통합공고를 붙임과 같이 게시합니다.",
-      "organization": "중소벤처기업부",
+      "organization": "창업정책과",
       "publishedAt": "2026-12-23T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073556&parentSeq=1073556",
       "dataOrigin": "live",
-      "category": "지원금·공고"
+      "category": "지원금·공고",
+      "summary": "「중소기업창업 지원법」제14조(창업정책정보의 수집 및 제공)에 따라 2027년 창업지원사업을 공고하오니, 창업기업 및 예비창업자의 적극적인 참여를 바랍니다."
     },
     {
       "id": "bizinfo-6aa350b9c69d",
@@ -921,12 +945,12 @@
       "sourceLabel": "국세청",
       "channel": "보도자료",
       "title": "2026년 불성실 기부금수령단체, 조세포탈범, 해외금융계좌 신고의무 위반자 및 세금계산서 발급의무 등 위반자 명단 공개",
-      "summary": "년 불성실 기부금수령단체, 조세포탈범, 해외금융계좌 신고의무 위반자 및 세금계산서 발급의무 등 위반자 명단 공개 - 국세청 누리집을 통해 이름･상호(법인명), 나이, 주소 등 상세 정보 공개 □국세청(청장 안덕수)은 12월 22일 불성실 기부금수령단체, 조세포탈범, 해외금융계좌…",
       "organization": "공익법인·연구개발지원과",
       "publishedAt": "2026-12-22T00:00:00+09:00",
       "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356862",
       "dataOrigin": "live",
-      "category": "세금·연말정산"
+      "category": "세금·연말정산",
+      "summary": "2026년 불성실 기부금수령단체, 조세포탈범, 해외금융계좌 신고의무 위반자 및 세금계산서 발급의무 등 위반자 명단 공개 관련 보도자료 내용입니다."
     },
     {
       "id": "nts-684b7bfaa675",
@@ -934,12 +958,12 @@
       "sourceLabel": "국세청",
       "channel": "보도자료",
       "title": "2026년 고액･상습체납자 개인 7,263명, 법인 4,377개 명단공개",
-      "summary": "국세청(청장 안덕수)은 2026년 고액･상습체납자의 인적사항 및 체납액 등을 국세청 누리집*을 통해 신규 공개하였다. * 국세청 누리집(www.nts.go.kr)→정보공개→고액･상습체납자 등 명단 공개 ○명단공개 대상은 지난해 12월 31일 기준으로 체납 발생일로부터 1년이 지난 국세…",
       "organization": "징세과",
       "publishedAt": "2026-12-22T00:00:00+09:00",
       "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356861",
       "dataOrigin": "live",
-      "category": "세금·연말정산"
+      "category": "세금·연말정산",
+      "summary": "2026년 고액･상습체납자 개인 7,263명, 법인 4,377개 명단공개 관련 보도자료 내용입니다."
     },
     {
       "id": "mss-263211820f03",
@@ -947,12 +971,12 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "보도자료",
       "title": "제3차 중기부-외교부 정책협의회 개최 재외공관 협업 중소기업 해외 진출 지원 강화",
-      "summary": "중소벤처기업부(장관 이소영, 이하 중기부)와 외교부(장관 임웅순)는 12월 22일(화) 서울 마포구 소재 스타트업벤처 캠퍼스 서울에서 ‘제3차 중기부-외교부 정책협의회’를 개최하고, 2026년도 재외공관 협업 중소‧벤처기업 해외 진출지원 성과를 점검하는 한편,…",
       "organization": "국제통상협력과",
       "publishedAt": "2026-12-22T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073530&parentSeq=1073530",
       "dataOrigin": "live",
-      "category": "소상공인·중기부"
+      "category": "소상공인·중기부",
+      "summary": "중소벤처기업부(장관 이소영, 이하 중기부)와 외교부(장관 임웅순)는 12월 22일(화) 서울 마포구 소재 스타트업벤처 캠퍼스 서울에서 '제3차 중기부-외교부 정책협의회'를 개최하고, 2026년도 재외공관 협업 중소·벤처기업 해외 진출지원 성과를 점검하는 한편, 2027년 협력 방향을…"
     },
     {
       "id": "mss-8a1998c29b0d",
@@ -960,12 +984,12 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "보도자료",
       "title": "2027년 중소기업 정책자금 5.25조원 공급",
-      "summary": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 23일(수) 2027년 중소기업 정책자금 운용계획을 발표했다. 정책자금은 총 5조 2,506억원을 공급할 계획으로, 융자 4조 2,506억원, 민간 금융기관 대출금 이차보전 1조원(공급 기준)으로 구성된다.",
       "organization": "기업금융과",
       "publishedAt": "2026-12-22T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073529&parentSeq=1073529",
       "dataOrigin": "live",
-      "category": "소상공인·중기부"
+      "category": "소상공인·중기부",
+      "summary": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 23일(수) 2027년 중소기업 정책자금 운용계획을 발표했다. 정책자금은 총 5조 2,506억원을 공급할 계획으로, 융자 4조 2,506억원, 민간 금융기관 대출금 이차보전 1조원(공급 기준)으로 구성된다."
     },
     {
       "id": "mss-a8c6f46d3dbd",
@@ -973,12 +997,12 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "보도자료",
       "title": "중기부, 벤처투자 계약문화 발전 포럼 개최… 계약은 공정하게, 분쟁은 신속하게",
-      "summary": "중소벤처기업부(장관 이소영, 이하 중기부)는 22일(화) 한국벤처투자에서 ｢벤처투자 계약문화 발전 포럼*｣을 열고, 창업기업과 투자자가 계약 단계에서 서로의 권리와 책임을 명확히 하고, 분쟁 발생 시 신속하게 해결할 수 있도록 제도 개선 방안을 논의했다고 밝혔다.",
       "organization": "투자관리감독과",
       "publishedAt": "2026-12-22T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073528&parentSeq=1073528",
       "dataOrigin": "live",
-      "category": "소상공인·중기부"
+      "category": "소상공인·중기부",
+      "summary": "중소벤처기업부(장관 이소영, 이하 중기부)는 22일(화) 한국벤처투자에서 「벤처투자 계약문화 발전 포럼*」을 열고, 창업기업과 투자자가 계약 단계에서 서로의 권리와 책임을 명확히 하고, 분쟁 발생 시 신속하게 해결할 수 있도록 제도 개선 방안을 논의했다고 밝혔다."
     },
     {
       "id": "mss-d2a81c97f752",
@@ -986,12 +1010,12 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "보도자료",
       "title": "기업지원 R&D, 정보는 한 곳에 혁신은 더 넓게",
-      "summary": "대상·절차·일정 등을 담은 ‘2027년도 기술개발(R&D) 지원사업 통합공고 (이하 통합공고)’를 함께 시행한다고 밝혔다. 이번 통합공고는 기업이 부처별 지원사업을 한눈에 파악하고, 기술개발 수요와 성장단계에 적합한 사업을 손쉽게 찾을 수 있도록 마련됐다.",
       "organization": "기술개발과",
       "publishedAt": "2026-12-22T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073527&parentSeq=1073527",
       "dataOrigin": "live",
-      "category": "지원금·공고"
+      "category": "정부정책",
+      "summary": "대상·절차·일정 등을 담은 '2027년도 기술개발(R&D) 지원사업 통합공고 (이하 통합공고)'를 함께 시행..."
     },
     {
       "id": "mss-8b8ed92c8741",
@@ -999,12 +1023,12 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "보도자료",
       "title": "소공인의 기술과 장인정신을 한자리에... ‘2026 소공인 페스타’ 개최",
-      "summary": "중소벤처기업부(장관 이소영, 이하 ‘중기부’)와 소상공인시장진흥공단(이사장 인태연, 이하 ‘소진공’)은 12월 22일(화)부터 23일(수)까지 이틀간 서울 세텍(SETEC) 컨벤션센터에서 ‘2026 소공인 페스타’를 개최한다고 밝혔다.",
       "organization": "중소벤처기업부",
       "publishedAt": "2026-12-22T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073523&parentSeq=1073523",
       "dataOrigin": "live",
-      "category": "소상공인·중기부"
+      "category": "정부정책",
+      "summary": "중소벤처기업부(장관 이소영, 이하 '중기부')와 소상공인시장진흥공단(이사장 인태연, 이하 '소진공')은 12월 22일(화)부터 23일(수)까지 이틀간 서울 세텍(SETEC) 컨벤션센터에서 '2026 소공인 페스타'를 개최한다고 밝혔다."
     },
     {
       "id": "mss-9bdfc7dcb044",
@@ -1012,8 +1036,7 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "사업공고",
       "title": "2027년도 중소기업 정책자금 융자계획 공고",
-      "summary": "「중소기업진흥에 관한 법률」 제66조 및 제67조에 따른 \"2027년도 중소기업 정책자금 융자계획\"을 다음과 같이 공고합니다. 2026년 12월 22일 중소벤처기업부장관 중소벤처기업진흥공단이사장",
-      "organization": "중소벤처기업부",
+      "organization": "기업금융과",
       "publishedAt": "2026-12-22T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073534&parentSeq=1073534",
       "dataOrigin": "live",
@@ -1064,12 +1087,12 @@
       "sourceLabel": "국세청",
       "channel": "보도자료",
       "title": "해외 황제사택·비자금 조성으로 국부를 유출한역외탈세 혐의자 세무조사 착수",
-      "summary": "비자금 조성으로 국부를 유출한역외탈세 혐의자 세무조사 착수 - ①해외 호화사택, ②법인 비자금 유출, ③수출입 가격조작, ④해외부동산 편법증여 등 46명 조사 - 1 세무조사 개요 □국세청(청장 안덕수)은 과세당국의 눈길이 닿기 어려운 국경 밖 사각지대를 이용해 법인자금을 사적으로…",
       "organization": "국제조사과",
       "publishedAt": "2026-12-21T00:00:00+09:00",
       "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356852",
       "dataOrigin": "live",
-      "category": "세금·연말정산"
+      "category": "세금·연말정산",
+      "summary": "비자금 조성으로 국부를 유출한역외탈세 혐의자 세무조사 착수 관련 보도자료 내용입니다."
     },
     {
       "id": "nts-13b083e192cd",
@@ -1089,8 +1112,7 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "사업공고",
       "title": "2027년도 제조 창업 활성화 지원사업 주관기관 모집 공고",
-      "summary": "2027년 제조창업 화성화 지원사업 주관기관 모집 공고 제조 창업기업 발굴 및 육성을 위해 우수한 창업지원 역량을 갖춘 제조 창업 활성화 사업의 주관기관을 아래와 같이 모집하오니 많은 참여 바랍니다.",
-      "organization": "중소벤처기업부",
+      "organization": "창업생태계과",
       "publishedAt": "2026-12-21T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073480&parentSeq=1073480",
       "dataOrigin": "live",
@@ -1102,8 +1124,7 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "사업공고",
       "title": "2027년도 5극3특 성장엔진 사업화 지원사업 모집공고",
-      "summary": "2027년도 5극3특 성장엔진 사업화 지원사업을 붙임과 같이 공고하오니, 사업에 참여하고자 하는 지역 중소기업 등은 안내에 따라 신청하시기 바랍니다. * '26.12.22. 별첨1 파일 내 별첨1-2 상세내용이 추가되어있으니 신청에 참고하시기 바랍니다.",
-      "organization": "중소벤처기업부",
+      "organization": "지역혁신정책과",
       "publishedAt": "2026-12-21T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073477&parentSeq=1073477",
       "dataOrigin": "live",
@@ -1349,12 +1370,12 @@
       "sourceLabel": "국세청",
       "channel": "보도자료",
       "title": "’26년 상반기분 근로장려금 110만 가구에 5,382억 원 지급",
-      "summary": "국세청(청장 안덕수)은 국정운영의 핵심 방향인 '민생경제의 실질적 개선'과 '국민 모두의 성장시대'를 적극 뒷받침하기 위해 세정 차원의 민생지원을 한층 강화하고 있다.",
       "organization": "장려세제과",
       "publishedAt": "2026-12-17T00:00:00+09:00",
       "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356796",
       "dataOrigin": "live",
-      "category": "세금·연말정산"
+      "category": "세금·연말정산",
+      "summary": "'26년 상반기분 근로장려금 110만 가구에 5,382억 원 지급 관련 보도자료 내용입니다."
     },
     {
       "id": "mss-b79f279e3d91",
@@ -1362,8 +1383,7 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "사업공고",
       "title": "2026년 하반기 창업보육센터 신규 사업자 모집 공고",
-      "summary": "2026년 하반기 창업보육센터 신규 사업자 모집 공고를 붙임과 같이 게시합니다.",
-      "organization": "중소벤처기업부",
+      "organization": "창업생태계과",
       "publishedAt": "2026-12-17T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073403&parentSeq=1073403",
       "dataOrigin": "live",
@@ -1375,8 +1395,7 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "사업공고",
       "title": "2027년 모두의 창업 프로젝트 멘토기관 모집공고",
-      "summary": "2027년 모두의 창업 프로젝트 멘토기관 모집을 붙임과 같이 공고합니다. (붙임 및 별첨서류 추가)",
-      "organization": "중소벤처기업부",
+      "organization": "청년정책과",
       "publishedAt": "2026-12-17T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073396&parentSeq=1073396",
       "dataOrigin": "live",
@@ -1448,43 +1467,17 @@
       "category": "대통령실"
     },
     {
-      "id": "president-d9660375937d",
-      "sourceId": "president",
-      "sourceLabel": "대통령실",
-      "channel": "브리핑",
-      "title": "G20 계기 한-캐 정상회담 관련 성기홍 홍보소통수석 서면 브리핑",
-      "summary": "이재명 대통령은 G20 정상회의 참석을 계기로 12월 15일(화) 오후(현지 시각)『마크 카니(Mark Carney)」 캐나다 총리와 정상회담을 가졌습니다. 양 정상은 지난 11월 APEC 정상회의 계기 정상회동을 가진 후 약 1달 만에 다시 만나 AI, 핵심광물, 국방 협력 등…",
-      "organization": "대통령실",
-      "publishedAt": "2026-12-16T05:41:00+09:00",
-      "url": "https://www.president.go.kr/briefings/1Tkbf4zQ",
-      "dataOrigin": "live",
-      "category": "대통령실"
-    },
-    {
-      "id": "president-b6dbccb471ce",
-      "sourceId": "president",
-      "sourceLabel": "대통령실",
-      "channel": "브리핑",
-      "title": "이재명 대통령, 믹타(MIKTA) 정상 회동 관련 성기홍 홍보소통수석 서면 브리핑",
-      "summary": "이재명 대통령은 오늘 마이애미 G20 정상회의 참석을 계기로 믹타(MIKTA) 회원국 정상들과 회동을 가졌습니다. 이번 회동은 2026년 2월부터 2027년 2월까지 믹타 의장국을 수임하고 있는 호주의 앤소니 알바니지 총리 주재로 개최되었고, 클라우디아 셰인바움 멕시코 대통령 및…",
-      "organization": "대통령실",
-      "publishedAt": "2026-12-16T02:33:00+09:00",
-      "url": "https://www.president.go.kr/briefings/2dcVwGQS",
-      "dataOrigin": "live",
-      "category": "대통령실"
-    },
-    {
       "id": "nts-cd53be3f763a",
       "sourceId": "nts",
       "sourceLabel": "국세청",
       "channel": "보도자료",
       "title": "연말정산 꼼꼼하게 챙겨서 혜택으로 돌려받으세요.",
-      "summary": "국세청(청장 안덕수)은 연말정산을 앞두고 다양한 안내자료와 신고지원 서비스를 제공하여 근로자의 정확하고 편리한 연말정산을 지원할 예정이다. ○근로자는 공제･감면 혜택을 빠뜨리지 않도록 모바일로 안내되는 맞춤형 안내자료와 올해부터 달라지는 세제 혜택을 꼼꼼히 확인해 보기 바란다.",
       "organization": "원천세과",
       "publishedAt": "2026-12-16T00:00:00+09:00",
       "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356780",
       "dataOrigin": "live",
-      "category": "세금·연말정산"
+      "category": "세금·연말정산",
+      "summary": "연말정산 꼼꼼하게 챙겨서 혜택으로 돌려받으세요. 관련 보도자료 내용입니다."
     },
     {
       "id": "seoul-a4089a0395e2",
@@ -1505,12 +1498,12 @@
       "sourceLabel": "국세청",
       "channel": "보도자료",
       "title": "전용 진열장 속 명품시계, 세탁 바구니 속 현금다발, 서랍 속 10억 원대 전환사채까지 … 국세청, 은닉재산 추적·징수",
-      "summary": "징수 - 호화생활, 재산은닉, 압류·공매 지연 고액체납자 914명 집중 추적 - 1 추진배경 □국세청(청장 안덕수)은 납부능력이 있음에도 재산을 숨기거나 고의로 세금납부를 회피하는 고액체납자에 대응하기 위해 기획분석과 현장 징수활동을 확대하여 강도 높은 재산추적조사를 하고 있다.",
       "organization": "체납분석과",
       "publishedAt": "2026-12-15T00:00:00+09:00",
       "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356768",
       "dataOrigin": "live",
-      "category": "세금·연말정산"
+      "category": "세금·연말정산",
+      "summary": "징수 관련 보도자료 내용입니다."
     },
     {
       "id": "nts-594cdaedaaea",
@@ -1530,8 +1523,7 @@
       "sourceLabel": "중소벤처기업부",
       "channel": "사업공고",
       "title": "｢소상공인 경영안정 바우처 지원사업｣ 시행 수정 공고",
-      "summary": "\"2026년도 소상공인 경영안정 바우처 지원사업\" 시행계획을 다음과 같이 시행 수정 공고합니다. ㅇ 접수 마감일 변경 : 2026년 12월 31일(목) 18시까지 ㅇ 바우처 사용 기한 변경 : 2027년 2월 26일(금)까지",
-      "organization": "중소벤처기업부",
+      "organization": "소상공인경영안정지원과",
       "publishedAt": "2026-12-14T00:00:00+09:00",
       "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073327&parentSeq=1073327",
       "dataOrigin": "live",

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T22:10:30.331Z",
+  "fetchedAt": "2026-12-25T20:58:30.194Z",
   "generator": "scripts/funding-radar.mjs",
   "source": {
     "id": "bizinfo",
@@ -12,7 +12,7 @@
       "id": "bizinfo",
       "label": "기업마당",
       "configured": true,
-      "lastFetchedAt": "2026-12-24T22:10:30.331Z",
+      "lastFetchedAt": "2026-12-25T20:58:30.194Z",
       "itemCount": 75
     }
   ],
@@ -42,7 +42,7 @@
       "applyStart": "2027-02-10",
       "applyEnd": "2027-02-22",
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 2038,
+      "views": 5065,
       "industries": [
         "마이크로그리드형",
         "전남광주",
@@ -58,7 +58,7 @@
         "AI기반"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-34eeb7cf462dcab4",
@@ -79,7 +79,7 @@
       "applyStart": "2026-12-21",
       "applyEnd": "2027-01-03",
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 1929,
+      "views": 4957,
       "yearsMax": 7,
       "industries": [
         "서울투자진흥재단",
@@ -96,7 +96,7 @@
         "딥테크"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-a9c8833ea9de279d",
@@ -117,7 +117,7 @@
       "applyStart": "2026-12-23",
       "applyEnd": "2027-01-06",
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 1492,
+      "views": 3804,
       "industries": [
         "전남광주",
         "양자컴퓨터",
@@ -133,7 +133,7 @@
         "양자전환"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-d3048f3528f8274d",
@@ -155,7 +155,7 @@
       "applyStart": "2026-12-23",
       "applyEnd": "2027-01-18",
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 1780,
+      "views": 4559,
       "ageMin": 19,
       "ageMax": 39,
       "industries": [
@@ -173,7 +173,7 @@
         "소매점"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-c9e657199a1c8f29",
@@ -194,7 +194,7 @@
       "applyStart": "2026-12-23",
       "applyEnd": "2027-01-12",
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 2012,
+      "views": 4959,
       "industries": [
         "전남광주",
         "산업통상부",
@@ -210,7 +210,7 @@
         "알마티"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-4d59153445866d5b",
@@ -231,7 +231,7 @@
       "applyStart": "2026-12-21",
       "applyEnd": "2027-01-06",
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 2188,
+      "views": 5274,
       "industries": [
         "안전보건상생협력사업",
         "전남광주",
@@ -247,7 +247,7 @@
         "안전보건"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-591449bdba79be40",
@@ -268,7 +268,7 @@
       "applyStart": "2026-12-23",
       "applyEnd": "2027-01-04",
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 1427,
+      "views": 3491,
       "industries": [
         "전남광주",
         "휴스턴",
@@ -284,7 +284,7 @@
         "부스장치비"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-79089b5766b1d5b1",
@@ -305,7 +305,7 @@
       "applyStart": "2026-12-23",
       "applyEnd": "2027-01-11",
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 1687,
+      "views": 4132,
       "industries": [
         "쇼룸세일즈",
         "전남광주",
@@ -321,7 +321,7 @@
         "상하이"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-6016555e517225ee",
@@ -344,7 +344,7 @@
       "applyStart": "2026-12-23",
       "applyEnd": "2027-03-01",
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 1358,
+      "views": 3222,
       "yearsMax": 7,
       "industries": [
         "전남광주",
@@ -361,7 +361,7 @@
         "정착"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-e5e4fc27f5feaf90",
@@ -382,7 +382,7 @@
       "applyStart": "2026-12-23",
       "applyEnd": "2027-01-13",
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 1453,
+      "views": 3558,
       "industries": [
         "투자심의",
         "강원연구개발특구",
@@ -398,7 +398,7 @@
         "바이오신소재"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-f637df4d53f4dbd8",
@@ -420,7 +420,7 @@
       "applyStart": "2026-12-10",
       "applyEnd": "2027-01-04",
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 1596,
+      "views": 3908,
       "industries": [
         "전남광주",
         "전시품운송비",
@@ -436,7 +436,7 @@
         "대구경북첨단의료산업진흥재단"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-744d3408e94be6c1",
@@ -458,7 +458,7 @@
       "applyStart": null,
       "applyEnd": null,
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 3476,
+      "views": 8639,
       "industries": [
         "한국사회적기업",
         "전남광주",
@@ -474,7 +474,7 @@
         "과학기술사업화진흥원"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-92f2ad53e2459c4f",
@@ -495,7 +495,7 @@
       "applyStart": "2026-12-23",
       "applyEnd": "2027-01-06",
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 1228,
+      "views": 2995,
       "industries": [
         "클러스터플랫폼",
         "전남광주",
@@ -511,7 +511,7 @@
         "해양바이오산업"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-df4df13fbf30d3f4",
@@ -532,7 +532,7 @@
       "applyStart": "2026-12-23",
       "applyEnd": "2026-12-28",
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 1359,
+      "views": 3297,
       "industries": [
         "종합소비재",
         "사전설명회",
@@ -548,7 +548,7 @@
         "제품전시"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-8bdfeb6021552c0b",
@@ -569,7 +569,7 @@
       "applyStart": "2026-12-07",
       "applyEnd": "2027-01-06",
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 3242,
+      "views": 8288,
       "industries": [
         "전남광주",
         "제조AI특화",
@@ -585,7 +585,7 @@
         "자율형공장"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-959e556de8769e18",
@@ -607,7 +607,7 @@
       "applyStart": "2026-12-23",
       "applyEnd": "2027-01-08",
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 1107,
+      "views": 2562,
       "industries": [
         "건축조명박람회",
         "조명시스템",
@@ -623,7 +623,7 @@
         "전남광주"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-635e1491a0799544",
@@ -645,7 +645,7 @@
       "applyStart": "2026-12-22",
       "applyEnd": "2027-01-12",
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 1089,
+      "views": 2497,
       "industries": [
         "전남광주",
         "전남광주통합특별시",
@@ -661,7 +661,7 @@
         "안전환경"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-ec5fbaab05c41521",
@@ -682,7 +682,7 @@
       "applyStart": "2026-12-23",
       "applyEnd": "2027-01-19",
       "postedAt": "2026-12-24T00:00:00+09:00",
-      "views": 1062,
+      "views": 2445,
       "industries": [
         "통신망",
         "전남광주",
@@ -698,7 +698,7 @@
         "수성알파시티"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-da35734143400497",
@@ -720,7 +720,7 @@
       "applyStart": null,
       "applyEnd": null,
       "postedAt": "2026-12-23T00:00:00+09:00",
-      "views": 4971,
+      "views": 5891,
       "ageMin": 60,
       "ageMax": 120,
       "industries": [
@@ -738,7 +738,7 @@
         "근로자채용"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-9e3225a9c9e6ef8e",
@@ -759,7 +759,7 @@
       "applyStart": null,
       "applyEnd": null,
       "postedAt": "2026-12-23T00:00:00+09:00",
-      "views": 3686,
+      "views": 4437,
       "industries": [
         "중소기업경영안정자금",
         "대구신용보증재단",
@@ -775,7 +775,7 @@
         "중기업"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-bc69234b11898643",
@@ -797,7 +797,7 @@
       "applyStart": null,
       "applyEnd": null,
       "postedAt": "2026-12-23T00:00:00+09:00",
-      "views": 3603,
+      "views": 4297,
       "industries": [
         "이자차액",
         "중소기업육성자금",
@@ -813,7 +813,7 @@
         "군포시"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-00915f43e2ffbee5",
@@ -834,7 +834,7 @@
       "applyStart": "2026-11-17",
       "applyEnd": "2027-01-22",
       "postedAt": "2026-12-23T00:00:00+09:00",
-      "views": 3188,
+      "views": 3827,
       "industries": [
         "국가지능정보화",
         "정보방송통신",
@@ -850,7 +850,7 @@
         "전남광주"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-d8c575e81df5d307",
@@ -871,7 +871,7 @@
       "applyStart": null,
       "applyEnd": null,
       "postedAt": "2026-12-23T00:00:00+09:00",
-      "views": 11058,
+      "views": 12996,
       "industries": [
         "중소기업연구인력지원",
         "중소기업신사업전환기술개발",
@@ -887,7 +887,7 @@
         "탄소감축기술개발"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-132090cd3e91a809",
@@ -908,7 +908,7 @@
       "applyStart": "2026-12-22",
       "applyEnd": "2027-01-11",
       "postedAt": "2026-12-23T00:00:00+09:00",
-      "views": 5852,
+      "views": 7028,
       "industries": [
         "4족보행로봇",
         "고속도로",
@@ -924,7 +924,7 @@
         "도공마켓"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-42210e757b8bf455",
@@ -944,7 +944,7 @@
       "applyStart": null,
       "applyEnd": null,
       "postedAt": "2026-12-23T00:00:00+09:00",
-      "views": 5418,
+      "views": 6450,
       "industries": [
         "산업기술혁신사업",
         "전남광주",
@@ -960,7 +960,7 @@
         "산업통상부"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-599024cb146eb783",
@@ -981,7 +981,7 @@
       "applyStart": "2026-12-22",
       "applyEnd": "2027-01-22",
       "postedAt": "2026-12-23T00:00:00+09:00",
-      "views": 4475,
+      "views": 5687,
       "industries": [
         "공예문화산",
         "전남광주",
@@ -997,7 +997,7 @@
         "현장실무"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-5e51edb53d6e862e",
@@ -1017,7 +1017,7 @@
       "applyStart": "2026-12-22",
       "applyEnd": "2027-01-21",
       "postedAt": "2026-12-23T00:00:00+09:00",
-      "views": 2753,
+      "views": 3324,
       "industries": [
         "생산기반시설",
         "농촌융복합인증",
@@ -1033,7 +1033,7 @@
         "강원특별자치도"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-43adc84ebf5b7fe3",
@@ -1054,7 +1054,7 @@
       "applyStart": null,
       "applyEnd": null,
       "postedAt": "2026-12-23T00:00:00+09:00",
-      "views": 11619,
+      "views": 14620,
       "industries": [
         "공급망지원자금",
         "긴급경영안정지원자금",
@@ -1070,7 +1070,7 @@
         "직접융자"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-15caea8d372bde7f",
@@ -1092,7 +1092,7 @@
       "applyStart": null,
       "applyEnd": null,
       "postedAt": "2026-12-23T00:00:00+09:00",
-      "views": 3949,
+      "views": 4786,
       "ageMin": 60,
       "ageMax": 120,
       "industries": [
@@ -1110,7 +1110,7 @@
         "인턴지원금"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-5fc8c0b9cef801d3",
@@ -1131,7 +1131,7 @@
       "applyStart": "2026-12-22",
       "applyEnd": "2027-01-13",
       "postedAt": "2026-12-23T00:00:00+09:00",
-      "views": 3025,
+      "views": 3575,
       "industries": [
         "라벨전시회",
         "건조식품",
@@ -1147,7 +1147,7 @@
         "통조림"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-59717ea782abe567",
@@ -1169,7 +1169,7 @@
       "applyStart": "2026-12-21",
       "applyEnd": "2027-01-06",
       "postedAt": "2026-12-23T00:00:00+09:00",
-      "views": 2422,
+      "views": 2921,
       "industries": [
         "진도아리랑",
         "전남광주",
@@ -1185,7 +1185,7 @@
         "농수산가공품"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-891212705bf86b0f",
@@ -1207,7 +1207,7 @@
       "applyStart": "2026-12-21",
       "applyEnd": "2027-01-06",
       "postedAt": "2026-12-23T00:00:00+09:00",
-      "views": 2748,
+      "views": 3257,
       "industries": [
         "진도아리랑",
         "청년창업인",
@@ -1223,7 +1223,7 @@
         "농수산유통업체"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-2119d9c9d4719307",
@@ -1244,7 +1244,7 @@
       "applyStart": "2026-12-21",
       "applyEnd": "2026-12-28",
       "postedAt": "2026-12-23T00:00:00+09:00",
-      "views": 2408,
+      "views": 2879,
       "industries": [
         "강원특별자치도경제진흥원",
         "강원특별자치도",
@@ -1260,7 +1260,7 @@
         "인제군"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-63e1fa010f199d0d",
@@ -1282,7 +1282,7 @@
       "applyStart": "2026-12-22",
       "applyEnd": "2027-01-07",
       "postedAt": "2026-12-23T00:00:00+09:00",
-      "views": 2263,
+      "views": 2735,
       "industries": [
         "전남광주",
         "전남광주통합특별시",
@@ -1298,7 +1298,7 @@
         "여수시"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-054a8b266de419cc",
@@ -1318,7 +1318,7 @@
       "applyStart": "2026-12-21",
       "applyEnd": "2027-01-07",
       "postedAt": "2026-12-22T00:00:00+09:00",
-      "views": 4823,
+      "views": 5260,
       "industries": [
         "미국암연구학회",
         "항암",
@@ -1334,7 +1334,7 @@
         "기술홍보"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-2ed8cb805bcb7a37",
@@ -1354,7 +1354,7 @@
       "applyStart": "2026-12-17",
       "applyEnd": "2026-12-27",
       "postedAt": "2026-12-22T00:00:00+09:00",
-      "views": 7612,
+      "views": 8827,
       "industries": [
         "전남광주",
         "전북특별자치도",
@@ -1370,7 +1370,7 @@
         "수입기업"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-c3d1028b94fc8846",
@@ -1391,7 +1391,7 @@
       "applyStart": "2027-01-04",
       "applyEnd": "2027-01-29",
       "postedAt": "2026-12-22T00:00:00+09:00",
-      "views": 4385,
+      "views": 4763,
       "industries": [
         "농어촌육성기금",
         "농어업법인",
@@ -1407,7 +1407,7 @@
         "농어업"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-05abea0762cda749",
@@ -1428,7 +1428,7 @@
       "applyStart": "2027-01-25",
       "applyEnd": "2027-02-12",
       "postedAt": "2026-12-22T00:00:00+09:00",
-      "views": 3555,
+      "views": 3916,
       "industries": [
         "원예작물분야",
         "농업기술센터",
@@ -1444,7 +1444,7 @@
         "원예작물"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-9619235ecf13a9be",
@@ -1464,7 +1464,7 @@
       "applyStart": "2027-01-25",
       "applyEnd": "2027-02-12",
       "postedAt": "2026-12-22T00:00:00+09:00",
-      "views": 3474,
+      "views": 3802,
       "industries": [
         "환경농업",
         "농업기술센터",
@@ -1480,7 +1480,7 @@
         "환경농업분야"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-d4ae388c1a3735d3",
@@ -1501,7 +1501,7 @@
       "applyStart": "2027-01-04",
       "applyEnd": "2027-01-20",
       "postedAt": "2026-12-22T00:00:00+09:00",
-      "views": 5104,
+      "views": 5558,
       "industries": [
         "재생의료기술개발",
         "첨단바이오융복합제제",
@@ -1517,7 +1517,7 @@
         "범부처재생의료기술개발사업단"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-8fd1e5918501e265",
@@ -1538,7 +1538,7 @@
       "applyStart": "2027-01-25",
       "applyEnd": "2027-02-12",
       "postedAt": "2026-12-22T00:00:00+09:00",
-      "views": 3082,
+      "views": 3401,
       "industries": [
         "농촌자원분야",
         "쿨링키트",
@@ -1554,7 +1554,7 @@
         "온열질환예방"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-d07a45e253e01b84",
@@ -1575,7 +1575,7 @@
       "applyStart": "2026-12-28",
       "applyEnd": "2027-01-10",
       "postedAt": "2026-12-22T00:00:00+09:00",
-      "views": 4325,
+      "views": 4744,
       "industries": [
         "행사장임차료",
         "방콕",
@@ -1591,7 +1591,7 @@
         "무역사절단"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-0ba0ea9c5495c63a",
@@ -1612,7 +1612,7 @@
       "applyStart": "2026-12-21",
       "applyEnd": "2027-01-18",
       "postedAt": "2026-12-22T00:00:00+09:00",
-      "views": 7966,
+      "views": 8713,
       "industries": [
         "전남광주",
         "지식재산처",
@@ -1628,7 +1628,7 @@
         "표준화"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-de69c6717ef16906",
@@ -1651,7 +1651,7 @@
       "applyStart": "2027-01-04",
       "applyEnd": "2027-06-30",
       "postedAt": "2026-12-22T00:00:00+09:00",
-      "views": 8948,
+      "views": 9820,
       "industries": [
         "전남광주",
         "멘토비",
@@ -1667,7 +1667,7 @@
         "미래내일일경험"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-502feb7a78e325ab",
@@ -1688,7 +1688,7 @@
       "applyStart": "2026-12-29",
       "applyEnd": "2027-01-13",
       "postedAt": "2026-12-22T00:00:00+09:00",
-      "views": 7248,
+      "views": 7970,
       "industries": [
         "권역별 성장엔진",
         "제품화All-in-One팩",
@@ -1704,7 +1704,7 @@
         "전남광주"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-e567a6833c11a6cb",
@@ -1725,7 +1725,7 @@
       "applyStart": "2026-12-21",
       "applyEnd": "2027-01-08",
       "postedAt": "2026-12-22T00:00:00+09:00",
-      "views": 6427,
+      "views": 7227,
       "industries": [
         "전남광주",
         "산업통상부",
@@ -1741,7 +1741,7 @@
         "부스장치비"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-e1a1e3e24a61ed32",
@@ -1763,7 +1763,7 @@
       "applyStart": "2027-01-11",
       "applyEnd": "2027-01-22",
       "postedAt": "2026-12-22T00:00:00+09:00",
-      "views": 10686,
+      "views": 11595,
       "industries": [
         "5극3특",
         "전남광주",
@@ -1779,7 +1779,7 @@
         "공정혁신"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-41a02be4b93d867b",
@@ -1800,7 +1800,7 @@
       "applyStart": "2026-12-16",
       "applyEnd": "2026-12-30",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 8910,
+      "views": 9462,
       "ageMin": 19,
       "ageMax": 39,
       "industries": [
@@ -1818,7 +1818,7 @@
         "청년가게"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-2f165dfe07da01c9",
@@ -1839,7 +1839,7 @@
       "applyStart": "2027-01-04",
       "applyEnd": "2027-01-29",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 4643,
+      "views": 5065,
       "industries": [
         "농업기술센터",
         "농업기술보급",
@@ -1855,7 +1855,7 @@
         "농업법인"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-c78c4526634ceb42",
@@ -1876,7 +1876,7 @@
       "applyStart": "2027-01-04",
       "applyEnd": "2027-01-08",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 6040,
+      "views": 6445,
       "industries": [
         "네트워크구축",
         "마을기업육성사업",
@@ -1892,7 +1892,7 @@
         "재지정"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-eb7efe47f05766f5",
@@ -1914,7 +1914,7 @@
       "applyStart": "2026-12-21",
       "applyEnd": "2027-01-22",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 10854,
+      "views": 11537,
       "industries": [
         "자연냉매",
         "친환경냉매사용기기",
@@ -1930,7 +1930,7 @@
         "전남광주"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-642f73500eb825f9",
@@ -1951,7 +1951,7 @@
       "applyStart": "2026-12-16",
       "applyEnd": "2027-01-07",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 5115,
+      "views": 5497,
       "industries": [
         "양자센싱",
         "우주항공",
@@ -1967,7 +1967,7 @@
         "단독"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-e1012f96ae14a933",
@@ -1989,7 +1989,7 @@
       "applyStart": "2026-12-21",
       "applyEnd": "2027-01-08",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 28443,
+      "views": 31303,
       "industries": [
         "산업패키지바우처",
         "전남광주",
@@ -2005,7 +2005,7 @@
         "산업통상부"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-8be34f28b0056391",
@@ -2027,7 +2027,7 @@
       "applyStart": "2026-12-21",
       "applyEnd": "2027-01-08",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 13349,
+      "views": 14340,
       "industries": [
         "통상애로",
         "긴급대응바우처",
@@ -2043,7 +2043,7 @@
         "산업통상부"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-e9b0526ba88bcc0d",
@@ -2064,7 +2064,7 @@
       "applyStart": "2026-12-15",
       "applyEnd": "2026-12-30",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 5604,
+      "views": 6090,
       "industries": [
         "동작인식",
         "피지컬인터랙티브",
@@ -2080,7 +2080,7 @@
         "실증거점"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-072a00a9e40822ad",
@@ -2101,7 +2101,7 @@
       "applyStart": "2026-12-11",
       "applyEnd": "2027-01-04",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 7757,
+      "views": 8486,
       "industries": [
         "전남광주",
         "전남광주통합특별시",
@@ -2117,7 +2117,7 @@
         "문화기술"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-4c4e9ab04bc2a001",
@@ -2138,7 +2138,7 @@
       "applyStart": null,
       "applyEnd": null,
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 5375,
+      "views": 5800,
       "industries": [
         "CIPS",
         "전남광주",
@@ -2154,7 +2154,7 @@
         "반려동물산업"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-bd4c255d87fb380c",
@@ -2175,7 +2175,7 @@
       "applyStart": "2026-11-30",
       "applyEnd": "2027-01-08",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 10935,
+      "views": 11997,
       "industries": [
         "제어권한",
         "보안공격탐지",
@@ -2191,7 +2191,7 @@
         "전남광주"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-8344e0e6b11fcaef",
@@ -2213,7 +2213,7 @@
       "applyStart": "2026-12-18",
       "applyEnd": "2026-12-31",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 5366,
+      "views": 5758,
       "industries": [
         "원투자파트너스",
         "4극3특",
@@ -2229,7 +2229,7 @@
         "전북특별자치도"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-7e63ef556a723f96",
@@ -2251,7 +2251,7 @@
       "applyStart": "2026-12-21",
       "applyEnd": "2027-01-06",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 7446,
+      "views": 8446,
       "industries": [
         "통신업",
         "하청",
@@ -2267,7 +2267,7 @@
         "종합건설업체"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-c62a68abe182b34d",
@@ -2288,7 +2288,7 @@
       "applyStart": "2026-12-21",
       "applyEnd": "2027-01-06",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 5936,
+      "views": 6363,
       "industries": [
         "Africa",
         "Egy Beauty",
@@ -2304,7 +2304,7 @@
         "산업통상부"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-144f9bb180a95924",
@@ -2325,7 +2325,7 @@
       "applyStart": "2026-12-21",
       "applyEnd": "2027-01-08",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 4297,
+      "views": 4696,
       "industries": [
         "반려동물식품",
         "전남광주",
@@ -2341,7 +2341,7 @@
         "ZOOMARK"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-6eca8e11c588341c",
@@ -2362,7 +2362,7 @@
       "applyStart": "2026-12-18",
       "applyEnd": "2026-12-31",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 3938,
+      "views": 4226,
       "industries": [
         "전남광주",
         "요소 수급",
@@ -2378,7 +2378,7 @@
         "기존 공급망 활용형"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-6f368f1f29e0281b",
@@ -2399,7 +2399,7 @@
       "applyStart": "2026-12-21",
       "applyEnd": "2027-01-15",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 7770,
+      "views": 8397,
       "industries": [
         "서울경제진흥원",
         "리빙",
@@ -2415,7 +2415,7 @@
         "우수제품"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-15442815234d00f5",
@@ -2436,7 +2436,7 @@
       "applyStart": "2026-12-18",
       "applyEnd": "2027-01-06",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 6447,
+      "views": 7038,
       "industries": [
         "전남광주",
         "제품화패키지",
@@ -2452,7 +2452,7 @@
         "기획형"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-8728994b61849c64",
@@ -2473,7 +2473,7 @@
       "applyStart": "2026-12-16",
       "applyEnd": "2027-01-08",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 7916,
+      "views": 8380,
       "industries": [
         "전남광주",
         "산업통상부",
@@ -2489,7 +2489,7 @@
         "엑셀러레이터"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-9e589488a9e9b723",
@@ -2510,7 +2510,7 @@
       "applyStart": "2026-12-18",
       "applyEnd": "2026-12-28",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 3630,
+      "views": 3925,
       "industries": [
         "다구",
         "다기",
@@ -2526,7 +2526,7 @@
         "하동군"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-9911ade6436f417b",
@@ -2547,7 +2547,7 @@
       "applyStart": "2026-12-21",
       "applyEnd": "2027-01-20",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 8038,
+      "views": 8962,
       "industries": [
         "전남광주",
         "무단선점",
@@ -2563,7 +2563,7 @@
         "K-브랜드"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-accf7438d420cce9",
@@ -2584,7 +2584,7 @@
       "applyStart": "2026-12-18",
       "applyEnd": "2027-02-26",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 6221,
+      "views": 6858,
       "industries": [
         "전자폐기물",
         "환경기술개발사업",
@@ -2600,7 +2600,7 @@
         "오존관리"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-4281af2fa4c4cc35",
@@ -2620,7 +2620,7 @@
       "applyStart": "2026-12-18",
       "applyEnd": "2027-01-15",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 2969,
+      "views": 3198,
       "industries": [
         "병해충",
         "곡물건조기",
@@ -2636,7 +2636,7 @@
         "저온저장고"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-7d73434cdb4fcd9b",
@@ -2656,7 +2656,7 @@
       "applyStart": "2026-12-18",
       "applyEnd": "2027-01-15",
       "postedAt": "2026-12-21T00:00:00+09:00",
-      "views": 2979,
+      "views": 3233,
       "industries": [
         "필수농자재",
         "영세농가",
@@ -2672,7 +2672,7 @@
         "산청군"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-08b0029d2b9169a5",
@@ -2694,7 +2694,7 @@
       "applyStart": null,
       "applyEnd": null,
       "postedAt": "2026-12-18T00:00:00+09:00",
-      "views": 24339,
+      "views": 25211,
       "ageMin": 19,
       "ageMax": 39,
       "industries": [
@@ -2712,7 +2712,7 @@
         "지정증서"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-5171c7b42960181f",
@@ -2733,7 +2733,7 @@
       "applyStart": "2026-12-28",
       "applyEnd": "2027-01-11",
       "postedAt": "2026-12-18T00:00:00+09:00",
-      "views": 13593,
+      "views": 14076,
       "industries": [
         "ALV설계",
         "자율하역이송장비",
@@ -2749,7 +2749,7 @@
         "피지컬AI"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-106671d34ba34f1b",
@@ -2770,7 +2770,7 @@
       "applyStart": "2027-01-08",
       "applyEnd": "2027-02-28",
       "postedAt": "2026-12-18T00:00:00+09:00",
-      "views": 11645,
+      "views": 11948,
       "industries": [
         "유통업체상담회",
         "기술지원료",
@@ -2786,7 +2786,7 @@
         "부스장치비"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     },
     {
       "id": "bizinfo-8e9d6d22dc99a5d9",
@@ -2807,7 +2807,7 @@
       "applyStart": "2026-12-21",
       "applyEnd": "2027-01-20",
       "postedAt": "2026-12-18T00:00:00+09:00",
-      "views": 10772,
+      "views": 11071,
       "industries": [
         "어업인단체",
         "해양수산사업",
@@ -2823,7 +2823,7 @@
         "어촌계"
       ],
       "dataOrigin": "live",
-      "collectedAt": "2026-12-24T22:10:30.331Z"
+      "collectedAt": "2026-12-25T20:58:30.194Z"
     }
   ]
 }
