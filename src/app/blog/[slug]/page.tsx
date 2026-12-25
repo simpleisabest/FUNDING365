@@ -13,7 +13,7 @@ import { siteConfig } from "@/lib/site";
 import { BlogInteractiveDock, type DockNextTool } from "@/components/blog/BlogInteractiveDock";
 import type { BlogPost } from "@/lib/blog/posts";
 
-const DOCK_SKIP = /자주 묻는 질문|이어서 읽기|함께 읽|관련 글|목차/i;
+const DOCK_SKIP = /자주 묻는 질문|이어서 읽기|함께 읽|함께 보면|관련 글|목차/i;
 const DOCK_FALLBACK = [
   "이 글에서 설명한 첫 번째 준비 항목을 내 상황에 대입해 봤다",
   "마감일·금액을 내 달력과 숫자로 바꿔 적었다",
@@ -31,7 +31,10 @@ function checklistItems(post: BlogPost): string[] {
     if (out.some((x) => x === t || x.includes(t) || t.includes(x))) return;
     out.push(t);
   };
-  for (const section of post.sections) if (section.heading) add(section.heading);
+  // 질문형 소제목(2026-12-26)은 자가진단 항목이 아니라 본문 제목이므로 체크리스트에서 뺀다.
+  for (const section of post.sections) {
+    if (section.heading && !/[?？]\s*$/.test(section.heading.trim())) add(section.heading);
+  }
   if (out.length < 5) {
     for (const section of post.sections) {
       for (const bullet of section.bullets ?? []) if (out.length < 8) add(bullet, 36);
