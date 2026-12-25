@@ -22,13 +22,28 @@ export interface BlogStep {
   body: string;
 }
 
+/** 본문 안 비교표 (2026-12-26). 모바일에서는 가로 스크롤 상자 안에서만 넘친다. */
+export interface BlogTable {
+  caption?: string;
+  head: string[];
+  rows: string[][];
+}
+
 export interface BlogSection {
   heading?: string;
   paragraphs?: string[];
   bullets?: string[];
   steps?: BlogStep[];
+  table?: BlogTable;
   image?: BlogImage;
   callout?: { title: string; body: string };
+}
+
+/** 단계별 방법 안내표(HowTo 구조화 데이터) — 글 데이터에서 그대로 만든다. */
+export interface BlogHowTo {
+  name: string;
+  description: string;
+  steps: { name: string; text: string }[];
 }
 
 export interface BlogFaq {
@@ -54,6 +69,8 @@ export interface BlogPost {
   poster?: BlogImage;
   sections: BlogSection[];
   faq: BlogFaq[];
+  /** 있으면 HowTo JSON-LD를 함께 낸다. */
+  howto?: BlogHowTo;
   /** 글 끝에서 연결하는 자격 매칭 안내 문구 */
   cta?: { title: string; body: string; href: string; label: string };
 }

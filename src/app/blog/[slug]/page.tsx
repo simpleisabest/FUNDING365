@@ -180,6 +180,21 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           acceptedAnswer: { "@type": "Answer", text: item.answer },
         })),
       },
+      ...(post.howto
+        ? [
+            {
+              "@type": "HowTo",
+              "@id": `${url}#howto`,
+              name: post.howto.name,
+              description: post.howto.description,
+              step: post.howto.steps.map((step) => ({
+                "@type": "HowToStep",
+                name: step.name,
+                text: step.text,
+              })),
+            },
+          ]
+        : []),
     ],
   };
 

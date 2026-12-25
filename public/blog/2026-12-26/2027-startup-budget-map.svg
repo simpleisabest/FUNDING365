@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1260" width="900" height="1260" role="img" aria-label="2027년 창업지원 예산 4조 6,943억 원 지형도 — 융자·보증 38.9%, 사업화 32.6%, 기술개발 19.0%, 기타 9.5%. 사업화 1조 5,292억 원 가운데 모두의 창업 4,411억 원, 지역창업패키지 1,700억 원, 재도전 3대 사업 1,398억 원">
+  <rect width="900" height="1260" fill="#ffffff"/>
+
+  <text x="56" y="86" font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="40" font-weight="800" fill="#191f28">2027 창업지원 4조 6,943억</text>
+  <text x="56" y="132" font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#4e5968">전체 예산과 갚지 않아도 되는 사업화 자금을 나눠서 봅니다.</text>
+
+  <line x1="56" y1="166" x2="844" y2="166" stroke="#e5e8eb" stroke-width="2"/>
+
+  <text x="56" y="214" font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="800" fill="#1b64da">지원 유형별 비중</text>
+
+  <g font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+    <text x="56" y="260" font-size="23" font-weight="700" fill="#191f28">융자·보증 1조 8,255억 원 (38.9%) · 갚아야 하는 돈</text>
+    <rect x="56" y="274" width="788" height="32" rx="8" fill="#f2f4f6"/>
+    <rect x="56" y="274" width="306" height="32" rx="8" fill="#98a2b3"/>
+
+    <text x="56" y="358" font-size="23" font-weight="700" fill="#191f28">사업화 1조 5,292억 원 (32.6%) · 전년 대비 +87.6%</text>
+    <rect x="56" y="372" width="788" height="32" rx="8" fill="#f2f4f6"/>
+    <rect x="56" y="372" width="257" height="32" rx="8" fill="#3182f6"/>
+
+    <text x="56" y="456" font-size="23" font-weight="700" fill="#191f28">기술개발(R&amp;D) 8,929억 원 (19.0%)</text>
+    <rect x="56" y="470" width="788" height="32" rx="8" fill="#f2f4f6"/>
+    <rect x="56" y="470" width="150" height="32" rx="8" fill="#6aa9ff"/>
+
+    <text x="56" y="554" font-size="23" font-weight="700" fill="#191f28">기타 4,467억 원 (9.5%)</text>
+    <rect x="56" y="568" width="788" height="32" rx="8" fill="#f2f4f6"/>
+    <rect x="56" y="568" width="75" height="32" rx="8" fill="#d0d7e2"/>
+  </g>
+
+  <line x1="56" y1="642" x2="844" y2="642" stroke="#e5e8eb" stroke-width="2"/>
+
+  <text x="56" y="698" font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="27" font-weight="800" fill="#191f28">사업화 1조 5,292억 원의 핵심 3곳</text>
+  <text x="56" y="736" font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="21" fill="#4e5968">세 곳 합계 7,509억 원 · 사업화 예산의 49.1% (사업예산 단순 합산)</text>
+
+  <g font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+    <text x="56" y="800" font-size="23" font-weight="700" fill="#191f28">모두의 창업 4,411억 원 · 공고 2~3월</text>
+    <rect x="56" y="814" width="788" height="32" rx="8" fill="#f2f4f6"/>
+    <rect x="56" y="814" width="227" height="32" rx="8" fill="#3182f6"/>
+
+    <text x="56" y="898" font-size="23" font-weight="700" fill="#191f28">지역창업패키지 1,700억 원 · 공고 2월</text>
+    <rect x="56" y="912" width="788" height="32" rx="8" fill="#f2f4f6"/>
+    <rect x="56" y="912" width="88" height="32" rx="8" fill="#1b64da"/>
+
+    <text x="56" y="996" font-size="23" font-weight="700" fill="#191f28">재도전 3대 사업 1,398억 원 · 공고 1월·4월</text>
+    <rect x="56" y="1010" width="788" height="32" rx="8" fill="#f2f4f6"/>
+    <rect x="56" y="1010" width="72" height="32" rx="8" fill="#4a94ff"/>
+
+    <text x="56" y="1094" font-size="23" font-weight="700" fill="#191f28">나머지 사업화 사업 7,783억 원</text>
+    <rect x="56" y="1108" width="788" height="32" rx="8" fill="#f2f4f6"/>
+    <rect x="56" y="1108" width="401" height="32" rx="8" fill="#c9d6ea"/>
+  </g>
+
+  <text x="56" y="1206" font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="18" fill="#8b95a1">자료: 중소벤처기업부 2027년 창업지원사업 통합공고(공고 제2026-693호, 2026.12.24) · 지원금365</text>
+</svg>

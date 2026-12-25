@@ -39,6 +39,41 @@ export function PostArticle({
             </p>
           ))}
 
+          {section.table && (
+            <div className="overflow-x-auto rounded-2xl border border-line">
+              <table className="w-full border-collapse text-left text-[12.5px] leading-relaxed">
+                {section.table.caption && (
+                  <caption className="border-b border-line px-3 py-2 text-left text-[12px] font-bold text-subtle">
+                    {section.table.caption}
+                  </caption>
+                )}
+                <thead>
+                  <tr className="bg-surface-2">
+                    {section.table.head.map((cell) => (
+                      <th key={cell} scope="col" className="px-2.5 py-2 font-bold text-fg">
+                        {cell}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {section.table.rows.map((row, rowIndex) => (
+                    <tr key={`${post.slug}-tr-${index}-${rowIndex}`} className="border-t border-line">
+                      {row.map((cell, cellIndex) => (
+                        <td
+                          key={`${post.slug}-td-${index}-${rowIndex}-${cellIndex}`}
+                          className={cellIndex === 0 ? "px-2.5 py-2 align-top font-semibold text-fg" : "px-2.5 py-2 align-top text-muted"}
+                        >
+                          {cell}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+
           {section.bullets && (
             <ul className="flex flex-col gap-2 rounded-2xl bg-surface-2 px-4 py-3.5">
               {section.bullets.map((bullet) => (
