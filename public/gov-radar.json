@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T01:17:38.261Z",
+  "fetchedAt": "2026-12-26T22:46:32.790Z",
   "generator": "scripts/gov-radar.mjs",
   "title": "정부·국세청·공공기관 실시간 소식 레이더",
   "note": "각 기관의 공개 목록·RSS·공개 브리핑만 하루 한 번 읽어 제목·출처·날짜·원문 링크와 짧은 요약으로 정리합니다. 내용은 원문 기관에서 확인하세요.",
@@ -23,7 +23,7 @@
       "url": "https://www.nts.go.kr",
       "ok": true,
       "itemCount": 16,
-      "fetchedAt": "2026-12-26T01:17:38.264Z"
+      "fetchedAt": "2026-12-26T22:46:32.816Z"
     },
     {
       "id": "president",
@@ -31,7 +31,7 @@
       "url": "https://www.president.go.kr/briefings",
       "ok": true,
       "itemCount": 16,
-      "fetchedAt": "2026-12-26T01:18:05.643Z"
+      "fetchedAt": "2026-12-26T22:46:58.378Z"
     },
     {
       "id": "mss",
@@ -39,7 +39,7 @@
       "url": "https://www.mss.go.kr/site/smba",
       "ok": true,
       "itemCount": 20,
-      "fetchedAt": "2026-12-26T01:18:06.882Z"
+      "fetchedAt": "2026-12-26T22:46:59.057Z"
     },
     {
       "id": "korea",
@@ -47,7 +47,7 @@
       "url": "https://www.korea.kr/briefing/pressReleaseList.do",
       "ok": true,
       "itemCount": 36,
-      "fetchedAt": "2026-12-26T01:18:51.258Z"
+      "fetchedAt": "2026-12-26T22:47:44.152Z"
     },
     {
       "id": "seoul",
@@ -55,7 +55,7 @@
       "url": "https://news.seoul.go.kr/gov/feed",
       "ok": true,
       "itemCount": 10,
-      "fetchedAt": "2026-12-26T01:18:56.932Z"
+      "fetchedAt": "2026-12-26T22:47:46.997Z"
     },
     {
       "id": "bizinfo",
@@ -63,7 +63,7 @@
       "url": "https://www.bizinfo.go.kr",
       "ok": true,
       "itemCount": 22,
-      "fetchedAt": "2026-12-26T01:18:58.965Z"
+      "fetchedAt": "2026-12-26T22:47:48.586Z"
     },
     {
       "id": "sbiz",
@@ -71,7 +71,7 @@
       "url": "https://www.bizinfo.go.kr",
       "ok": true,
       "itemCount": 0,
-      "fetchedAt": "2026-12-26T01:17:38.261Z",
+      "fetchedAt": "2026-12-26T22:46:32.790Z",
       "note": "소상공인시장진흥공단 공고는 기업마당 공개 공고 중 기관명으로 분류합니다."
     }
   ],
@@ -89,6 +89,19 @@
   },
   "items": [
     {
+      "id": "korea-6c3ac6434005",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "반디돌봄센터 찾은 강유정 장관, \"예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것\"",
+      "summary": "반디돌봄센터 찾은 강유정 장관, \"예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것\" 관련 보도자료 내용입니다. 자세한 사항은 붙임파일( 1226 문체부보도자료-강유정 장관 예술인 자녀돌봄센터 방문.pdf)을 참고하시기 바랍니다.",
+      "organization": "문화체육관광부",
+      "publishedAt": "2026-12-26T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795412",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
+    {
       "id": "president-95a225d60955",
       "sourceId": "president",
       "sourceLabel": "대통령실",
@@ -100,6 +113,19 @@
       "url": "https://www.president.go.kr/briefings/XNmktZbh",
       "dataOrigin": "live",
       "category": "대통령실"
+    },
+    {
+      "id": "korea-5421c3eff7aa",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방역관리 강화",
+      "summary": "구제역 중앙사고수습본부(본부장 송미령 농림축산식품부장관, 이하 '중수본')는 12월 25일(금) 충청북도 청주 및 충주 방역지역 내 농장에 대한 예찰 강화 검사에서 구제역이 추가 확인되어 방역관리를 강화한다고 밝혔다. 1.",
+      "organization": "농림축산식품부",
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795411",
+      "dataOrigin": "live",
+      "category": "정부정책"
     },
     {
       "id": "korea-e785ba9b8ac1",
@@ -466,32 +492,6 @@
       "category": "정부정책"
     },
     {
-      "id": "korea-5491ce4967d0",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "6·25 전사자 유해발굴사업 관계기관 협의회 개최…유해발굴 성과제고 방안 모색",
-      "summary": "국방부는 12월 24일(목), 국방컨벤션에서 6·25 전사자 유해발굴사업 성과제고를 위한 관계기관 협의회를 개최했습니다.ㅇ「유해발굴사업 관계기관 협의회」는 6·25 전쟁세대의 고령화, 국토개발에 따른 지형변화 등으로 인해 갈수록 어려워지는 유해발굴 사업의 여건을 고려하여 범정부 차원의…",
-      "organization": "국방부",
-      "publishedAt": "2026-12-24T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795363",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-f685142ee4d2",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "저수온 재난 예·경보 '주의' 단계 발령",
-      "summary": "경보 '주의' 단계 발령 - 서해 연안 및 남해서부 내만 14개 해역에 저수온 예비특보 발표 - 주말 한파로 수온 급락 예상... 사료 공급량 조절과 보온시설 점검 당부 해양수산부(장관 황종우)는 12월 24일(목) 15시 부로 저수온 재난 예·경보 '주의*'단계를 발령한다고 밝혔다.",
-      "organization": "해양수산부",
-      "publishedAt": "2026-12-24T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795360",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
       "id": "bizinfo-f4025a85271e",
       "sourceId": "bizinfo",
       "sourceLabel": "기업마당",
@@ -525,7 +525,7 @@
       "sourceLabel": "기업마당",
       "channel": "지원사업 공고",
       "title": "2027년 양자전환 애로기술 해결 및 사업화 과제 수요접수 공고",
-      "summary": "KRISS 전문가들의 축적된 양자 관련 연구성과 및 기술개발 경험을 토대로 양자컴퓨팅 적용을 위한 제품(소재ㆍ부품ㆍ장비) 개발 시 발생되는 기술적 난제를 KRISS의 전문가 기술지원을 통해 양자전환(QX: Quantum Transformation)…",
+      "summary": "KRISS 전문가들의 축적된 양자 관련 연구성과 및 기술개발 경퇘을 토대로 양자컴퓨팅 적용을 위한 제품(소재ㆍ부품ㆍ장비) 개발 시 발생되는 기술적 난제를 KRISS의 전문가 기술지원을 통해 양자전환(QX: Quantum Transformation)…",
       "organization": "한국표준과학연구원",
       "publishedAt": "2026-12-24T00:00:00+09:00",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128538",
@@ -609,7 +609,7 @@
       "sourceLabel": "기업마당",
       "channel": "지원사업 공고",
       "title": "2026년 창업도시 울산 스타트업 정주지원 플랫폼(STAY-UP) 사업 변경 공고",
-      "summary": "울산으로 이전한 창업기업과 울산에서 창업할 예비창업자의 안정적인 정착을 위해 주거비와 사무실 임차료를 지원하오니 많은 신청 바랍니다. 다음 요건을 모두 충족하는 창업기업 또는 예비창업자 ① 이전기업 울산 이전 전 타 지역에 소재한 창업기업…",
+      "summary": "울산으로 이전한 창업기업과 울산에서 창업할 예비창업자의 안정적인 정착을 위해 주거비와 사무실 입차료를 지원하오니 많은 신청 바랍니다. 다음 요건을 모두 충족하는 창업기업 또는 예비창업자 ① 이전기업 울산 이전 전 타 지역에 소재한 창업기업…",
       "organization": "울산창조경제혁신센터",
       "publishedAt": "2026-12-24T00:00:00+09:00",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128532",
@@ -623,7 +623,7 @@
       "sourceLabel": "기업마당",
       "channel": "지원사업 공고",
       "title": "2026년 강원연구개발특구육성(R&D)사업 강원 특구 배치 프로그램 2기 창업기업 모집 공고",
-      "summary": "재단법인 강원창조경제혁신센터에서는 강원연구개발특구 특화 산업 분야의 유망 창업 기업을 발굴하고, 센터 직접투자 및 후속 투자 연계를 지원하는「강원 특구 배치 프로그램 2기」에 참여할 창업 기업을 모집합니다.",
+      "summary": "재단법인 강원창조경제혁신센터에서는 강원연구개발특구 특화 사업 분야의 유망 창업 기업을 발굴하고, 센터 직접투자 및 후속 투자 연계를 지원하는「강원 특구 배치 프로그램 2기」에 참여할 창업 기업을 모집합니다.",
       "organization": "강원창조경제혁신센터",
       "publishedAt": "2026-12-24T00:00:00+09:00",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128531",
@@ -665,7 +665,7 @@
       "sourceLabel": "기업마당",
       "channel": "지원사업 공고",
       "title": "충남 2027년 중국(상하이) 시장개척단 참가기업 추가모집 공고",
-      "summary": "충청남도와 충남경제진흥원에서는 글로벌 지정학적 변화 속에서 도내 중소기업의 새로운 수출 활로를 개척하고 성공적인 중국 시장 진입을 지원하기 위해「2027년 충남 중국(상하이) 시장개척단」참여기업을 추가 모집하오니 많은 참여 바랍니다.",
+      "summary": "충청남도와 충남경제진흥원에서는 글로벌 지정학적 변화 속에서 도내 중소기업의 새로운 수출 활로를 개척하고 성공적인 중국 시장 진입을 지원하기 위해「2027년 충남 중국(상하이) 시잊w��척단」참여기업을 추가 모집하오니 많은 참여 바랍니다.",
       "organization": "충남경제진흥원",
       "publishedAt": "2026-12-24T00:00:00+09:00",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128527",
