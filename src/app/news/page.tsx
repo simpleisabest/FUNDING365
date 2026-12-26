@@ -98,6 +98,65 @@ export default async function NewsPage({ searchParams }: NewsPageProps) {
           </dl>
         </section>
 
+        {/* ── 최신 공고 최신판: 2027년 창업지원사업 통합공고 (2026-12-27) ── */}
+        {!activeCategory && (
+          <section
+            aria-labelledby="news-featured-2027-title"
+            className="card-toss mt-3 p-5 md:p-6"
+          >
+            <p className="inline-flex items-center gap-1.5 rounded-full bg-brand-soft px-2.5 py-1 text-[12px] font-bold text-brand-strong">
+              <Sparkles aria-hidden className="size-3.5" />
+              2026.12.24 최신 공고 · 2027년 창업지원사업 통합공고
+            </p>
+            <h2
+              id="news-featured-2027-title"
+              className="mt-2 text-[20px] leading-[1.35] font-extrabold text-fg md:text-[22px]"
+            >
+              2027년 창업지원사업 통합공고 — 4조 6,943억 원 · 521개 사업
+            </h2>
+            <p className="mt-1 text-[13.5px] leading-relaxed text-muted">
+              중소벤처기업부 공고 제2026-693호(2026년 12월 24일). 중앙부처 16개와 지방정부 96개, 모두
+              112개 기관의 521개 사업입니다. 이 가운데 새로 신청을 받는 공고예산은 3조 7,544억 원입니다.
+            </p>
+            <dl className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+              {[
+                ["전체 예산", "4조 6,943억 원"],
+                ["참여 기관", "112개"],
+                ["사업 수", "521개"],
+                ["신규 모집", "3조 7,544억 원"],
+              ].map(([label, value]) => (
+                <div key={label} className="rounded-2xl bg-surface-2 px-4 py-3">
+                  <dt className="text-[12px] font-semibold text-subtle">{label}</dt>
+                  <dd className="mt-0.5 text-[17px] font-extrabold text-fg tabular-nums">{value}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-3 rounded-2xl bg-surface-2 px-4 py-3 text-[13px] leading-relaxed text-muted">
+              <strong className="font-bold text-fg">무상 지원 핵심 5선</strong> — 모두의 창업 프로젝트
+              4,411억 원 · 재도전 3대 사업 1,398억 원 · 창업도시 1,700억 원 + 지방정부 1,820억 원 ·
+              글로벌 기업 협업 600억 원 · 소상공인 건강돌봄비 1,330억 원
+            </p>
+            <div className="mt-3 flex flex-col gap-2 sm:flex-row">
+              <Link
+                href="/blog/2027-startup-funding-three-programs"
+                className="inline-flex h-11 items-center justify-center gap-1.5 rounded-xl bg-brand px-4 text-[14px] font-bold text-brand-fg transition-colors hover:bg-brand-strong"
+              >
+                2027 통합공고 최신판 가이드
+                <ArrowUpRight aria-hidden className="size-4" />
+              </Link>
+              <a
+                href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?cat=&condition=searchPblancNm&condition1=AND&cpage=1&hashCode=&keyword=&orderGb=&pblancId=PBLN_000000000128529&preKeywords=&rows=15"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex h-11 items-center justify-center gap-1.5 rounded-xl bg-surface-2 px-4 text-[14px] font-bold text-fg transition-colors hover:bg-surface-3"
+              >
+                기업마당 공고 원문
+                <ArrowUpRight aria-hidden className="size-4" />
+              </a>
+            </div>
+          </section>
+        )}
+
         <nav aria-label="소식 분류" className="mt-3 flex flex-wrap gap-2">
           <Link
             href="/news"

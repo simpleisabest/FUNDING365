@@ -19,6 +19,8 @@
 - `charts/score-weights.svg` — 자격 매칭 점수 구성 도표
 - `charts/document-checklist.svg` — 신청 서류 체크리스트 도표
 - `charts/deadline-timeline.svg` — 마감 관리 타임라인 도표
+- `2026-12-26/2027-startup-budget-map.svg` — 2027 창업지원 예산 지형도
+- `2026-12-26/2027-startup-free-support-five.svg` — 2027 무상 지원 핵심 5선 도표
 
 ## 패밀리 로고·화면
 
