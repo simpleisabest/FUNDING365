@@ -29,3 +29,10 @@
 - `family/challenzia-screen.jpg`, `family/bizaito-screen.jpg` — 각 사이트 실제 화면 캡처
 
 사진은 1200×675로 잘라 압축했습니다(원본 비율과 다를 수 있습니다).
+
+## 2026-12-27 추가 (AI 제작 이미지)
+
+| 파일 | 제작 | 비고 |
+| --- | --- | --- |
+| `2026-12-27/2027-smallbiz-free-support-three-programs-cover.jpg` | 지원금365 (AI 이미지 생성 도구로 만든 배경 + 제목 합성) | 무료 도구로 제작, 외부 사진·유료 소재 사용 없음 |
+| `2026-12-27/2027-smallbiz-free-support-three-programs-poster.jpg` | 지원금365 (AI 이미지 생성 도구로 만든 배경 + 제목 합성) | 무료 도구로 제작, 외부 사진·유료 소재 사용 없음 |
