@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1260" width="900" height="1260" role="img" aria-label="2027년 무상 지원 핵심 5선 — 모두의 창업 프로젝트 4,411억 원, 재도전 3대 사업 1,398억 원, 창업도시 조성 1,700억 원과 지방정부 411개 사업 1,820억 원, 글로벌 기업 협업 600억 원, 소상공인 건강돌봄비 1,330억 원">
+  <rect width="900" height="1260" fill="#ffffff"/>
+
+  <text x="56" y="82" font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="40" font-weight="800" fill="#191f28">2027 무상 지원 핵심 5선</text>
+  <text x="56" y="126" font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="22" fill="#4e5968">갚지 않아도 되는 사업화·지원 사업만 골랐습니다.</text>
+  <text x="56" y="158" font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="19" fill="#8b95a1">중기부 공고 제2026-693호(2026.12.24) · 중기부 2027년 예산 기준</text>
+  <line x1="56" y1="180" x2="844" y2="180" stroke="#e5e8eb" stroke-width="2"/>
+
+  <g font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+    <!-- 1 -->
+    <rect x="56" y="204" width="788" height="170" rx="20" fill="#f7f9fc" stroke="#e5e8eb" stroke-width="2"/>
+    <circle cx="112" cy="289" r="30" fill="#3182f6"/>
+    <text x="112" y="300" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="164" y="254" font-size="26" font-weight="800" fill="#191f28">모두의 창업 프로젝트</text>
+    <text x="820" y="254" font-size="19" fill="#8b95a1" text-anchor="end">공고 2~3월</text>
+    <text x="164" y="300" font-size="32" font-weight="800" fill="#1b64da">4,411억 원</text>
+    <text x="164" y="340" font-size="20" fill="#4e5968">연 2회 2만 명 · 예비창업자·이종 창업 기창업자 · 최대 3,000만 원</text>
+
+    <!-- 2 -->
+    <rect x="56" y="392" width="788" height="170" rx="20" fill="#f7f9fc" stroke="#e5e8eb" stroke-width="2"/>
+    <circle cx="112" cy="477" r="30" fill="#3182f6"/>
+    <text x="112" y="488" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="164" y="442" font-size="26" font-weight="800" fill="#191f28">재도전 3대 사업</text>
+    <text x="820" y="442" font-size="19" fill="#8b95a1" text-anchor="end">공고 1월·4월</text>
+    <text x="164" y="488" font-size="32" font-weight="800" fill="#1b64da">1,398억 원</text>
+    <text x="164" y="528" font-size="20" fill="#4e5968">성공패키지 469억 · 성공학교 595억 · 응원프로젝트 334억 원</text>
+
+    <!-- 3 -->
+    <rect x="56" y="580" width="788" height="170" rx="20" fill="#f7f9fc" stroke="#e5e8eb" stroke-width="2"/>
+    <circle cx="112" cy="665" r="30" fill="#3182f6"/>
+    <text x="112" y="676" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="164" y="630" font-size="26" font-weight="800" fill="#191f28">창업도시 조성 + 지방정부</text>
+    <text x="820" y="630" font-size="19" fill="#8b95a1" text-anchor="end">공고 2월</text>
+    <text x="164" y="676" font-size="32" font-weight="800" fill="#1b64da">1,700억 원 + 1,820억 원</text>
+    <text x="164" y="716" font-size="20" fill="#4e5968">창업도시 조성 프로젝트 · 지방정부 411개 사업(1,820억 원)</text>
+
+    <!-- 4 -->
+    <rect x="56" y="768" width="788" height="170" rx="20" fill="#f7f9fc" stroke="#e5e8eb" stroke-width="2"/>
+    <circle cx="112" cy="853" r="30" fill="#3182f6"/>
+    <text x="112" y="864" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">4</text>
+    <text x="164" y="818" font-size="26" font-weight="800" fill="#191f28">글로벌 기업 협업 프로그램</text>
+    <text x="820" y="818" font-size="19" fill="#8b95a1" text-anchor="end">공고 2월</text>
+    <text x="164" y="864" font-size="32" font-weight="800" fill="#1b64da">600억 원</text>
+    <text x="164" y="904" font-size="20" fill="#4e5968">7년 이내 창업기업 · 글로벌 기업 협업을 통한 해외 진출 지원</text>
+
+    <!-- 5 -->
+    <rect x="56" y="956" width="788" height="170" rx="20" fill="#f7f9fc" stroke="#e5e8eb" stroke-width="2"/>
+    <circle cx="112" cy="1041" r="30" fill="#3182f6"/>
+    <text x="112" y="1052" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">5</text>
+    <text x="164" y="1006" font-size="26" font-weight="800" fill="#191f28">소상공인 건강돌봄비</text>
+    <text x="820" y="1006" font-size="19" fill="#8b95a1" text-anchor="end">2027년 신설</text>
+    <text x="164" y="1052" font-size="32" font-weight="800" fill="#1b64da">1,330억 원</text>
+    <text x="164" y="1092" font-size="20" fill="#4e5968">국가건강검진 수검 소상공인 최대 10만 원 · 7월 이후 지급 예상</text>
+  </g>
+
+  <line x1="56" y1="1154" x2="844" y2="1154" stroke="#e5e8eb" stroke-width="2"/>
+  <text x="56" y="1188" font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="17" fill="#8b95a1">⑤ 소상공인 건강돌봄비는 창업지원 통합공고가 아닌 중기부 2027년 예산 신설 사업입니다.</text>
+  <text x="56" y="1218" font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="17" fill="#8b95a1">자료: 중소벤처기업부 공고 제2026-693호(2026.12.24) · 중기부 2027년 예산 · 지원금365</text>
+</svg>

@@ -13,7 +13,7 @@ import { siteConfig } from "@/lib/site";
 import { BlogInteractiveDock, type DockNextTool } from "@/components/blog/BlogInteractiveDock";
 import type { BlogPost } from "@/lib/blog/posts";
 
-const DOCK_SKIP = /자주 묻는 질문|이어서 읽기|함께 읽|함께 보면|관련 글|목차/i;
+const DOCK_SKIP = /자주 묻는 질문|이어서 읽기|함께 읽|함께 보면|관련 글|목차|한눈에 보기/i;
 const DOCK_FALLBACK = [
   "이 글에서 설명한 첫 번째 준비 항목을 내 상황에 대입해 봤다",
   "마감일·금액을 내 달력과 숫자로 바꿔 적었다",
