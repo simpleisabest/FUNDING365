@@ -18,7 +18,7 @@ import { isCacheableRequest, withEdgeCache } from './src/lib/edge-cache';
 
 export { DOQueueHandler, DOShardedTagCache, BucketCachePurge } from './.open-next/worker.js';
 
-const PUBLIC_PATHS = [/^\/$/, /^\/programs\/[^/]+\/?$/, /^\/about\/?$/, /^\/privacy\/?$/, /^\/terms\/?$/];
+const PUBLIC_PATHS = [/^\/$/, /^\/programs\/[^/]+\/?$/, /^\/about\/?$/, /^\/privacy\/?$/, /^\/terms\/?$/, /^\/news\/?$/];
 
 /** 엣지 캐시해도 되는 공개 경로인지. */
 export function isPublicPath(pathname: string) {
@@ -28,6 +28,17 @@ export function isPublicPath(pathname: string) {
 const HSTS = 'max-age=31536000; includeSubDomains';
 /** 공개 HTML 의 캐시 정책(브라우저 10분 · 엣지 30분 · 하루까지 재검증 없이 응답). */
 const PUBLIC_HTML_CACHE = 'public, max-age=600, s-maxage=1800, stale-while-revalidate=86400';
+
+/**
+ * 엣지 캐시에는 넣지 않지만(월간 입찰 현황은 실시간에 가깝게 갱신) 누구에게나 같은 공개 HTML 인 경로.
+ * 브라우저가 1분만 기억하게 해 '공유 캐시 가능' 기준을 지키고, 입찰 현황은 1분 안에 다시 받아 온다.
+ */
+const SHORT_CACHE_PATHS = [/^\/sponsor\/?$/];
+const SHORT_HTML_CACHE = 'public, max-age=60, s-maxage=60, stale-while-revalidate=300';
+
+function isShortCachePath(pathname: string) {
+  return SHORT_CACHE_PATHS.some((pattern) => pattern.test(pathname));
+}
 
 type Handler = (request: Request, env: unknown, ctx: { waitUntil: (promise: Promise<unknown>) => void }) => Promise<Response>;
 
@@ -40,6 +51,13 @@ function withSeoHeaders(handler: Handler): Handler {
     // content-type 이 응답 중간에 붙는 경우(private 스트리밍)에도 캐시 정책을 놓치지 않게 한다.
     if (isCacheableRequest(request, isPublicPath) && response.status === 200) {
       headers.set('cache-control', PUBLIC_HTML_CACHE);
+    } else if (
+      request.method === 'GET' &&
+      response.status === 200 &&
+      !request.headers.get('authorization') &&
+      isShortCachePath(new URL(request.url).pathname)
+    ) {
+      headers.set('cache-control', SHORT_HTML_CACHE);
     }
     return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
   };
@@ -52,7 +70,7 @@ export default {
       // 공고 마감·상태가 자주 바뀌므로 신선도는 30분.
       freshSeconds: 1800,
       staleSeconds: 86400,
-      cacheHost: 'https://funding365.edge-cache.invalid/v2-20261227a',
+      cacheHost: 'https://funding365.edge-cache.invalid/v2-20261227b',
     }),
   ),
 };
