@@ -10,7 +10,7 @@ const base = {
   organization: "직접수행",
   source: "bizinfo",
   sourceUrl: "https://www.bizinfo.go.kr/",
-  category: "창업",
+  category: "사업화·창업",
   targets: ["중소기업"],
   regions: ["전국"],
   applyStart: "2026-12-21",
