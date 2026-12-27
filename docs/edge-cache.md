@@ -28,13 +28,17 @@
 | `/` (홈 · 필터 쿼리 포함) | ✅ |
 | `/programs/[id]` (공고 상세) | ✅ |
 | `/about`, `/privacy`, `/terms` | ✅ |
-| `/sponsor`, `/sponsor/[slot]` (실시간 입찰) | ❌ |
+| `/news` (정부·공공기관 소식 · 분류 쿼리 포함) | ✅ |
+| `/sponsor` (월간 입찰 현황 · 공개 문서, 60초만 캐시) | ❌ (머리글만 `public, max-age=60, s-maxage=60`) |
+| `/sponsor/[slot]` (실시간 입찰) | ❌ |
 | `/sponsor-admin` | ❌ |
 | `/saved` (브라우저 저장 목록) | ❌ |
 | `/api/*` | ❌ |
 | RSC 프리페치(`RSC: 1`, `_rsc`), `POST` 등 | ❌ |
 
 - 캐시 키는 **URL(경로+쿼리)** 이다. `/?category=…&page=2` 같은 필터 변형도 각각 따로 저장된다.
+- `/news`는 `revalidate = 1800`을 두고도 `searchParams`를 읽느라 매 요청 SSR로 돌던 페이지라 엣지 캐시에 넣었다(분류 쿼리도 URL별로 따로 저장).
+- `/sponsor`는 엣지 캐시에는 넣지 않지만, 누구에게나 같은 공개 HTML이라 응답 머리글에 짧은 `Cache-Control`(브라우저·공유 60초)만 붙인다. 입찰 현황은 1분 안에 다시 받아 온다.
 - `Set-Cookie`가 붙은 응답, 200이 아닌 응답, HTML이 아닌 응답은 **저장하지 않는다**.
 
 ## 신선도

@@ -13,6 +13,7 @@ import {
   Wallet,
 } from "lucide-react";
 import { getProgramCollection } from "@/lib/programs/store";
+import { programMetaDescription } from "@/lib/programs/meta";
 import { relatedPrograms } from "@/lib/filters";
 import { formatDate, formatRange, getDeadlineInfo } from "@/lib/dates";
 import { SOURCES } from "@/lib/types";
@@ -38,9 +39,11 @@ export async function generateMetadata({ params }: ProgramPageProps): Promise<Me
     return { title: "공고를 찾을 수 없습니다" };
   }
 
+  const description = programMetaDescription(program);
+
   return {
     title: program.title,
-    description: program.summary.slice(0, 150),
+    description,
     alternates: { canonical: `/programs/${program.id}` },
     robots:
       program.dataOrigin === "sample"
@@ -48,7 +51,7 @@ export async function generateMetadata({ params }: ProgramPageProps): Promise<Me
         : { index: true, follow: true },
     openGraph: {
       title: program.title,
-      description: program.summary.slice(0, 150),
+      description,
       type: "article",
       url: `/programs/${program.id}`,
       images: [{ url: "/icon-512.png", width: 512, height: 512, alt: program.title }],
