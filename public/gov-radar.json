@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T02:07:04.886Z",
+  "fetchedAt": "2027-01-02T02:00:44.474Z",
   "generator": "scripts/gov-radar.mjs",
   "title": "정부·국세청·공공기관 실시간 소식 레이더",
   "note": "각 기관의 공개 목록·RSS·공개 브리핑만 하루 한 번 읽어 제목·출처·날짜·원문 링크와 짧은 요약으로 정리합니다. 내용은 원문 기관에서 확인하세요.",
@@ -23,7 +23,7 @@
       "url": "https://www.nts.go.kr",
       "ok": true,
       "itemCount": 14,
-      "fetchedAt": "2027-01-01T02:07:04.888Z"
+      "fetchedAt": "2027-01-02T02:00:44.476Z"
     },
     {
       "id": "president",
@@ -31,7 +31,7 @@
       "url": "https://www.president.go.kr/briefings",
       "ok": true,
       "itemCount": 16,
-      "fetchedAt": "2027-01-01T02:07:31.339Z"
+      "fetchedAt": "2027-01-02T02:01:11.055Z"
     },
     {
       "id": "mss",
@@ -39,7 +39,7 @@
       "url": "https://www.mss.go.kr/site/smba",
       "ok": true,
       "itemCount": 20,
-      "fetchedAt": "2027-01-01T02:07:33.029Z"
+      "fetchedAt": "2027-01-02T02:01:12.113Z"
     },
     {
       "id": "korea",
@@ -47,7 +47,7 @@
       "url": "https://www.korea.kr/briefing/pressReleaseList.do",
       "ok": true,
       "itemCount": 37,
-      "fetchedAt": "2027-01-01T02:08:00.221Z"
+      "fetchedAt": "2027-01-02T02:01:38.288Z"
     },
     {
       "id": "seoul",
@@ -55,7 +55,7 @@
       "url": "https://news.seoul.go.kr/gov/feed",
       "ok": true,
       "itemCount": 10,
-      "fetchedAt": "2027-01-01T02:08:06.044Z"
+      "fetchedAt": "2027-01-02T02:01:43.813Z"
     },
     {
       "id": "bizinfo",
@@ -63,7 +63,7 @@
       "url": "https://www.bizinfo.go.kr",
       "ok": true,
       "itemCount": 23,
-      "fetchedAt": "2027-01-01T02:08:07.581Z"
+      "fetchedAt": "2027-01-02T02:01:45.665Z"
     },
     {
       "id": "sbiz",
@@ -71,7 +71,7 @@
       "url": "https://www.bizinfo.go.kr",
       "ok": true,
       "itemCount": 0,
-      "fetchedAt": "2027-01-01T02:07:04.886Z",
+      "fetchedAt": "2027-01-02T02:00:44.474Z",
       "note": "소상공인시장진흥공단 공고는 기업마당 공개 공고 중 기관명으로 분류합니다."
     }
   ],
@@ -88,6 +88,58 @@
     }
   },
   "items": [
+    {
+      "id": "president-7ea52ef628d3",
+      "sourceId": "president",
+      "sourceLabel": "대통령실",
+      "channel": "브리핑",
+      "title": "이재명 대통령, 2027년 새해 아침 첫 일정 관련 김성완 대변인 서면 브리핑",
+      "summary": "이재명 대통령은 오늘 오전 8시, 2027년 정미년을 맞이하여 국립서울현충원 참배로 새해 첫 일정을 시작했습니다. 참배식에는 한성숙 국무총리와 국무위원, 임광현 대통령 비서실장을 비롯한 청와대 참모진 등 정부 인사 48명이 함께했습니다.",
+      "organization": "대통령실",
+      "publishedAt": "2027-01-01T11:05:00+09:00",
+      "url": "https://www.president.go.kr/briefings/pf1iIc0N",
+      "dataOrigin": "live",
+      "category": "대통령실"
+    },
+    {
+      "id": "korea-63890db20bf2",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "국방부장관, 신년 KF-21 지휘비행으로 대비태세 점검",
+      "summary": "강신철 국방부장관은 새해 첫날, 한국형 전투기 KF-21에 탑승하여 우리 군의 군사대비태세를 점검했습니다.□ 강신철 장관은 사전 훈련과 탑승 절차를 마친 뒤, FA-50 등 우리 공군이 운용하는 전투기 8대의 호위 속에 한반도 상공을 비행하며, 자주국방을 향한 우리 군의 확고한 의지와…",
+      "organization": "국방부",
+      "publishedAt": "2027-01-01T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796298",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
+    {
+      "id": "korea-e370d453f889",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "강신철 국방부장관, 연말 사회복지시설 위문 방문",
+      "summary": "강신철 국방부장관은 12월 31일(목) 서울 용산구 소재 장애아동 요양시설인 '영락애니아의 집'을 방문해 위문품과 위문금을 전달했습니다.□ 이번 방문은 연말연시를 맞아 장애아동들과 따뜻한 마음을 나누기 위해 마련됐습니다.□ 이날 강신철 장관은 시설의 전반적인 운영 현황과 아동들의 생활…",
+      "organization": "국방부",
+      "publishedAt": "2027-01-01T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796297",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
+    {
+      "id": "korea-94ba2798b2c9",
+      "sourceId": "korea",
+      "sourceLabel": "대한민국 정책브리핑",
+      "channel": "보도자료",
+      "title": "20207년 고용노동부 장관 신년사",
+      "summary": "존경하는 국민 여러분! 사랑하는 전국의 고용노동가족 여러분!2027년 정미년(丁未年), 붉은 양의 해가 밝았습니다.지난 한 해 우리 노동부는'모두가 행복하게 일할 수 있는 나라'를 만들기 위해쉼 없이 달려왔습니다.그 과정에서 미래를 고민하는 청년부터현장 노동자들, 플랫폼프리랜서 등…",
+      "organization": "고용노동부",
+      "publishedAt": "2027-01-01T00:00:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796296",
+      "dataOrigin": "live",
+      "category": "정부정책"
+    },
     {
       "id": "korea-d94deb0356ef",
       "sourceId": "korea",
@@ -436,45 +488,6 @@
       "organization": "산림청",
       "publishedAt": "2026-12-31T00:00:00+09:00",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796255",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-35dbe17bf785",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "숲으로 국민 행복 증진하고, 산림재난 대응 강화한다···달라지는 산림정책",
-      "summary": "··달라지는 산림정책- 산림청, 새해 달라지는 산림분야 정책 및 제도 발표 - 산림청(청장 박은식)은 개청 60주년을 맞는 2027년, 새해부터 달라지는 산림분야 정책과 제도를 발표했다고 31일 밝혔다.",
-      "organization": "산림청",
-      "publishedAt": "2026-12-31T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796252",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-bbc8b0bd0543",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "2027년 보건복지부 장관 신년사",
-      "summary": "2027년 보건복지부 장관 신년사 존경하는 국민 여러분!2027년 정미년(丁未年) 새해가 밝았습니다. 지난 한 해 보건복지부는 '기본이 튼튼한 복지강국,국민 모두가 행복한 대한민국'을 만들기 위해 돌봄에 대한 국가책임 강화, 기본생활 안전망 확충, 지역·필수·공공의료의 기틀을 마련하는…",
-      "organization": "보건복지부",
-      "publishedAt": "2026-12-31T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796247",
-      "dataOrigin": "live",
-      "category": "정부정책"
-    },
-    {
-      "id": "korea-84e61d13a659",
-      "sourceId": "korea",
-      "sourceLabel": "대한민국 정책브리핑",
-      "channel": "보도자료",
-      "title": "유조선 기름유출사고 복구를 위한 재난특교세 지원",
-      "summary": "제주특별자치도에 재난특교세 총 7억 원 지원 행정안전부(장관 한준호)는 지난 12월 25일 발생한 '유조선 디엘앰버호 충돌·기름유출사고'로 피해를 입은 전남광주통합특별시와 제주특별자치도에 재난안전관리특별교부세(이하 '재난특교세') 7억 원을 지원한다.",
-      "organization": "행정안전부",
-      "publishedAt": "2026-12-31T00:00:00+09:00",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796249",
       "dataOrigin": "live",
       "category": "정부정책"
     },
@@ -1435,19 +1448,6 @@
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795087",
       "dataOrigin": "live",
       "category": "소상공인·중기부"
-    },
-    {
-      "id": "president-1c596ff222bf",
-      "sourceId": "president",
-      "sourceLabel": "대통령실",
-      "channel": "브리핑",
-      "title": "제54회 국무회의 결과 관련 김성완 대변인 서면 브리핑",
-      "summary": "이재명 대통령은 오늘 오전, 제54회 국무회의를 주재했습니다. 오늘 회의에서는 「G20 정상회의 참석 및 페루‧미국 방문 주요 성과와 후속조치 계획」, 「2027년 경제정책 방향」, 「3대 민생프로젝트 추진 방안」, 「주요 민생범죄 대응 성과」, 「산업용 지역요금제 추진 계획」 등…",
-      "organization": "대통령실",
-      "publishedAt": "2026-12-22T16:52:00+09:00",
-      "url": "https://www.president.go.kr/briefings/AiX025UE",
-      "dataOrigin": "live",
-      "category": "대통령실"
     },
     {
       "id": "seoul-00e97b6df786",
